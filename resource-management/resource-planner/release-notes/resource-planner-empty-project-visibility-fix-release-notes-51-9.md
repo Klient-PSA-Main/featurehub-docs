@@ -3,8 +3,8 @@ title: "Resource Planner - Empty Project Visibility Fix - Release Notes - 51.9"
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05ZKAS"
+published: "2026-06-24"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AT3xKAG"
 keywords: "resource planner, project resource planner, add resource, empty project, no assignments, planner blank, staffing"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, project resource planner, add resource, empty proje
 
 > In the Project Resource Planner, a project with no resource assignments now shows its row so you can add resources to it, instead of appearing blank.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05ZKAS)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AT3xKAG)*
 
 ---
 

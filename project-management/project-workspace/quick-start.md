@@ -4,7 +4,7 @@ type: "Quick Start Guide"
 feature: "Project Workspace"
 category: "Project Management"
 published: "2026-02-26"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xVxKAI"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xVxKAI"
 keywords: "project workspace, quick start, getting started, Gantt chart, task grid, inline editing, keyboard shortcuts, assignment view, dependencies, workspace toolbar"
 ---
 
@@ -12,7 +12,7 @@ keywords: "project workspace, quick start, getting started, Gantt chart, task gr
 
 > Learn how to manage projects, tasks, and resources from the Project Workspace. This guide walks you through 9 tasks to get productive quickly.
 
-*Quick Start Guide · [Project Workspace](README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xVxKAI)*
+*Quick Start Guide · [Project Workspace](README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xVxKAI)*
 
 ---
 

@@ -3,16 +3,16 @@ title: "Workspace — Assignment UI — Hours Disappearing Fix — Release Notes
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-09-29"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000A7BVKA0"
+published: "2026-08-25"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000A7BVKA0"
 keywords: "hours disappear after a refresh, assignment overwrites another resource, task assignment lost on save, entered hours vanish in the workspace, multiple resources on a task hours gone, assignment ui bug, hours not saving, 51.6.1 fix, new resource hours replaced"
 ---
 
 # Workspace — Assignment UI — Hours Disappearing Fix — Release Notes — 51.6.1
 
-> Bug fix for the Workspace Assignment UI in Klient PSA v51.6.1. Entering hours for a new resource now correctly adds a Task Assignment rather than overwriting the last existing one. Hours no longer disappear after a page refresh.
+> Bug fix for the Workspace Assignment UI in Klient PSA v51.6.1. Entering hours for a new resource now correctly adds a Task Assignment rather than overwriting the last existing one. Hours no longer disappear after a page 
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000A7BVKA0)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000A7BVKA0)*
 
 ---
 

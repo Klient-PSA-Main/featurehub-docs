@@ -4,15 +4,15 @@ type: "FAQ"
 feature: "My Timesheets"
 category: "Time & Expense"
 published: "2026-02-26"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000938LKAQ"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000938LKAQ"
 keywords: "missing projects, missing tasks, can't see project, close time entry, project assignment"
 ---
 
 # Why can't I see certain projects or tasks on My Timesheets?
 
-> Project and task visibility depends on your Project Assignment being active, the Close Time Entry flag being FALSE at all levels (Project, Assignment, Task), and your assignment status being Booked. I
+> Project and task visibility depends on your Project Assignment being active, the Close Time Entry flag being FALSE at all levels (Project, Assignment, Task), and your assignment status being Booked. If Display Assigned T
 
-*FAQ · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000938LKAQ)*
+*FAQ · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000938LKAQ)*
 
 ---
 

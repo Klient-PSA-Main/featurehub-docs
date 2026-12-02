@@ -3,8 +3,8 @@ title: "My Timesheet - Comments Mode Task Required Setting Fix - Release Notes -
 type: "Release Notes"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjeMKAS"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AozdKAC"
 keywords: "My Timesheet, Comments Mode, Task Required, timesheet configuration, task is required error, save comment, Disable Task, Salesforce PSA"
 ---
 
@@ -12,7 +12,7 @@ keywords: "My Timesheet, Comments Mode, Task Required, timesheet configuration, 
 
 > Fixed: Comments Mode on My Timesheet now honors the Task Required timesheet configuration setting, so you can save comments without a task when tasks aren't required.
 
-*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjeMKAS)*
+*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AozdKAC)*
 
 ---
 

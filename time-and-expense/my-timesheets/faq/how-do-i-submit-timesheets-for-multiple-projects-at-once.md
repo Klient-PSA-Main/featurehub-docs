@@ -4,15 +4,15 @@ type: "FAQ"
 feature: "My Timesheets"
 category: "Time & Expense"
 published: "2026-02-26"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N300000093I1KAI"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N300000093I1KAI"
 keywords: "submit timesheet, multiple projects, approval, per-project submission"
 ---
 
 # How do I submit timesheets for multiple projects at once?
 
-> Click Submit to send all rows for the current week together. Each project creates a separate Timesheet record, so approvers receive one request per project. Failed validations on some rows do not bloc
+> Click Submit to send all rows for the current week together. Each project creates a separate Timesheet record, so approvers receive one request per project. Failed validations on some rows do not block successfully valid
 
-*FAQ · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N300000093I1KAI)*
+*FAQ · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N300000093I1KAI)*
 
 ---
 

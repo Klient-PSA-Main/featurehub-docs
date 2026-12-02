@@ -3,16 +3,16 @@ title: "Project Workspace - Non-Updateable Fields Inline Editor Fix - Release No
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E03uKAC"
+published: "2026-06-23"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ARrlKAG"
 keywords: "workspace, gantt, project management, task fields, inline editor, read-only fields, created date, non-updateable fields"
 ---
 
 # Project Workspace - Non-Updateable Fields Inline Editor Fix - Release Notes - 51.7.1
 
-> Fixed an issue where system fields such as Created Date appeared editable in the Workspace grid, showing an inline editor and Mass Update option that silently discarded changes. Non-updateable columns now correctly display as read-only.
+> Fixed an issue where system fields such as Created Date appeared editable in the Workspace grid, showing an inline editor and Mass Update option that silently discarded changes. Non-updateable columns now correctly displ
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E03uKAC)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ARrlKAG)*
 
 ---
 

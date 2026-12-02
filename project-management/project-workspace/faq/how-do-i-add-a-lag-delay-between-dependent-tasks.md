@@ -3,8 +3,8 @@ title: "How do I add a lag (delay) between dependent tasks?"
 type: "FAQ"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000Fj85KAC"
+published: "2026-08-12"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000B3QnKAK"
 keywords: "lag, delay, offset, dependency, dependent task, predecessor, finish to start, task relationship, start after, gantt"
 ---
 
@@ -12,7 +12,7 @@ keywords: "lag, delay, offset, dependency, dependent task, predecessor, finish t
 
 > Klient task dependencies support a lag (delay in days) and a dependency type. Set the lag on the Task Side Panel Predecessor tab or the Workspace Timeline (Gantt) view.
 
-*FAQ · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000Fj85KAC)*
+*FAQ · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000B3QnKAK)*
 
 ---
 

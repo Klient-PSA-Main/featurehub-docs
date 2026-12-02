@@ -3,8 +3,8 @@ title: "💡 Resource Planner - Fields Below Resource Name - Release Notes - 51.
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000Fj01KAC"
+published: "2026-08-20"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AuQjKAK"
 keywords: "resource planner, resource attributes, field set, project resource fields, Salesforce resource planning, Klient PSA resource planner, resource role region practice location organization"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, resource attributes, field set, project resource fi
 
 > Admins choose which Project Resource fields appear beneath each resource's name and in the resource row tooltip on the Resource Planner, using a field set.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000Fj01KAC)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AuQjKAK)*
 
 ---
 

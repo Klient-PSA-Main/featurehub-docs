@@ -4,7 +4,7 @@ type: "Feature Spotlight"
 feature: "Project Workspace"
 category: "Project Management"
 published: "2026-03-13"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xULKAY"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xULKAY"
 keywords: "Salesforce project management, PSA project workspace, Gantt chart Salesforce, project task management Salesforce, Klient PSA workspace, resource assignment Salesforce PSA, Salesforce project tracking tool, inline task editing Salesforce, project scheduling Salesforce"
 ---
 
@@ -12,7 +12,7 @@ keywords: "Salesforce project management, PSA project workspace, Gantt chart Sal
 
 > Manage projects, tasks, and resources from a single Salesforce-native workspace with Gantt charts, inline editing, keyboard shortcuts, and flexible data exports.
 
-*Feature Spotlight · [Project Workspace](README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xULKAY)*
+*Feature Spotlight · [Project Workspace](README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xULKAY)*
 
 ---
 

@@ -1,0 +1,5 @@
+# eLearning
+
+> Send your colleague the link to the Klient PSA eLearning page: https://klient.com/klient-psa-elearning/.
+
+- [How do I give a colleague access to the Klient PSA eLearning?](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/klient-psa-basics/elearning/faq/how-do-i-give-a-colleague-access-to-the-klient-psa-elearning.md) (FAQ): Send your colleague the link to the Klient PSA eLearning page: https://klient.com/klient-psa-elearning/.

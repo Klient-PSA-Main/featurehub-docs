@@ -1,0 +1,5 @@
+# Logging Your Time
+
+> Use-case course on logging your time in Klient PSA, end to end: how time is stored, reading and tailoring My Timesheets, starting the week from your schedule, entering hours and notes, submitting and handling rejected ti
+
+- [Logging Your Time - eLearning](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/elearning-courses/logging-your-time/elearning.md) (eLearning): Use-case course on logging your time in Klient PSA, end to end: how time is stored, reading and tailoring My Timesheets, starting the week from your schedule, entering hours and no

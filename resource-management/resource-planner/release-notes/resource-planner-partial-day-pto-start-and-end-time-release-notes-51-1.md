@@ -3,8 +3,8 @@ title: "Resource Planner - Partial-Day PTO Start and End Time - Release Notes - 
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FiK6KAK"
+published: "2026-08-20"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AuvNKAS"
 keywords: "partial day PTO, time off start and end time, resource planner hourly view, half day time off Salesforce, PTO time range, Salesforce resource planning time off"
 ---
 
@@ -12,7 +12,7 @@ keywords: "partial day PTO, time off start and end time, resource planner hourly
 
 > Time Off requests can now specify a Start Time and End Time for partial days, and the Resource Planner Hour View renders that time off across only those hours instead of the whole day.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FiK6KAK)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AuvNKAS)*
 
 ---
 

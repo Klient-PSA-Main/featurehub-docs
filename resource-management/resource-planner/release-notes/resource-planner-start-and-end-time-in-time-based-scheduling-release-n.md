@@ -3,8 +3,8 @@ title: "Resource Planner - Start and End Time in Time-Based Scheduling - Release
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000Fj1dKAC"
+published: "2026-08-20"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AvoDKAS"
 keywords: "resource planner start and end time, time based scheduling, task assignment schedule times, Salesforce resource planning start end time, schedule hours per day, distribute evenly times"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner start and end time, time based scheduling, task assi
 
 > The Time Based Scheduling tab of the Resource Planner New Schedule modal now offers Start Time and End Time pickers, and applies those times to every day the schedule covers.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000Fj1dKAC)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AvoDKAS)*
 
 ---
 

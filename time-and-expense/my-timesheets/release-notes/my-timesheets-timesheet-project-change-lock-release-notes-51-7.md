@@ -4,7 +4,7 @@ type: "Release Notes"
 feature: "My Timesheets"
 category: "Time & Expense"
 published: "2026-06-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000ACxZKAW"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ACxZKAW"
 keywords: "my timesheets, timesheet, project change, timesheet project, project lookup, validation, bug fix, 51.7, timesheet details, timesheet splits, hours rollup"
 ---
 
@@ -12,7 +12,7 @@ keywords: "my timesheets, timesheet, project change, timesheet project, project 
 
 > Release 51.7 bug fix: changing the Project on a saved Timesheet record is now blocked to prevent orphaned Timesheet Details and Splits that corrupted hour rollups on both projects.
 
-*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000ACxZKAW)*
+*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ACxZKAW)*
 
 ---
 

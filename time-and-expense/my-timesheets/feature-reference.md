@@ -3,16 +3,16 @@ title: "My Timesheets - Feature Reference"
 type: "Feature Reference"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-03-17"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000933VKAQ"
-keywords: "my timesheets reference, timesheet features, time entry, comments mode, submit timesheet, custom settings, toolbar toggles, Klient PSA"
+published: "2026-11-02"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000933VKAQ"
+keywords: "my timesheets reference, timesheet features, time entry, comments mode, submit timesheet, custom settings, toolbar toggles, Klient PSA, comment icon missing, notes hidden, greyed out timesheet, column width, timesheet layout, No Group, group rows, timesheet grouping, minimum rows, lavender, purple column, highlighted day, coloured day, colored day, holiday colour, holiday color, PTO colour, PTO color"
 ---
 
 # My Timesheets - Feature Reference
 
-> Comprehensive reference for all 21 My Timesheets capabilities including grid interface, 8 toolbar toggles, Comments Mode, Submit/Recall, and 50+ custom settings.
+> Comprehensive reference for all 23 My Timesheets capabilities including grid interface, 8 toolbar toggles, Comments Mode, Submit/Recall, and 50+ custom settings.
 
-*Feature Reference · [My Timesheets](README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000933VKAQ)*
+*Feature Reference · [My Timesheets](README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000933VKAQ)*
 
 ---
 
@@ -24,7 +24,7 @@ Comprehensive documentation for all My Timesheets capabilities organized by cate
 
 Main Interface and Navigation
 
-[1.1 Timesheet Grid Interface](#feature-1-1) [1.2 Toolbar Toggles](#feature-1-2) [1.3 Resource Picklist](#feature-1-3) [1.4 Utilization and Hours Metrics](#feature-1-4) [1.5 Custom Timesheet Message](#feature-1-5)
+[1.1 Timesheet Grid Interface](#feature-1-1) [1.2 View Options](#feature-1-2) [1.3 Resource Picklist](#feature-1-3) [1.4 Utilization and Hours Metrics](#feature-1-4) [1.5 Custom Timesheet Message](#feature-1-5)
 
 Time Entry and Editing
 
@@ -40,7 +40,7 @@ Submit and Approval
 
 Display and Customization
 
-[5.1 Conditional Formatting and Color Coding](#feature-5-1) [5.2 Column Configuration](#feature-5-2) [5.3 Keyboard Navigation](#feature-5-3)
+[5.1 Conditional Formatting and Color Coding](#feature-5-1) [5.2 Column Configuration](#feature-5-2) [5.3 Keyboard Navigation](#feature-5-3) [5.4 Group Rows](#feature-5-4)
 
 Special Entries
 
@@ -48,7 +48,7 @@ Special Entries
 
 Administration
 
-[7.1 Timesheet Configuration Custom Settings](#feature-7-1) [7.2 Custom Validation Flow](#feature-7-2) [7.3 Timesheet Sharing and Permissions](#feature-7-3)
+[7.1 Timesheet Configuration Custom Settings](#feature-7-1) [7.2 Custom Validation Flow](#feature-7-2) [7.3 Timesheet Sharing and Permissions](#feature-7-3) [7.4 Booked-Only Time Entry](#feature-7-4)
 
 ---
 
@@ -88,13 +88,13 @@ Provides a single-page weekly view for fast, efficient time entry without naviga
 - The grid supports both decimal (1.25) and time format (1:15) for hour entry.
 - When the **Display Timesheets By Alpha When Saved (Krow__Display_Timesheets_By_Alpha_When_Saved__c)** setting is enabled, rows are sorted alphabetically after saving.
 
-### 1.2 Toolbar Toggles
+### 1.2 View Options
 
-Eight toggle switches on the toolbar that control the visibility and behavior of timesheet components.
+Eight options in the View Options (gear) menu control the visibility and behavior of timesheet components.
 
 #### What it does
 
-Provides eight toggles that modify the grid display: **Comments** (switches to Comments Mode), **Hide Weekends** (hides Saturday and Sunday columns), **Sch vs Bill Log** (shows SCH/BILL/VAR columns for scheduled hours, billed hours, and variance), **PAS** (shows Project Assignment Schedule rows), **TAS** (shows Task Assignment Schedule rows), **PAS Component** (shows the PAS Component section below the grid), **TAS Component** (shows the TAS Component section below the grid), and **Calendar** (opens the Timesheet Calendar view).
+Provides eight options that modify the grid display: **Comments Mode** (switches to Comments Mode), **Hide Weekends** (hides Saturday and Sunday columns), **Sch vs Bill Log** (shows SCH/BILL/VAR columns for scheduled hours, billed hours, and variance), **PAS** (shows the Project Assignment Schedule column), **TAS** (shows the Task Assignment Schedule column), **PAS Component** (shows the PAS Component section below the grid), **TAS Component** (shows the TAS Component section below the grid), and **Calendar** (shows or hides the calendar integration panel).
 
 #### Who it's for
 
@@ -108,26 +108,26 @@ Reduces visual clutter by showing only the columns and sections relevant to your
 
 #### How to Use It
 
-1. Locate the toggle switches on the toolbar above the timesheet grid.
-2. Click any toggle to activate or deactivate it:
+1. Click the **View Options** (gear) icon on the toolbar above the timesheet grid.
+2. Click any option to switch it on or off:
 
-  - **Comments** – Switches the entire grid to Comments Mode for inline day-by-day notes entry (see section 3.1).
+  - **Comments Mode** – Switches the entire grid to Comments Mode for inline day-by-day notes entry (see section 3.1).
   - **Hide Weekends** – Hides the Saturday and Sunday columns, displaying only Monday through Friday.
   - **Sch vs Bill Log** – Adds three columns to each row: **SCH** (scheduled hours), **BILL** (billed hours), and **VAR** (variance between scheduled and billed).
-  - **PAS** – Displays Project Assignment Schedule rows showing assigned project hours.
-  - **TAS** – Displays Task Assignment Schedule rows showing assigned task hours.
+  - **PAS** – Adds a Project Assignment Schedule column showing assigned project hours.
+  - **TAS** – Adds a Task Assignment Schedule column showing assigned task hours.
   - **PAS Component** – Shows the PAS Component section below the main grid.
   - **TAS Component** – Shows the TAS Component section below the main grid.
-  - **Calendar** – Opens the Timesheet Calendar view. Refer to the My Timesheets Calendar feature documentation for details.
+  - **Calendar** – Shows or hides the calendar integration panel. Refer to the My Timesheets Calendar feature documentation for details.
 
-3. Toggles remain active for the current session. Adjust them as needed for your workflow.
+3. Your choices are saved for your user and come back the next time you open My Timesheets.
 
 #### Tips
 
 - The **Hide Weekends** toggle is useful for teams that only work Monday through Friday, freeing up screen space.
 - The **Sch vs Bill Log** toggle helps project managers compare planned versus actual hours at a glance.
 - PAS and TAS toggles are controlled by the **Enable Project Schedule On Timesheet (Krow__Enable_Project_Schedule_On_Timesheet__c)** and **Enable Task Assignment Schedule On TS (Krow__Enable_Task_Assignment_Schedule_On_TS__c)** custom settings respectively.
-- The **Comments** toggle is controlled by the **Enable Comments Mode in My Timesheet (Krow__Enable_Comments_Mode_in_My_Timesheet__c)** custom setting and must be enabled by an admin before it appears.
+- The **Comments Mode** option is controlled by the **Enable Comments Mode in My Timesheet (Krow__Enable_Comments_Mode_in_My_Timesheet__c)** custom setting and must be enabled by an admin before it appears.
 
 ### 1.3 Resource Picklist
 
@@ -157,9 +157,12 @@ Enables managers to oversee team time entry without requiring each team member t
 
 #### Tips
 
-- The resource picklist is controlled by two custom settings: **Enable Project Manager Picklist (Krow__Enable_Project_Manager_Picklist__c)** shows resources on the manager's projects, and **Enable Team Picklist (Krow__Enable_Team_Picklist__c)** shows direct reports based on the manager hierarchy.
+- **Enable Project Manager Picklist (Krow__Enable_Project_Manager_Picklist__c)** adds the resources that have a Project Assignment on a project you manage. You manage a project when your own Project Resource (linked to your User) has a Project Assignment on it with **Owner (Krow__IsOwner__c)** checked, or, from 51.9, when you are the project's record owner. Listed resources do not need a User, so subcontractors without a Salesforce login can appear.
+- **Enable Team Picklist (Krow__Enable_Team_Picklist__c)** adds the resources whose User has you as Manager (direct reports only).
+- **Enable Resource Picklist (Krow__isManager__c)** lists every resource, so set it only for people who may enter time for anyone.
+- Every listed resource must have **Active** and **Timesheet User (Krow__Timesheet_User__c)** checked.
 - Both settings can be enabled simultaneously. The picklist will combine resources from both sources.
-- If neither setting is enabled, the resource picklist does not appear and users can only view their own timesheet.
+- If none of these three settings is enabled, the picklist shows only your own resource and cannot be changed.
 
 ### 1.4 Utilization and Hours Metrics
 
@@ -256,7 +259,7 @@ Quickly add time entries for any project/task combination without leaving the ti
 - The number of blank rows added by default is controlled by **No Of New Rows On My Timesheet (Krow__No_Of_New_Rows_On_My_Timesheet__c)**.
 - Project and task fields can be required based on **Project Required (Krow__Project_Required__c)** and **Task Required (Krow__Task_Required__c)** settings.
 - Account can be required via the **Account Required (Krow__Account_Required__c)** setting.
-- When **Display Assigned Tasks Only (Krow__Display_Assigned_Tasks_Only__c)** is enabled, the task dropdown shows only tasks assigned to the current user.
+- When **Display Assigned Tasks Only (Krow__Display_Assigned_Tasks_Only__c)** is enabled, the task dropdown shows only tasks where the resource has a Task Assignment that is open for time entry. Tasks of a Global Project are always shown to everyone.
 - The **Enable Project Typeahead (Krow__Enable_Project_Typeahead__c)** setting enables type-ahead search in the project field for faster selection.
 
 ### 2.2 Inline Hour and Notes Editing
@@ -265,7 +268,7 @@ Enter hours and notes directly in grid cells with visual indicators for unsaved 
 
 #### What it does
 
-Each day cell accepts hour values in decimal (e.g., 1.5) or HH:MM format (e.g., 1:30). A speech bubble icon next to each cell opens a note input for day-specific comments. Cells with unsaved changes are highlighted in yellow.
+Each day cell accepts hour values in decimal (e.g., 1.5) or HH:MM format (e.g., 1:30). A speech bubble icon in each day cell opens a note input for day-specific comments. The icon appears once the cell has hours, or already has a note, so enter the hours first and then click the icon. To write notes without entering hours first, or to see a note box under every day, use [Comments Mode (3.1)](#feature-3-1). Cells with unsaved changes are highlighted in yellow.
 
 #### Who it's for
 
@@ -282,7 +285,7 @@ Inline editing keeps you in the grid without pop-ups or page navigation. Notes p
 1. Click into any hour cell in the grid to start editing.
 2. Type hours as a decimal (e.g., **2.5**) or in time format (e.g., **2:30**).
 3. The cell highlights in **yellow** to indicate unsaved changes.
-4. To add a note, click the **speech bubble icon** next to the hour cell.
+4. To add a note, enter the hours first, then click the **speech bubble icon** in that day cell. The icon only appears on a cell that has hours or already has a note.
 5. Enter your note in the text area that appears and click away or press Tab to close it.
 6. A filled speech bubble icon indicates that a note exists for that day.
 7. Click **Save** to persist all hours and notes. The yellow highlighting clears upon successful save.
@@ -300,7 +303,7 @@ Two buttons to pre-populate timesheet rows from the previous week's entries or f
 
 #### What it does
 
-**Copy From Previous Week** copies all project/task rows from the prior week's timesheet into the current week (without copying hours). **Copy From Schedule** populates rows based on the resource's project and task assignments from the schedule.
+**Copy From Previous Week** copies the project/task rows from the prior week's timesheet into the current week; Holiday and PTO rows, and rows on archived projects or projects closed for time entry, are skipped. **Copy From Schedule** adds one row for each project, task and role that has a Task Assignment Schedule for the resource in that week. Hours are copied too only when **Copy Time Entries (Krow__Copy_Time_Entries__c)** is checked; it is off by default, so only the rows are added.
 
 #### Who it's for
 
@@ -313,7 +316,7 @@ Saves significant time by pre-populating rows, reducing repetitive data entry. E
 #### How to Use It
 
 1. On an empty or partially filled timesheet, click **Copy From Previous Week** to import rows from the prior week.
-2. The grid populates with the same project/task rows as last week. Hours are not copied; only the row structure is replicated.
+2. The grid populates with the same project/task rows as last week. With **Copy Time Entries (Krow__Copy_Time_Entries__c)** off (the default), only the rows are added; with it on, last week's hours are copied too.
 3. Alternatively, click **Copy From Schedule** to populate rows based on your assigned project and task schedule.
 4. Enter hours for the current week in the pre-populated rows.
 5. Click **Save** to save your time entries.
@@ -322,8 +325,8 @@ Saves significant time by pre-populating rows, reducing repetitive data entry. E
 
 - Both buttons appear at the bottom of the grid next to **Add Row**.
 - If last week had no timesheet entries, **Copy From Previous Week** will not add any rows.
-- **Copy From Schedule** requires that project or task assignments exist for the current resource and week.
-- The **Copy Time Entries (Krow__Copy_Time_Entries__c)** custom setting controls whether hours are also copied from the previous week (not just the row structure).
+- **Copy From Schedule** adds a row for each Task Assignment Schedule the resource has in that week.
+- **Copy Time Entries (Krow__Copy_Time_Entries__c)** controls whether hours are copied too: last week's hours for **Copy From Previous Week**, and scheduled hours for **Copy From Schedule**. When it is off, only the rows are added.
 
 ### 2.4 Row Management (Kebab Menu)
 
@@ -405,7 +408,7 @@ Submit the weekly timesheet for approval, locking rows from further editing.
 
 #### What it does
 
-The **Submit** button saves all pending changes and submits the timesheet for approval. Upon submission, all rows become locked (read-only), preventing further edits until the timesheet is approved, rejected, or recalled. Supports custom validation flows that can run pre-submission checks.
+The **Submit** button saves all pending changes and submits the timesheet for approval. Upon submission, all rows become locked (read-only), preventing further edits until the timesheet is rejected or recalled. Approved rows stay read-only. Supports custom validation flows that can run pre-submission checks.
 
 #### Who it's for
 
@@ -438,7 +441,7 @@ Recall a submitted timesheet to make corrections before it is approved.
 
 #### What it does
 
-The **Recall** button pulls back a submitted timesheet, changing its status from Submitted back to Draft and unlocking the rows for editing. Only available when the timesheet is in Submitted status and recall is enabled.
+The **Recall** button pulls back a submitted timesheet, clearing its approval status and unlocking the rows for editing. Only available when the timesheet is in Submitted status and recall is enabled.
 
 #### Who it's for
 
@@ -453,14 +456,14 @@ Provides a self-service way to fix mistakes without asking a manager to reject t
 1. Navigate to the week with the submitted timesheet.
 2. Verify the timesheet status is **Submitted** (not yet approved).
 3. Click the **Recall** button on the toolbar.
-4. The timesheet status changes back to **Draft** and rows become editable again.
+4. The timesheet's approval status is cleared and rows become editable again.
 5. Make your corrections and click **Submit** again when ready.
 
 #### Tips
 
 - The **Recall** button only appears when **Enable Timesheet Recall (Krow__Enable_Timesheet_Recall__c)** is set to **true** and the timesheet status is Submitted.
-- Once a timesheet has been approved, it cannot be recalled. The approver must take action to unlock it.
-- After recalling, the timesheet returns to Draft status and the previous submission is cancelled.
+- Once a timesheet has been approved, it cannot be recalled and stays read-only on My Timesheets. Approved time that is not invoiced can still be corrected on Mass Timesheet Operations.
+- After recalling, the timesheet's approval status is cleared and the previous submission is cancelled.
 
 ### 4.3 View Rejected Splits
 
@@ -560,6 +563,7 @@ Simplifies the timesheet by hiding unnecessary columns, reducing clutter and pot
 - The **Project Task Field Length (Krow__Project_Task_Field_Length__c)** setting controls the width of the project/task column in the grid.
 - The **Make Billable Flag Read Only (Krow__Make_Billable_Flag_Read_Only__c)** setting makes the billable checkbox visible but non-editable by users.
 - Use **Collapse Tasks On Timesheet (Krow__Collapse_Tasks_On_Timesheet__c)** to initially collapse task details for a cleaner view.
+- Custom fields added to the **Timesheet Detail Fieldset** appear as columns between **Task** and the day columns. A long text field takes as much width as its content needs and pushes the day columns to the right. Each user can drag the right edge of a column header to resize it, and that width is remembered for them.
 
 ### 5.3 Keyboard Navigation
 
@@ -591,6 +595,61 @@ Significantly speeds up time entry by allowing users to move through the grid wi
 - The billable checkbox can be toggled via keyboard when focused.
 - Keyboard navigation is available in both the standard grid and Comments Mode.
 
+### 5.4 Group Rows
+
+Collapsible grouping of the weekly grid by Billable, Project and Task, with subtotals on every section.
+
+#### What it does
+
+Groups the timesheet rows into collapsible sections from the **Group Rows** toolbar icon, which opens a flyout holding three independent toggles: **Group by Task**, **Group by Project** and **Group by Billable**. Each section header carries a chevron, an entry count, and per-day and week subtotals. Grouping is calculated in the browser from the rows already on screen.
+
+#### Who it's for
+
+Resources filling in a week that spans several projects, and approvers reading a submitted week.
+
+#### Why use it
+
+Read a week by shape rather than row by row — how much went to one project, or how the week splits between billable and non-billable work, without adding up scattered rows by eye.
+
+![My Timesheets weekly grid for 21-27 September 2026 with the Group Rows flyout open showing Group by Task off and Group by Project and Group by Billable on, and the grid below grouped into a Billable section of six entries holding Acme 1 - Agentforce Implementation and Smile - Agile Custom Development with three tasks each, and a Non-Billable section of three entries holding HR - Roxanne - Employee Onboarding with three tasks, every section and project showing per-day and week subtotals](https://klient.com/wp-content/uploads/2026/09/my-timesheets-group-by-billable-nested-tiers-v3.png)
+
+#### How to Use It
+
+1. Click the **Group Rows** icon in the toolbar to open its flyout.
+2. Switch on any combination of **Group by Task**, **Group by Project** and **Group by Billable**.
+3. Click a section header, or its chevron, to collapse or expand that section.
+4. Use **Expand All** in the toolbar to open or close every section at once.
+
+#### How the tiers nest
+
+**Billable** is the outermost tier, then **Project**, then **Task**. With all three switched on the outline is three tiers deep. **Billable** sections are ordered ahead of **Non-Billable**.
+
+Billable groups as a parent rather than as part of a combined label so that one **Billable** total and one **Non-Billable** total always exist. A combined label would produce a separate section per project within each, leaving no single figure to read against the billable and non-billable split shown in the **Logged Hours** tooltip at the top of the page.
+
+#### Which rows get a section
+
+Every project, and every task within it, gets its own section, even when it has only one row. There is no minimum number of rows.
+
+Rows that cannot be grouped are listed under a section called **No Group**: a new row with no project or task selected yet, or (when **Group by Task** is on, or your org requires a task) a row with a project but no task. The **No Group** header shows only the section name, so its Account and Project columns are blank.
+
+#### Column order follows the grouping
+
+| Active grouping | Name columns, left to right |
+| --- | --- |
+| Group by Project (with or without Task) | Project, Task, Account |
+| Group by Task only | Task, Project, Account |
+| Group by Billable only, or grouping off | Account, Project, Task — the standard order |
+
+Whichever of Project or Task is the outer tier leads the grid; Project is always the outer of the two. Billable owns no name column, so on its own it leaves the order alone. The Billable checkbox, the day columns and the week total never move.
+
+#### Tips
+
+- The chosen toggles are saved per user. Collapsed sections stay collapsed while you move between weeks, and all sections open again when the page is reloaded.
+- Changing a row's **Billable** checkbox moves that row to the matching section straight away.
+- Holiday and PTO rows are not grouped and render last. Section subtotals leave them out; the week and footer totals still include them.
+- Grouping is hidden while **Comments Mode** is on.
+- **Group by Billable** is shown only when the Billable column is shown — see **7.1 Timesheet Configuration Custom Settings** for **Disable Billable Flag** (`Krow__Disable_Billable_Flag__c`).
+
 ## 6. Special Entries
 
 ### 6.1 Holiday and PTO Time Entries
@@ -621,7 +680,7 @@ Provides a complete picture of the work week including non-working time. Resourc
 - Holiday rows are controlled by the **Include Holidays on Timesheets (Krow__Include_Holidays_on_Timesheets__c)** custom setting.
 - PTO rows are controlled by the **Include PTO on Timesheets (Krow__Include_PTO_on_Timesheets__c)** custom setting.
 - The **Enable Holiday Time Edit (Krow__Enable_Holiday_Time_Edit__c)** setting can allow users to modify holiday hours when enabled.
-- Holiday and PTO day columns are visually highlighted in the grid to indicate non-working days.
+- A whole day column is shaded light lavender when the Holidays row or the Time Off row has hours on that day. The color is the same for holidays and time off, and it cannot be changed. To see which one it is, look at the row that has hours in that column: a palm-tree icon at the left of the row (labelled **PTO**) means Time Off, a house icon means Holidays.
 
 ### 6.2 Timesheet Splits (Month Boundary)
 
@@ -629,7 +688,7 @@ Automatic timesheet splitting when a week spans two calendar months.
 
 #### What it does
 
-When a timesheet week crosses a month boundary (for example, a week that includes days in both January and February), the system automatically creates two timesheet splits, one for each month. Each split contains the days belonging to its respective month, ensuring accurate monthly reporting and billing.
+When **Enable Timesheet Split By Month (Krow__Enable_Timesheet_Split_By_Month__c)**, in **Klient Configuration (Krow__Krow_Configuration__c)**, is checked, a week that spans two months is saved as two timesheets, one per month. A row with hours in both months is saved as two rows. Each saved row belongs to one month, and the days of the other month are greyed out on it. When the setting is off (the default), the week stays one timesheet.
 
 #### Who it's for
 
@@ -641,14 +700,13 @@ Ensures hours are correctly attributed to the right calendar month for financial
 
 #### How to Use It
 
-1. Enter hours normally on a week that spans two months. No special action is required from the user.
-2. The system automatically detects the month boundary and creates two timesheet splits.
-3. Each split is independently trackable for approval and reporting purposes.
-4. The timesheet grid displays the full week seamlessly; the split happens at the data level.
+1. Enter hours as usual; on save, a row with hours in both months becomes one row per month.
+2. On a saved row, the other month's days are greyed out.
+3. To log the first days of the new month for a project and task whose row holds only last month's days, click **Add Row**, pick the same project and task, and enter only the new month's days.
+4. If **Add Row** is missing because the week is already submitted or approved, check **Allow New Time Entry After Submit (Krow__Allow_New_Time_Entry_After_Submit__c)**.
 
 #### Tips
 
-- Timesheet splits are transparent to the user during data entry. The grid shows the full week; splits are managed automatically.
 - When using split-based approval, each month's portion can be approved independently.
 - Reports and dashboards can filter by timesheet split to get accurate monthly totals.
 - The split occurs based on the calendar month boundary of each day in the week.
@@ -688,12 +746,13 @@ Key configuration fields include:
 | --- | --- | --- |
 | Grid Display | Krow__Disable_Project__c, Krow__Disable_Task__c, Krow__Disable_Account__c, Krow__Disable_Milestone__c, Krow__Disable_Billable_Flag__c | Show or hide grid columns |
 | Data Entry | Krow__Project_Required__c, Krow__Task_Required__c, Krow__Account_Required__c, Krow__Milestone_Required__c, Krow__Notes_Required__c | Enforce required fields on time entries |
+| Entry Access | Krow__Only_Allow_Time_On_Booked_Assignments__c | Restrict which task assignments accept time entry, based on assignment status |
 | Approval | Krow__Disable_Time_Approval__c, Krow__Enable_Timesheet_Recall__c, Krow__Allow_Timesheet_Self_Approval__c, Krow__Allow_New_Time_Entry_After_Submit__c | Control approval workflow behavior |
 | Display | Krow__Disable_Utilization_Display_On_Timesheet__c, Krow__Exclude_Timesheet_Weekends__c, Krow__Display_Timesheets_By_Alpha_When_Saved__c | Visual display options |
 | Schedule | Krow__Enable_Project_Schedule_On_Timesheet__c, Krow__Enable_Schedule_On_Timesheet__c, Krow__Enable_Task_Assignment_Schedule_On_TS__c | PAS and TAS toggle availability |
 | Hours | Krow__Min_Total_Hours__c, Krow__Max_Total_Hours__c, Krow__Enable_Max_Hour_Per_Day_Limit__c, Krow__Enable_Full_Week_Entry__c | Hour entry constraints |
 | Manager | Krow__Enable_Project_Manager_Picklist__c, Krow__Enable_Team_Picklist__c, Krow__Timesheet_Admin__c | Manager resource picklist and admin access |
-| Features | Krow__Enable_Comments_Mode_in_My_Timesheet__c, Krow__Enable_View_Timesheet_Button__c, Krow__Is_Timesheet_Calendar_Active__c, Krow__Punch_Time__c | Enable or disable specific features |
+| Features | Krow__Enable_Comments_Mode_in_My_Timesheet__c, Krow__Enable_View_Timesheet_Button__c, Krow__Punch_Time__c | Enable or disable specific features |
 | Special | Krow__Include_Holidays_on_Timesheets__c, Krow__Include_PTO_on_Timesheets__c, Krow__Enable_Holiday_Time_Edit__c, Krow__Custom_Validation_Flow__c | Holiday/PTO handling and custom validation |
 | Sharing | Krow__Share_Timesheet_with_Manager__c, Krow__Share_Timesheet_with_Project_Manager__c | Timesheet record sharing |
 
@@ -770,12 +829,55 @@ Ensures that managers can access their team members' timesheets for review and a
 - Both settings can be enabled simultaneously to share with both managers and project managers.
 - Sharing is handled automatically by the system when timesheets are saved. No manual sharing action is required by the resource.
 
+### 7.4 Booked-Only Time Entry
+
+An organization-wide rule that keeps time entry open only on task assignments that are actually booked, so pipeline, tentative, or closed work cannot absorb hours.
+
+#### What it does
+
+The **Only Allow Time On Booked Assignments (Krow__Only_Allow_Time_On_Booked_Assignments__c)** checkbox on the **Klient Timesheet Configuration (Krow__Krow_Timesheet_Configuration__c)** hierarchy custom setting controls how the **Close Time Entry (Krow__Closed_for_Time_Entry__c)** gate on **Task Assignment (Krow__Task_Assignment__c)** is maintained. **Status (Krow__Status__c)** on a task assignment offers four values, in this order: **Pipeline**, **Soft Booked**, **Booked** (the default), and **Closed**. The checkbox ships unchecked, and while it is unchecked only **Status = Closed** closes an assignment for time entry, and that close is one-way: no status change ever reopens it. When the checkbox is checked, any status other than **Booked** closes the assignment, a blank status included, and returning the status to **Booked** reopens it from any status, including **Closed**.
+
+#### Who it's for
+
+Salesforce Administrators in organizations that staff work as pipeline or soft-booked before it is confirmed, and who need actual hours to land only on the assignments that have been committed.
+
+#### Why use it
+
+Keeps actuals aligned with confirmed bookings without asking managers to maintain a second flag: the assignment status they already manage drives the time-entry gate. Because the gate is the existing **Close Time Entry (Krow__Closed_for_Time_Entry__c)** flag, every surface that captures time honors it with no separate configuration.
+
+![Setup Custom Settings page for Klient Timesheet Configuration, with the Only Allow Time On Booked Assignments checkbox highlighted in the Default Organization Level Value field list and shown checked, and the hierarchy table below listing a System Administrator profile-level override and a user-level override.](https://klient.com/wp-content/uploads/2026/09/my-timesheets-a5-only-allow-time-on-booked-assignments-2-scaled.png)
+
+#### How to Use It
+
+1. Navigate to **Setup** → **Custom Settings** → **Klient Timesheet Configuration (Krow__Krow_Timesheet_Configuration__c)**.
+2. Click **Manage** and edit the appropriate hierarchy level (organization, profile, or user).
+3. Check **Only Allow Time On Booked Assignments (Krow__Only_Allow_Time_On_Booked_Assignments__c)** and click **Save**. No permission set change is required.
+4. Manage work as usual on **Task Assignment (Krow__Task_Assignment__c)**: set **Status (Krow__Status__c)** to **Pipeline** or **Soft Booked** while the assignment is tentative, and to **Booked** once it is confirmed.
+5. Each status change maintains **Close Time Entry (Krow__Closed_for_Time_Entry__c)** on that assignment: moving away from **Booked** closes it, moving back to **Booked** reopens it.
+6. To close a single assignment by hand instead, tick **Close Time Entry (Krow__Closed_for_Time_Entry__c)** on the assignment record directly. Both directions act only on a genuine **Status (Krow__Status__c)** change, so editing any other field on the assignment never touches the checkbox and a manually ticked value survives unrelated edits.
+
+What a resource sees on an assignment that is closed for time entry:
+
+- The task is filtered out of the task pickers, so the resource cannot add a new timesheet row for it at all.
+- On a row that is already in the grid, hours cannot be saved. The message is "You cannot save this Timesheet Detail because a related Task Assignment is closed for time entry." — at split level, "...this Timesheet Split...".
+- The **Close Time Entry (Krow__Closed_for_Time_Entry__c)** gate itself does not block notes edits or deletion. A separate approval lock does: once the entry's splits are Submitted, Re-submitted, or Approved, every edit is blocked, notes included, and on a Recalled or Rejected split even a notes-only edit is validated.
+- Time already captured while the assignment was **Booked** can still be submitted for approval after the status changes.
+
+#### Tips
+
+- Enabling the setting is forward-only. It does not retroactively close assignments that are already in a non-Booked status; each one takes on the behavior the next time its **Status (Krow__Status__c)** changes.
+- **Limitation:** a status round-trip clears a manual close. Taking an assignment from **Booked** to **Soft Booked** and back to **Booked** leaves **Close Time Entry (Krow__Closed_for_Time_Entry__c)** cleared, because Klient does not record who closed the assignment.
+- On insert, an assignment created directly in a non-Booked status is closed, but an assignment created as **Booked** keeps whatever **Close Time Entry (Krow__Closed_for_Time_Entry__c)** value was supplied, so a data load can still deliberately ship a closed **Booked** assignment.
+- Every surface that captures time honors the gate: My Timesheets, the timesheet calendar, Quick Time Entry, the task side panel, the mobile timesheet, Mass Timesheet Operations, and the Jira app.
+- In **Mass Timesheet Operations**, re-tasking time onto an assignment re-locks that assignment for time entry once the move completes, so a bulk move cannot leave a tentative assignment permanently open.
+- This lock is independent of the submission lock covered in **4.1 Submit Timesheet** and **4.2 Recall Timesheet**. Recalling a timesheet unlocks rows that submission locked, but it does not reopen an assignment that is closed for time entry; only the assignment's **Status (Krow__Status__c)** or its **Close Time Entry (Krow__Closed_for_Time_Entry__c)** checkbox does that.
+
 ## Quick Reference Index
 
 | # | Sub-feature | Category | Primary Use |
 | --- | --- | --- | --- |
 | 1.1 | Timesheet Grid Interface | Main Interface and Navigation | Weekly time entry in project/task rows with day columns and totals |
-| 1.2 | Toolbar Toggles | Main Interface and Navigation | Show/hide grid components with 8 toggle switches |
+| 1.2 | View Options | Main Interface and Navigation | Show/hide grid components with the 8 options in the View Options (gear) menu |
 | 1.3 | Resource Picklist | Main Interface and Navigation | Managers view and edit other resources' timesheets |
 | 1.4 | Utilization and Hours Metrics | Main Interface and Navigation | View total, billable, non-billable hours and utilization percentage |
 | 1.5 | Custom Timesheet Message | Main Interface and Navigation | Display admin-configured announcements above the grid |
@@ -790,10 +892,12 @@ Ensures that managers can access their team members' timesheets for review and a
 | 5.1 | Conditional Formatting and Color Coding | Display and Customization | Color-coded hour cells based on configurable thresholds |
 | 5.2 | Column Configuration | Display and Customization | Show/hide and configure timesheet grid columns |
 | 5.3 | Keyboard Navigation | Display and Customization | Full keyboard navigation for grid cells and actions |
+| 5.4 | Group Rows | Display and Customization | Group the week by Billable, Project and Task with subtotals |
 | 6.1 | Holiday and PTO Time Entries | Special Entries | Read-only rows for holidays and PTO on the timesheet |
 | 6.2 | Timesheet Splits (Month Boundary) | Special Entries | Automatic splitting when week spans two calendar months |
 | 7.1 | Timesheet Configuration Custom Settings | Administration | 50+ fields controlling all timesheet behavior at org/profile/user level |
 | 7.2 | Custom Validation Flow | Administration | Admin-defined Flow for custom submit-time validation |
 | 7.3 | Timesheet Sharing and Permissions | Administration | Share timesheet records with managers via OWD sharing reasons |
+| 7.4 | Booked-Only Time Entry | Administration | Restrict time entry to task assignments in Booked status |
 
-**Total Features: 21**
+**Total Features: 23**

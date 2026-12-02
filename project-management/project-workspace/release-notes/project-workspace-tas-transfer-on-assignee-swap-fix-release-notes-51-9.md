@@ -3,8 +3,8 @@ title: "Project Workspace — TAS Transfer on Assignee Swap Fix — Release Note
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E065KAC"
+published: "2026-06-24"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AP3ZKAW"
 keywords: "task assignment schedule, TAS, assignee swap, contributor swap, choose assignees, workspace assignment, undo redo, owner swap"
 ---
 
@@ -12,7 +12,7 @@ keywords: "task assignment schedule, TAS, assignee swap, contributor swap, choos
 
 > Fixed: Task Assignment Schedules (TAS) now transfer correctly when swapping the task owner in the Choose Assignees modal. Contributor swaps show a warning before deleting TAS. Undo/Redo works for owner swaps.
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E065KAC)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AP3ZKAW)*
 
 ---
 

@@ -3,8 +3,8 @@ title: "My Timesheets - Re-submit Rejected Times with Hide Weekends Fix - Releas
 type: "Release Notes"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjMeKAK"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AuybKAC"
 keywords: "my timesheets, re-submit rejected times, hide weekends, rejected timesheet, timesheet splits, timesheet approval, missing hours, Klient PSA"
 ---
 
@@ -12,7 +12,7 @@ keywords: "my timesheets, re-submit rejected times, hide weekends, rejected time
 
 > Re-submitting a rejected time entry with Hide Weekends active now saves the hours you entered instead of deleting the entry or using an adjacent day.
 
-*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjMeKAK)*
+*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AuybKAC)*
 
 ---
 

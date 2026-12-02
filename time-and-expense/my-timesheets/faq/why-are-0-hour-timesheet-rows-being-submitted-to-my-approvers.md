@@ -4,15 +4,15 @@ type: "FAQ"
 feature: "My Timesheets"
 category: "Time & Expense"
 published: "2026-02-26"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N300000093JdKAI"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N300000093JdKAI"
 keywords: "0 hours, zero hours, empty timesheet, approval process, entry criterion, copy from previous week"
 ---
 
 # Why are 0-hour timesheet rows being submitted to my approvers?
 
-> Klient does not auto-delete 0-hour rows. This happens when Copy From Previous Week creates rows that the user does not log time against. Configure your Approval Process with entry criterion Krow__Tota
+> Klient does not auto-delete 0-hour rows. This happens when Copy From Previous Week creates rows that the user does not log time against. Configure your Approval Process with entry criterion Krow__Total_Hours__c > 0 to fi
 
-*FAQ · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N300000093JdKAI)*
+*FAQ · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N300000093JdKAI)*
 
 ---
 

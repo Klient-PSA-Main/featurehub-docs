@@ -3,8 +3,8 @@ title: "Project Workspace — Undo with Dependent Tasks Fix"
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-09-29"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000009iOPKAY"
+published: "2026-08-05"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000009iOPKAY"
 keywords: "project workspace, undo, redo, dependent tasks, task dependencies, Gantt, timeline drag, Ctrl+Z, predecessor, successor, lag, bug fix"
 ---
 
@@ -12,7 +12,7 @@ keywords: "project workspace, undo, redo, dependent tasks, task dependencies, Ga
 
 > Fixed: Undo operations in the Project Workspace timeline now correctly restore all linked dependent tasks alongside the moved task, preserving the full dependency chain and lag values.
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000009iOPKAY)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000009iOPKAY)*
 
 ---
 

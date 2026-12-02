@@ -3,8 +3,8 @@ title: "My Timesheets - Start/End Date Picker Fix - Release Notes - 51.6.5"
 type: "Release Notes"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-09-29"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000AFnNKAW"
+published: "2026-08-25"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AFnNKAW"
 keywords: "wrong week dates on timesheet, duplicate timesheets created, date picker corrupted next previous, timesheet week range wrong in some locales, end date before start date, 0 hour approval rows, week navigation bug, deleted timesheet, 51.6.5 timesheet fix"
 ---
 
@@ -12,7 +12,7 @@ keywords: "wrong week dates on timesheet, duplicate timesheets created, date pic
 
 > Fixes corrupted week start/end dates on My Timesheets when navigating between weeks, preventing timesheet duplication and data integrity issues.
 
-*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000AFnNKAW)*
+*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AFnNKAW)*
 
 ---
 

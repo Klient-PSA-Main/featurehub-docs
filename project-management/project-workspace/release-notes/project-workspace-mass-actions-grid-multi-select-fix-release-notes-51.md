@@ -3,8 +3,8 @@ title: "Project Workspace - Mass Actions Grid Multi-Select Fix - Release Notes -
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjRRKA0"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000Ar1RKAS"
 keywords: "project workspace, grid view, mass action, multi-select, bulk operations, right-click menu, task management"
 ---
 
@@ -12,7 +12,7 @@ keywords: "project workspace, grid view, mass action, multi-select, bulk operati
 
 > Mass actions in the Workspace grid now apply to your full multi-row selection instead of collapsing back to one row.
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjRRKA0)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000Ar1RKAS)*
 
 ---
 

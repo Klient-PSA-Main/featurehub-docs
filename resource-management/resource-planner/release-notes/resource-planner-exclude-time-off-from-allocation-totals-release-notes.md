@@ -3,8 +3,8 @@ title: "Resource Planner - Exclude Time Off from Allocation Totals - Release Not
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000Fk5mKAC"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AvhoKAC"
 keywords: ""
 ---
 
@@ -12,7 +12,7 @@ keywords: ""
 
 > A new Exclude Time Off from Totals toggle keeps Time Off and Holiday hours out of a resource's allocation totals in the Planned and Scheduled views, while the Time Off blocks stay visible on the grid.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000Fk5mKAC)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AvhoKAC)*
 
 ---
 

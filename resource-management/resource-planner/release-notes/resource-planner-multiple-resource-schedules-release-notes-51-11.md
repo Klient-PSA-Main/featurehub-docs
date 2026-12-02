@@ -3,16 +3,16 @@ title: "🔥💡 Resource Planner - Multiple Resource Schedules - Release Notes 
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FirxKAC"
+published: "2026-08-25"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AyFpKAK"
 keywords: "temporary work schedule change, four day week for a period, seasonal reduced hours, part time for a quarter, phased return from leave, dated schedule override, change hours for a date range, alternate schedule without editing work schedule, week start date renamed to start date, holiday hours override, recalculate resource schedule utility, whats new 51.11 resource planner"
 ---
 
 # 🔥💡 Resource Planner - Multiple Resource Schedules - Release Notes - 51.11
 
-> A resource keeps one Work Schedule; Resource Schedules are dated overrides that replace it for a specific period, with capacity, availability, utilization, scheduling, timesheets and time off all resolving the correct hours per calendar date.
+> A resource keeps one Work Schedule; Resource Schedules are dated overrides that replace it for a specific period, with capacity, availability, utilization, scheduling, timesheets and time off all resolving the correct ho
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FirxKAC)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AyFpKAK)*
 
 ---
 

@@ -3,8 +3,8 @@ title: "Resource Planner - Closed Assignment Filter Fix - Release Notes - 51.9"
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05QKAS"
+published: "2026-06-24"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AT5ZKAW"
 keywords: "resource planner, project filter, closed assignment, project assignment status, hide empty rows, scheduled view"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, project filter, closed assignment, project assignme
 
 > When filtering the Resource Planner by project, resources whose project assignment is closed are no longer shown — only resources with active assignments appear.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05QKAS)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AT5ZKAW)*
 
 ---
 

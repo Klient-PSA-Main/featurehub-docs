@@ -3,8 +3,8 @@ title: "Resource Planner - Role View Preset Filters Fix - Release Notes - 51.7.1
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05jKAC"
+published: "2026-06-23"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ALJJKA4"
 keywords: "resource planner, presets, role view, group by role, filters, teams filter, skills filter, resource planning"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, presets, role view, group by role, filters, teams f
 
 > Resource Planner 51.7.1 fix: preset filters now apply automatically when the planner loads in Group by Role view.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05jKAC)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ALJJKA4)*
 
 ---
 

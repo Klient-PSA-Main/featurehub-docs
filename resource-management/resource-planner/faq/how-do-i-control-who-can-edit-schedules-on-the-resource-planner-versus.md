@@ -4,7 +4,7 @@ type: "FAQ"
 feature: "Resource Planner"
 category: "Resource Management"
 published: "2026-04-27"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008y73KAA"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008y73KAA"
 keywords: "resource planner, read only, permissions, edit schedules, view only, permission set"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, read only, permissions, edit schedules, view only, 
 
 > Read-only mode is controlled via the Enable Read Only Mode Resource Planner user setting or the Klient User Read Only permission set.
 
-*FAQ · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008y73KAA)*
+*FAQ · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008y73KAA)*
 
 ---
 

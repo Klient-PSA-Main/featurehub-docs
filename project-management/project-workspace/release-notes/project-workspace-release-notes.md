@@ -4,7 +4,7 @@ type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
 published: "2026-02-26"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xSjKAI"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xSjKAI"
 keywords: "project workspace, gantt chart, task grid, project management, resource assignment, inline editing, WBS, timeline, project scheduling, keyboard shortcuts, presets, export, baseline, critical path, milestones, dependencies"
 ---
 
@@ -12,7 +12,7 @@ keywords: "project workspace, gantt chart, task grid, project management, resour
 
 > Project Workspace is a comprehensive project management interface in Klient PSA that brings together Gantt charts, task grids, resource assignments, and team collaboration into a single Salesforce-native experience.
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xSjKAI)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xSjKAI)*
 
 ---
 

@@ -3,14 +3,14 @@ title: "Resource Planner - Add Project Assignment Crash Fix - Release Notes - 51
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-06-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000AFXFKA4"
+published: "2026-08-25"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AFXFKA4"
 keywords: "adding project assignment error, project row disappears resource planner, scheduler crashes adding assignment, resource planner ui error, project vanishes from scheduler, add pa breaks planner, grouped by project add assignment error, row missing after adding assignment"
 ---
 
 # Resource Planner - Add Project Assignment Crash Fix - Release Notes - 51.7
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000AFXFKA4)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AFXFKA4)*
 
 ---
 

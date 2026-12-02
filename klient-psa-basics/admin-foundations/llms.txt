@@ -1,0 +1,6 @@
+# Admin Foundations
+
+> 25-minute course on Klient PSA administration foundations: configuration boundaries, the layered access model, license management, creating and deactivating users, Project Resources, schedules, diagnosis patterns, and a 
+
+- [Admin Foundations - eLearning](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/klient-psa-basics/admin-foundations/elearning.md) (eLearning): 25-minute course on Klient PSA administration foundations: configuration boundaries, the layered access model, license management, creating and deactivating users, Project Resource
+- [How do I give a colleague access to the Klient Feature Hub?](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/klient-psa-basics/admin-foundations/faq/how-do-i-give-a-colleague-access-to-the-klient-feature-hub.md) (FAQ): Your colleague can create their own Feature Hub account: on the login page, click Not a member?, sign up with a work email and set a password.

@@ -3,16 +3,16 @@ title: "Project Workspace — 'Show Community Users' Filter Fix — Release Note
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjUfKAK"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AounKAC"
 keywords: "community users, show community users, assign community customer, task assignment, resource lookup, project workspace, portal user"
 ---
 
 # Project Workspace — "Show Community Users" Filter Fix — Release Notes — 51.11
 
-> Fixed: the "Show Community Users" filter in the Project Workspace task-assignment resource lookup is now reliable — always available when your org has community users, toggles correctly, and refreshes matches immediately.
+> Fixed: the "Show Community Users" filter in the Project Workspace task-assignment resource lookup is now reliable — always available when your org has community users, toggles correctly, and refreshes matches immediately
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjUfKAK)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AounKAC)*
 
 ---
 

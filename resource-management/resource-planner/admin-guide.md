@@ -3,16 +3,16 @@ title: "Resource Planner - Admin Guide"
 type: "Admin Guide"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-03-17"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xvlKAA"
-keywords: "resource planner admin guide, permission sets, klient configuration, user configuration, colour mapping, color coding, field sets, tooltips, read only mode, date reside, holiday schedules, troubleshooting"
+published: "2026-10-09"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xvlKAA"
+keywords: "resource planner admin guide, permission sets, klient configuration, user configuration, colour mapping, color coding, field sets, tooltips, read only mode, date reside, holiday schedules, troubleshooting, tooltip field order, field set order, empty field not shown"
 ---
 
 # Resource Planner - Admin Guide
 
 > Setup, configuration, and troubleshooting guide for Salesforce administrators. Covers permission sets, Klient Configuration settings, user configuration, status color mapping, field set tooltips, and common issues.
 
-*Admin Guide · [Resource Planner](README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xvlKAA)*
+*Admin Guide · [Resource Planner](README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xvlKAA)*
 
 ---
 
@@ -109,6 +109,10 @@ Step 5: Configure Field Sets for Tooltips▼
 - **Resource Planner TA Tooltip Fields** — on Task Assignment
 
 Keep tooltip field sets concise (5-8 fields). Include role, hours, dates, and status.
+
+Fields with no value are not shown in the tooltip. To always show a number, for example a task's estimated hours, add a formula field on the assignment that returns the value, and set its blank field handling to **Treat blank fields as zeroes**.
+
+**Known issue:** fields from a related record (shown as **Klient Task > …** or **Project > …** in the field set) currently appear after the assignment's own fields, whatever their position in the field set. To place one exactly, use a formula field on the assignment that returns the related value. A formula field keeps the position you give it.
 
 Step 6: Enable Partial-Day Time Off▼
 

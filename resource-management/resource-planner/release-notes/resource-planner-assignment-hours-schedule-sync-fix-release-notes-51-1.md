@@ -3,8 +3,8 @@ title: "Resource Planner - Assignment Hours Schedule Sync Fix - Release Notes - 
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjODKA0"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AuqXKAS"
 keywords: "resource planner task assignment hours, task assignment schedule hours, manual scheduling mode, Salesforce resource planning, scheduled hours not updating"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner task assignment hours, task assignment schedule hour
 
 > Fixed: on Manual scheduling mode tasks, the Hours field on a Task Assignment now matches the total of its Task Assignment Schedules when schedules are added, edited, or deleted.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjODKA0)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AuqXKAS)*
 
 ---
 

@@ -1,0 +1,5 @@
+# Project Financials
+
+> Non-billable tasks now report Scheduled Cost based on the resource cost rate, while Scheduled Revenue correctly stays at zero. A recalculation is required.
+
+- [Project Financials - Scheduled Cost on Non-Billable Tasks - Release Notes - 51.11](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/billing-and-financials/project-financials/release-notes/project-financials-scheduled-cost-on-non-billable-tasks-release-notes.md) (Release Notes): Non-billable tasks now report Scheduled Cost based on the resource cost rate, while Scheduled Revenue correctly stays at zero. A recalculation is required.

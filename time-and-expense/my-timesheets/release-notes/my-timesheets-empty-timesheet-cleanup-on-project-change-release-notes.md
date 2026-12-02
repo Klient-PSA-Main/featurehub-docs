@@ -3,8 +3,8 @@ title: "My Timesheets - Empty Timesheet Cleanup on Project Change - Release Note
 type: "Release Notes"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjfxKAC"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000Av0DKAS"
 keywords: "my timesheets, empty timesheet, zero hours, project change, task change, timesheet cleanup, orphan timesheet, mobile timesheet, approval request"
 ---
 
@@ -12,7 +12,7 @@ keywords: "my timesheets, empty timesheet, zero hours, project change, task chan
 
 > Changing the project or task on a timesheet row no longer leaves an empty zero-hour weekly timesheet behind.
 
-*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjfxKAC)*
+*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000Av0DKAS)*
 
 ---
 

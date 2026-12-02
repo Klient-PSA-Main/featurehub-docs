@@ -4,7 +4,7 @@ type: "FAQ"
 feature: "Resource Planner"
 category: "Resource Management"
 published: "2026-04-27"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008yBtKAI"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008yBtKAI"
 keywords: "resource planner, assignments not showing, hide empty rows, date reside, invisible assignments"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, assignments not showing, hide empty rows, date resi
 
 > Check the Hide Empty Rows toggle and the Date Reside custom settings which filter out assignments outside the visible timeline.
 
-*FAQ · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008yBtKAI)*
+*FAQ · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008yBtKAI)*
 
 ---
 

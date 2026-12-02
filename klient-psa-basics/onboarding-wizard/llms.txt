@@ -1,0 +1,10 @@
+# Onboarding Wizard
+
+> Set up Klient PSA with the Onboarding Wizard. Configure organizations, roles, resources, billing, and schedules in a guided step-by-step experience.
+
+- [Onboarding Wizard - Feature Spotlight](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/klient-psa-basics/onboarding-wizard/feature-spotlight.md) (Feature Spotlight): Set up Klient PSA with the Onboarding Wizard. Configure organizations, roles, resources, billing, and schedules in a guided step-by-step experience.
+- [Onboarding Wizard - Quick Start Guide](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/klient-psa-basics/onboarding-wizard/quick-start.md) (Quick Start Guide): Learn how to configure Klient PSA using the Onboarding Wizard. This guide walks you through the mandatory setup steps, optional configuration, and how to return to the wizard for o
+- [Onboarding Wizard - Feature Reference](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/klient-psa-basics/onboarding-wizard/feature-reference.md) (Feature Reference)
+- [Onboarding Wizard - Admin Guide](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/klient-psa-basics/onboarding-wizard/admin-guide.md) (Admin Guide)
+- [Onboarding Wizard - Release Notes](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/klient-psa-basics/onboarding-wizard/release-notes/onboarding-wizard-release-notes.md) (Release Notes)
+- [How do I bulk import skills and proficiency ratings for my resources?](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/klient-psa-basics/onboarding-wizard/faq/how-do-i-bulk-import-skills-and-proficiency-ratings-for-my-resources.md) (FAQ): Import your list of skills with the Onboarding Wizard, then give each resource their skills and ratings with Data Loader, because the wizard does not import resource skills.

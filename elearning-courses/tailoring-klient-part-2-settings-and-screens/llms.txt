@@ -1,0 +1,5 @@
+# Tailoring Klient, Part 2: Settings & Screens
+
+> Admin course: control what each team sees and can change in Klient PSA with Klient User Configuration and field sets.
+
+- [Tailoring Klient, Part 2: Settings & Screens - eLearning](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/elearning-courses/tailoring-klient-part-2-settings-and-screens/elearning.md) (eLearning): Admin course: control what each team sees and can change in Klient PSA with Klient User Configuration and field sets.

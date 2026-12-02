@@ -3,8 +3,8 @@ title: "My Timesheets - Quick Start Guide"
 type: "Quick Start Guide"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-03-17"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000930HKAQ"
+published: "2026-10-14"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000930HKAQ"
 keywords: "my timesheets quick start, time entry guide, log time Klient, weekly timesheet how to, submit timesheet"
 ---
 
@@ -12,7 +12,7 @@ keywords: "my timesheets quick start, time entry guide, log time Klient, weekly 
 
 > Get started with My Timesheets in 5 minutes. Learn to navigate the grid, enter hours, add notes, and submit your weekly timesheet for approval.
 
-*Quick Start Guide · [My Timesheets](README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000930HKAQ)*
+*Quick Start Guide · [My Timesheets](README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000930HKAQ)*
 
 ---
 
@@ -108,6 +108,10 @@ Instantly populate this week with last week's project and task rows.
 
 Toggle to add detailed notes for each day directly in the grid.
 
+#### Group Rows
+
+Group your week by Billable, Project or Task, each section with its own subtotals.
+
 #### Submit & Recall
 
 Send timesheets for approval and recall them if changes are needed.
@@ -116,6 +120,7 @@ Send timesheets for approval and recall them if changes are needed.
 
 | Action | How |
 | --- | --- |
+| Group the week by Billable, Project or Task | Click the **Group Rows** toolbar icon, then switch on the toggles you want |
 | Add a row | Click **+ Add Row** |
 | Copy last week | Click **Copy From Previous Week** |
 | Add notes | Click the **speech bubble icon** on any row |
@@ -144,3 +149,13 @@ Send timesheets for approval and recall them if changes are needed.
 1. Click **Recall** to unlock the timesheet.
 2. Make your changes.
 3. Click **Submit** to re-submit for approval.
+
+#### Issue: A project or task will not accept hours
+
+**Cause:** Your assignment to that work is not **Booked**. If your administrator has enabled **Only Allow Time On Booked Assignments**, an assignment accepts time only while its **Status** is **Booked** — **Pipeline**, **Soft Booked** and **Closed** are all closed for time entry.
+
+**Solution:**
+
+1. Ask your Project Manager to set your Task Assignment **Status** to **Booked**.
+2. Returning the status to **Booked** reopens the assignment, so you can then log your hours as usual.
+3. Hours you already saved while the assignment was **Booked** are unaffected and can still be submitted.

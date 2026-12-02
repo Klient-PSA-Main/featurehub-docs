@@ -3,8 +3,8 @@ title: "Why is % Complete 100% but the Complete checkbox not checked?"
 type: "FAQ"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000Fi5dKAC"
+published: "2026-08-12"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000B3SPKA0"
 keywords: "complete checkbox, percent complete, % complete, task status, completed, custom status, mark complete, task completion, sprint approved"
 ---
 
@@ -12,7 +12,7 @@ keywords: "complete checkbox, percent complete, % complete, task status, complet
 
 > On a Klient Task, the Complete checkbox follows the standard Completed status, not % Complete. Custom statuses leave it unchecked even at 100%.
 
-*FAQ · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000Fi5dKAC)*
+*FAQ · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000B3SPKA0)*
 
 ---
 

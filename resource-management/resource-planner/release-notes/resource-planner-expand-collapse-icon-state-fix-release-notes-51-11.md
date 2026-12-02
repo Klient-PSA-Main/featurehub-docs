@@ -3,8 +3,8 @@ title: "Resource Planner - Expand/Collapse Icon State Fix - Release Notes - 51.1
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjMdKAK"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AxlBKAS"
 keywords: "Resource Planner, Expand All, Collapse All, resource planner filters, Salesforce resource planning, Klient PSA"
 ---
 
@@ -12,7 +12,7 @@ keywords: "Resource Planner, Expand All, Collapse All, resource planner filters,
 
 > In the Resource Planner, the Expand All / Collapse All button now reflects the grid's actual state after you apply a filter or switch between the Planned, Scheduled, Utilization, and Availability views.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjMdKAK)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AxlBKAS)*
 
 ---
 

@@ -3,8 +3,8 @@ title: "Project Workspace - Task Position Not Maintained on Creation - Release N
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E04cKAC"
+published: "2026-06-23"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ARoXKAW"
 keywords: "project workspace, task creation, task position, task order, new task, workspace fix"
 ---
 
@@ -12,7 +12,7 @@ keywords: "project workspace, task creation, task position, task order, new task
 
 > Fixed: New tasks created in the Workspace now appear in the correct position in the task list. Release 51.7.1.
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E04cKAC)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ARoXKAW)*
 
 ---
 

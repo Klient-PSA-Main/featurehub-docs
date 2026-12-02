@@ -1,0 +1,5 @@
+# Task Assignment Scheduling
+
+> Bug fix for TaskAssignmentScheduleService UNABLE_TO_LOCK_ROW exceptions during scheduled task assignment processing
+
+- [TaskAssignmentScheduleService - UNABLE_TO_LOCK_ROW Exception Fix - Release Notes - 51.7](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/time-and-expense/task-assignment-scheduling/release-notes/taskassignmentscheduleservice-unable-to-lock-row-exception-fix-release.md) (Release Notes): Bug fix for TaskAssignmentScheduleService UNABLE_TO_LOCK_ROW exceptions during scheduled task assignment processing

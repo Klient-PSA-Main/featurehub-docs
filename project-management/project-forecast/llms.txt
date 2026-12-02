@@ -1,0 +1,6 @@
+# Project Forecast
+
+> Before, Project Forecast added hour-based revenue (hours × bill rate) to Forecast Revenue on Fixed Fee, Installment and Immediate projects, where hours can't be invoiced. Now it leaves that revenue out.
+
+- [Project Forecast - Hour-Based Revenue on Non-Time & Expense Projects Fix - Release Notes - 51.12](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/project-management/project-forecast/release-notes/project-forecast-hour-based-revenue-on-non-time-and-expense-projects-f.md) (Release Notes): Before, Project Forecast added hour-based revenue (hours × bill rate) to Forecast Revenue on Fixed Fee, Installment and Immediate projects, where hours can't be invoiced. Now it le
+- [Why doesn't my billing line amount show in the Project Forecast?](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/project-management/project-forecast/faq/why-doesn-t-my-billing-line-amount-show-in-the-project-forecast.md) (FAQ): A Project Billing Line counts in a month's Forecast Revenue only when both its Date and End Date fall within that month.

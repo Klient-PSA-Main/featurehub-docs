@@ -3,8 +3,8 @@ title: "Resource Planner - Quick Start Guide"
 type: "Quick Start Guide"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-09-29"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xsXKAQ"
+published: "2026-10-13"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xsXKAQ"
 keywords: "resource planner quick start, getting started, resource allocation, PAS, TAS, planned view, scheduled view, utilization, availability, create assignment, swap resource, compare resources"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner quick start, getting started, resource allocation, P
 
 > Learn how to plan, schedule, and manage resource allocation across your project portfolio using the Resource Planner in Klient PSA. Covers 10 tasks from accessing the planner to comparing resources.
 
-*Quick Start Guide · [Resource Planner](README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xsXKAQ)*
+*Quick Start Guide · [Resource Planner](README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xsXKAQ)*
 
 ---
 
@@ -31,9 +31,10 @@ Learn how to plan, schedule, and manage resource allocation across your project 
 - [5. Create a Project or Task Assignment](#create)
 - [6. Swap Assignee](#swap)
 - [7. Manage and Reschedule Assignments](#manage)
-- [8. Compare Resources](#compare)
-- [9. Quick Reference](#quick-reference)
-- [10. Troubleshooting](#troubleshooting)
+- [8. Plan Changes Without Saving Them](#draft)
+- [9. Compare Resources](#compare)
+- [10. Quick Reference](#quick-reference)
+- [11. Troubleshooting](#troubleshooting)
 
 ---
 
@@ -83,7 +84,7 @@ Shows remaining capacity after scheduled work. Capacity reflects any Resource Sc
 
 ### Color Coding
 
-- **Project Status Colors** — Configurable via Colour Mapping tab
+- **Project Status Colors** — Configurable via Color Mapping tab
 - **Assignment Status Colors** — Pipeline, Soft Booked, Booked, Closed
 - **Utilization/Availability Thresholds** — Green (on target), Yellow (below range), Red (above range)
 
@@ -127,9 +128,29 @@ When you add a schedule from the Resource Planner, the **New Schedule** modal sh
 
 ## 7. Manage and Reschedule Assignments
 
-**Inline:** Click any cell to edit hours. **Drag-and-drop:** Move blocks to new dates. **Right-click:** Move to Date, Reassign, Delete, Bulk operations.
+**Inline:** Click any cell to edit hours. **Drag-and-drop:** Move blocks to new dates. **Right-click:** Move, Re-assign, Delete, Group, Ungroup, Delete Group.
 
-## 8. Compare Resources
+## 8. Plan Changes Without Saving Them
+
+Draft mode lets you try scheduling changes on the planner and see their effect before anything is written to your records.
+
+1. Click the **Draft** toggle in the toolbar. A banner appears reading **Draft mode — changes are local until you save**
+2. Schedule, move, edit, reassign or delete as you normally would. Each change is held on screen, and the banner counts how many are **unsaved**
+3. Watch the utilization and availability figures as you work. They include your pending changes, so over-scheduling warnings reflect the scenario you are building
+4. Click the **unsaved** counter to review what you have staged. Each entry has its own **Discard** button
+5. Click **Undo**, or press Ctrl+Z, to reverse your most recent change
+6. When the scenario looks right, click **Save** to apply every staged change
+7. To leave without keeping anything, click **Exit** and confirm
+
+### What to Expect
+
+Filters and presets are locked while a draft is open. Save or exit first if you need to change them.
+
+You can open the planner straight into draft mode by adding `?draft=1` to the planner URL.
+
+If one of your changes is rejected when you save, the planner clears the draft and reloads. Changes that were already applied are kept, and the rejected one needs to be redone.
+
+## 9. Compare Resources
 
 1. From Resource Request Planner, click **Compare Resources**
 2. Review side-by-side cards showing skills, availability, work schedule, current load
@@ -137,7 +158,7 @@ When you add a schedule from the Resource Planner, the **New Schedule** modal sh
 
 ![Screenshot of the Compare Resources feature showing two resource cards side by side with skills, availability, and action buttons](https://klient.com/wp-content/uploads/2026/07/resource-planner-q4-compare-resources-propose-book.png)
 
-## 9. Quick Reference
+## 10. Quick Reference
 
 | Action | How |
 | --- | --- |
@@ -154,7 +175,7 @@ When you add a schedule from the Resource Planner, the **New Schedule** modal sh
 | Check which schedule applies to a date range | New Schedule modal → Existing Resource Schedule for this period |
 | Export | Export → PDF or PNG |
 
-## 10. Troubleshooting
+## 11. Troubleshooting
 
 #### Project or resource not showing
 

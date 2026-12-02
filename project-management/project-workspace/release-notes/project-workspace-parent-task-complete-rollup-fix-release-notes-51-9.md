@@ -3,8 +3,8 @@ title: "Project Workspace - Parent Task % Complete Rollup Fix - Release Notes - 
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E04PKAS"
+published: "2026-06-24"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AT8nKAG"
 keywords: "parent task, percent complete, % complete, rollup, reparent, reparenting, workspace, data import, subtask, task hierarchy"
 ---
 
@@ -12,7 +12,7 @@ keywords: "parent task, percent complete, % complete, rollup, reparent, reparent
 
 > Moving a task under a different parent now recalculates % Complete on both the new and old parent, so parent tasks no longer show stale completion values after reparenting or data import.
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E04PKAS)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AT8nKAG)*
 
 ---
 

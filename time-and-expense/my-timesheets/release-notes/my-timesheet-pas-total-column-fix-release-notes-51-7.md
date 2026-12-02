@@ -3,14 +3,14 @@ title: "My Timesheet - PAS Total Column Fix - Release Notes - 51.7"
 type: "Release Notes"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-06-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000AFVdKAO"
+published: "2026-08-25"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AFVdKAO"
 keywords: "my projects total showing zero, total column not adding up, weekly hours total wrong, project assignment summary total blank, row total stuck at 0.00, hours not summing my projects, pas component total incorrect, total column always zero"
 ---
 
 # My Timesheet - PAS Total Column Fix - Release Notes - 51.7
 
-*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000AFVdKAO)*
+*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AFVdKAO)*
 
 ---
 

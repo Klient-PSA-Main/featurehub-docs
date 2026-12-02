@@ -1,0 +1,5 @@
+# Project Kanban
+
+> Creating a task from the Project Kanban board now offers a Parent Task picker scoped to the current project's WBS.
+
+- [💡 Project Kanban - Filtered Parent Task Picker When Creating Tasks - Release Notes - 51.11](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/project-management/project-kanban/release-notes/project-kanban-filtered-parent-task-picker-when-creating-tasks-release.md) (Release Notes): Creating a task from the Project Kanban board now offers a Parent Task picker scoped to the current project's WBS.

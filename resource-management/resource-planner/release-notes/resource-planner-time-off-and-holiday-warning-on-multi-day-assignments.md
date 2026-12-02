@@ -3,8 +3,8 @@ title: "Resource Planner - Time Off & Holiday Warning on Multi-Day Assignments -
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FiwoKAC"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AvEjKAK"
 keywords: "resource planner, time off, holiday, scheduling warning, task assignment, multi-day assignment, over scheduling, approved leave, pto, work schedule"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, time off, holiday, scheduling warning, task assignm
 
 > The Time Off and Holiday scheduling warning now covers multi-day task assignments, warning when any working day in the span is fully blocked by leave or a holiday.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FiwoKAC)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AvEjKAK)*
 
 ---
 

@@ -3,14 +3,14 @@ title: "Project Workspace — Undo/Redo for Assignees — Task Owner Restore Fix
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E03EKAS"
+published: "2026-08-25"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ARq9KAG"
 keywords: "undo task owner change, redo assignee, workspace undo redo, owner restored as contributor bug, task owner not restored, revert owner change fix"
 ---
 
 # Project Workspace — Undo/Redo for Assignees — Task Owner Restore Fix — Release Notes — 51.7.1
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E03EKAS)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ARq9KAG)*
 
 ---
 

@@ -3,16 +3,16 @@ title: "Project Workspace - Feature Reference"
 type: "Feature Reference"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-02-26"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xXZKAY"
+published: "2026-10-14"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xXZKAY"
 keywords: "project workspace, feature reference, global workspace, grid view, timeline, gantt, assignment view, task management, inline editing, drag and drop, bulk operations, resource assignment, presets, column configuration, keyboard shortcuts, export, baselines, critical path, dependencies, milestones, task indicators"
 ---
 
 # Project Workspace - Feature Reference
 
-> Comprehensive documentation for all 28 Project Workspace capabilities organized by category, including workspace views, task management, resource assignment, presets, toolbar, keyboard shortcuts, data export, and advanced project tracking.
+> Comprehensive documentation for all 28 Project Workspace capabilities organized by category, including workspace views, task management, resource assignment, presets, toolbar, keyboard shortcuts, data export, and advance
 
-*Feature Reference · [Project Workspace](README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xXZKAY)*
+*Feature Reference · [Project Workspace](README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xXZKAY)*
 
 ---
 
@@ -52,7 +52,7 @@ Data and Export
 
 Advanced Project Tracking
 
-[8.1 Baselines](#feature-8-1) [8.2 Critical Path and Slack Time](#feature-8-2) [8.3 Dependencies and Milestones](#feature-8-3) [8.4 Task Indicators](#feature-8-4)
+[8.1 Baselines](#feature-8-1) [8.2 Critical Path and Slack Time](#feature-8-2) [8.3 Dependencies and Milestones](#feature-8-3) [8.4 Task Indicators](#feature-8-4) [8.5 Predecessors Column](#feature-8-5)
 
 ---
 
@@ -282,6 +282,10 @@ Update multiple fields across many tasks without opening individual task records
 4. Double-click RTA fields for the full content editor (auto-saves)
 5. Double-click progress percentage to update it directly
 
+#### Tips
+
+- Date fields such as Start Date and Due Date include a **Today** button in the date picker, letting you jump straight to the current date instead of navigating the calendar. The same shortcut is available in the Mass Update dialog when updating dates in bulk (see 2.5 Bulk Operations).
+
 #### Parent and Subtask Status Behavior
 
 - When you update the status of a parent task, it may affect subtask statuses
@@ -351,7 +355,7 @@ Select multiple tasks and perform actions on all of them at once.
 
 #### What it does
 
-Multi-select tasks using Shift+Click (range) or Ctrl+Click (individual), then apply bulk actions like delete, indent, outdent, reschedule, or assign resources.
+Multi-select tasks using Shift+Click (range) or Ctrl+Click (individual), then apply bulk actions like delete, indent, outdent, update status, or assign resources.
 
 #### Who it's for
 
@@ -366,7 +370,7 @@ Update dozens of tasks in one action instead of editing them one by one.
 1. Shift+Click to select a range of consecutive tasks
 2. Ctrl+Click to add individual tasks to your selection
 3. Right-click the selection to open the context menu (see 5.4)
-4. Choose the bulk action: Delete, Indent, Outdent, Reschedule, or Choose Assignee
+4. Choose the bulk action: Choose Assignee, Indent, Outdent, Update Status, or Delete Tasks
 
 ---
 
@@ -456,7 +460,7 @@ Show or hide timeline overlays for Baseline, Critical Path, Slack Time, Mileston
 #### Available Toggles
 
 - **Timeline Status** — show status colors on task bars
-- **Baseline** — overlay the baseline schedule
+- **Baseline** — show each task’s Planned Start Date and Planned Due Date as a bar beneath the task (Set as Baseline fills these dates; available when the timeline is shown, not in the Global Workspace)
 - **Critical Path** — highlight the longest chain of dependent tasks
 - **Slack Time** — show available float on non-critical tasks
 - **Milestone view** — toggle milestone marker visibility
@@ -479,25 +483,39 @@ Find tasks by name or WBS number. Type in the search field in the toolbar to fil
 
 ### 5.4 Right-Click Context Menu
 
-The full action menu for workspace operations with keyboard shortcut legends.
+Right-click a task row in the grid or in the timeline to open a menu of task actions. The items shown depend on the task and on what is selected. The menu is not available in read-only mode. On the project’s top row and in the Global Workspace, most items are not offered.
 
-![Screenshot of the right-click context menu showing Choose Assignee, Create Baseline, Delete, Indent, Outdent, Reschedule, Full Screen, and Expand/Collapse with shortcuts](https://klient.com/wp-content/uploads/2026/07/project-workspace-right-click-context-menu.png)
+![Screenshot of the task right-click context menu showing Add Task Above, Add Task Below, Choose Assignee, Move Task, Copy Task(s), Paste Task(s), Outdent, Update Status, Mass Update Projects & Tasks Name, Delete Task, and Shortcut Legends](https://klient.com/wp-content/uploads/2026/07/project-workspace-right-click-context-menu.png)
 
 #### Context Menu Actions
 
+- **Subtasks** — expand the task’s subtasks One Level, Two Levels, or All Levels (only on tasks that have subtasks; unavailable while a task filter is applied)
+- **Add Task Above / Add Task Below** — insert a new task next to this one
+- **Choose Assignee** — open the Choose Assignees dialog
+- **Move Task** — pick a new parent for this task in the Move dialog; the task becomes its last subtask (unavailable while a column sort is applied or when Display Assigned Tasks Only is enabled)
+- **Project Import Wizard** — open the Project Import Wizard from this task
+- **Copy Task(s) / Paste Task(s)** — Paste Task(s) appears only after you copy tasks
+- **Indent / Outdent** — for a single task, Indent needs a task above it at the same level and Outdent is not offered on top-level tasks; both are unavailable while a column sort is applied
+- **Update Status** — set Status (Krow__Status__c) on the selected tasks, up to 15 at a time
+- **Mass Update [column name]** — update the column you right-clicked; offered on most editable columns, but not on WBS, Status, Assignees, Predecessors, Task Indicators, Task Start Date, Task Due Date, Task Constraint Date, or read-only, formula, lookup, and rich-text columns
+- **Delete Task / Delete Tasks**
+- **Shortcut Legends** — show the keyboard shortcuts
+
+With several tasks selected, Subtasks, Move Task, and Project Import Wizard are hidden. In Resource View, Add Task Above/Below, Move Task, Paste Task(s), Indent, and Outdent are hidden.
+
+#### Toolbar Actions Menu
+
+The **Actions** menu in the toolbar holds task and project actions, including some that are not in the right-click menu. Choose Assignee, Delete, Indent, and Outdent act on the selected tasks and need at least one selected task.
+
 - **Choose Assignee**
-- **Create Baseline**
-- **Delete Tasks**
-- **Indent / Outdent**
-- **Reschedule Tasks**
-- **Toggle Full Screen**
-- **Expand All / Collapse All**
+- **Create Baseline** (see 8.1 Baselines)
+- **Delete Tasks (Delete)**
+- **Indent Tasks (Shift + Right Arrow) / Outdent Tasks (Shift + Left Arrow)** — unavailable while a column sort is applied or when Display Assigned Tasks Only is enabled
+- **Project Import Wizard**
+- **Reschedule Tasks** — recalculate task dates from their dependencies (auto-scheduling)
+- **Transpose Project**
 
----
-
-### 5.5 Expand/Collapse All
-
-Show or hide the entire task hierarchy in one action. Click the Expand All control in the toolbar to reveal all subtasks, or Collapse All to show only top-level items.
+In the Global Workspace the Actions menu shows only Transpose Project. In read-only mode, everything except Project Import Wizard and Reschedule Tasks is disabled.
 
 ---
 
@@ -515,6 +533,10 @@ Right-click column headers for quick filters, column wrap, sort, hide, resize, a
 - **Hide Column**
 - **Resize**
 - **Pin** — pin column to the left edge
+
+#### Tips
+
+- The column list includes a **Predecessors** entry — enable it here to work with task dependencies directly in the grid (see 8.5 Predecessors Column).
 
 ---
 
@@ -601,7 +623,7 @@ Export workspace data as CSV, PDF, PNG, or MS Project format.
 
 1. Configure your workspace view
 2. Click **Export** in the toolbar
-3. Choose: **CSV** (grid data), **PDF** (visual layout), **PNG** (image), or **MS Project** (XML)
+3. Choose: **CSV** (grid data), **PDF** (visual layout), **MS Project** (XML)
 
 #### Tips
 
@@ -614,7 +636,7 @@ Export workspace data as CSV, PDF, PNG, or MS Project format.
 
 ### 8.1 Baselines
 
-Create project baselines and compare actual progress against the planned schedule. Right-click → Create Baseline to snapshot the current schedule. Toggle the Baseline overlay to visually compare planned vs. actual dates.
+Create project baselines and compare actual progress against the planned schedule. Open the **Actions** menu in the toolbar, click **Create Baseline**, enter a Description, and optionally check **Set as Baseline** to mark it as the project’s baseline (this clears Set as Baseline on the project’s other baselines). Checking it also copies each task’s current Start Date and Due Date into its Planned Start Date (Krow__Planned_Start_Date__c) and Planned Due Date (Krow__Planned_Due_Date__c). Then turn on **Baseline** in **Toggle Options** to show those Planned dates as a bar beneath each task. Create Baseline is not available in the Global Workspace or in read-only mode.
 
 ---
 
@@ -642,6 +664,49 @@ Create task dependencies from the timeline and track key milestones with visual 
 
 Visual status badges, color coding for priority and status, and progress tracking on task bars. Toggle Task Indicators on/off via the toolbar. [XXX - Verify exact color mapping and available indicator types]
 
+#### Chatter Indicator
+
+A **Chatter** icon appears in the Task Indicators column for any task with at least one Chatter post or comment (automated field-tracking posts don't count). Hover over it for the tooltip **"Task has Chatter Post/Comment"**; click it to open the task's side panel directly to the Chatter tab. In the column, it sits between the attachment icon and the checklist icon.
+
+---
+
+### 8.5 Predecessors Column
+
+Add and edit task dependencies directly in the grid using a validated WBS+type shorthand, without leaving the Grid View.
+
+#### What it does
+
+Surfaces the **Predecessors** column in the grid's column chooser (it existed before but was off by default and easy to miss) and replaces its raw-WBS text box with a validated inline editor. Type comma-separated `WBS+type` tokens — e.g. `3FS, 5SS` — to link the current task to predecessor tasks 3 (Finish-to-Start) and 5 (Start-to-Start).
+
+#### Who it's for
+
+Project Managers who want to view and manage task dependencies directly in the grid, without opening the Predecessor tab on each task's side panel.
+
+#### Why use it
+
+Manage dependencies for many tasks at a glance, in the same grid where you already manage WBS and scheduling — instead of opening the side panel one task at a time.
+
+![Screenshot of the Workspace grid's Predecessors column showing two examples: task 3.2 with a single predecessor "3.1FS", and task 3.3 with two comma-separated predecessors "3.1FS,3.2SS", with the Gantt timeline showing the resulting dependency arrow](https://klient.com/wp-content/uploads/2026/09/project-workspace-predecessors-column-wbs-type-editor-2-scaled.png)
+
+#### How to Use It
+
+1. Right-click any column header and enable **Predecessors** from the column list (see 5.6 Column Header Right-Click Menu) — it is not shown by default.
+2. Click a task's Predecessors cell and type one or more tokens separated by commas: the predecessor's **WBS number** immediately followed by a two-letter **type code** — `FS` (Finish-to-Start), `SS` (Start-to-Start), `FF` (Finish-to-Finish), or `SF` (Start-to-Finish). Omit the type to default to `FS` (e.g. `3` is treated as `3FS`). The screenshot above shows both cases: one task with a single predecessor (`3.1FS`) and another with two (`3.1FS,3.2SS`).
+3. Start typing a WBS number to get matching-task autocomplete suggestions.
+4. Press Enter or click away to save. Your entries are compared to the task's existing links by task and type: new entries create links, removed entries delete them, and changing only the type updates the existing link, keeping its lag.
+
+#### Validation
+
+If any token references an unknown WBS number, uses an invalid type code, references the task itself, or would create a circular dependency, a toast notification reports the problem (for example, **"Invalid entry ... - use WBS or WBS+type (e.g. "3FS")"**) and the cell stays open so you can fix it — nothing is saved until every token is valid.
+
+You can list the same predecessor more than once with different types, e.g. `3FS, 3FF`. Listing the same WBS with the same type twice (`3FS, 3FS`, or `3, 3FS`, since a bare WBS means FS) is reported the same way (**"... is entered more than once - the same WBS can only be listed once per link type"**).
+
+#### Tips
+
+- This column edits WBS and dependency type only. **Lag** is still set on the Predecessor tab of the task's side panel (see the Task Side Panel Feature Reference) and is preserved when you edit a task's predecessors from this column.
+- **Tasks with children (subtasks) cannot be linked from this column yet** — the backend does not yet support dependencies on parent tasks, so this is blocked here to avoid links that would silently disappear on reload. Use the Predecessor tab for those tasks in the meantime.
+- In the **Global view** (see 1.1 Global Workspace) the column shows each task's predecessors, numbered within its own project, but is read-only. Open the project to edit them.
+
 ---
 
 ## Quick Reference Index
@@ -665,7 +730,7 @@ Visual status badges, color coding for priority and status, and progress trackin
 | 5.1 | Toggle Options | Toolbar | Timeline overlays |
 | 5.2 | Full Screen | Toolbar | Maximize workspace |
 | 5.3 | Search | Toolbar | Find tasks |
-| 5.4 | Right-Click Menu | Toolbar | All actions |
+| 5.4 | Right-Click Menu | Toolbar | Task actions; also lists the Actions menu |
 | 5.5 | Expand/Collapse | Toolbar | Toggle hierarchy |
 | 5.6 | Column Header Menu | Toolbar | Quick filters, wrap, sort |
 | 6.1 | Keyboard Shortcuts | Productivity | All shortcuts |
@@ -676,5 +741,6 @@ Visual status badges, color coding for priority and status, and progress trackin
 | 8.2 | Critical Path | Tracking | Schedule-critical tasks |
 | 8.3 | Dependencies | Tracking | Link tasks, milestones |
 | 8.4 | Task Indicators | Tracking | Visual status badges |
+| 8.5 | Predecessors Column | Tracking | Edit dependencies inline via WBS+type |
 
-**Total Features: 28**
+**Total Features: 29**

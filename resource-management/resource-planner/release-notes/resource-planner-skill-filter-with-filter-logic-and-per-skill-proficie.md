@@ -3,8 +3,8 @@ title: "🔥💡 Resource Planner - Skill Filter with Filter Logic & Per-Skill P
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjMcKAK"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ApkPKAS"
 keywords: "resource planner, skill filter, filter logic, AND OR, parentheses, proficiency, skill grouping, staffing, match all skills"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, skill filter, filter logic, AND OR, parentheses, pr
 
 > Combine skills in the Resource Planner Skill(s) filter using your own filter logic — AND, OR and parentheses — plus a proficiency rule per skill.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjMcKAK)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ApkPKAS)*
 
 ---
 

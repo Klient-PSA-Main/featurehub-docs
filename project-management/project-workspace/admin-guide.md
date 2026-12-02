@@ -3,16 +3,16 @@ title: "Project Workspace - Admin Guide"
 type: "Admin Guide"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-02-26"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xZBKAY"
-keywords: "project workspace admin guide, field sets, custom settings, workspace LWC, Lightning App Builder, Experience Cloud, read only mode, allow export, grid columns, task details, deployment checklist"
+published: "2026-10-09"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xZBKAY"
+keywords: "project workspace admin guide, field sets, custom settings, workspace LWC, Lightning App Builder, Experience Cloud, read only mode, allow export, grid columns, task details, deployment checklist, assignment view field set, AssignmentUI_Fields"
 ---
 
 # Project Workspace - Admin Guide
 
 > Setup, configuration, and troubleshooting guide for Salesforce administrators. Covers workspace access, field sets, custom settings, embedding the workspace LWC, and deployment checklist.
 
-*Admin Guide · [Project Workspace](README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xZBKAY)*
+*Admin Guide · [Project Workspace](README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xZBKAY)*
 
 ---
 
@@ -46,9 +46,9 @@ No additional permission set assignment is required for basic workspace access.
 
 ↓
 
-**Why:** Field sets control which columns and fields are available in the workspace grid, project list, and Task Side Panel.
+**Why:** Field sets control which columns and fields are available in the workspace grid, project list, Task Side Panel, and Assignment view column headers.
 
-Three field sets control the workspace display:
+Four field sets control the workspace display:
 
 #### Field Set 1: Grid Columns (Krow__Grid_Columns) on Klient Task (Krow__Task__c)
 
@@ -90,13 +90,23 @@ Over 700 fields are available for the GWorkspace Project Columns field set.
 
 ![Screenshot of the Field Set editor showing the GWorkspace Project Columns field set on Klient Project with default fields like Name, Project Status, and Estimated Hours](https://klient.com/wp-content/uploads/2026/07/project-workspace-gworkspace-project-columns-field-set-scaled.png)
 
+#### Field Set 4: AssignmentUI Fields (Krow__AssignmentUI_Fields) on Project Assignment (Krow__Project_Assignment__c)
+
+Controls which Project Assignment fields appear in the header of each column in the Project Workspace Assignment view.
+
+1. Navigate to **Setup → Object Manager → Project Assignment** (Krow__Project_Assignment__c)
+2. Click **Field Sets** in the left sidebar
+3. Click **AssignmentUI_Fields** (Krow__AssignmentUI_Fields)
+4. Drag fields from **Available Fields** to **In the Field Set**
+5. Click **SaveTip:** Keep it to 3 to 5 fields; every field is added to each column header.
+
 ### Step 3: Configure Custom Settings
 
 ↓
 
 **Why:** Custom settings control workspace behavior such as read-only mode, default columns, and export availability.
 
-#### Klient User Configuration (Krow__Klient_User_Configuration__c) — Per-User Settings
+#### Klient User Configuration (Krow__Krow_User_Configuration__c) — Per-User Settings
 
 **Enable Read Only Mode Gantt (Krow__Enable_Read_Only_Mode_Gantt__c)**
 
@@ -118,18 +128,18 @@ Over 700 fields are available for the GWorkspace Project Columns field set.
 2. Enter column configuration in the **Gantt Columns** field [XXX - Verify exact format: comma-separated field names or JSON]
 3. Click **Save**
 
-#### Klient Configuration (Krow__Klient_Configuration__c) — Org-Wide Settings
+#### Klient Configuration (Krow__Krow_Configuration__c) — Org-Wide Settings
 
-**Allow Export (Krow__Allow_Export__c)**
+**Allow Export (Krow__Allow_Gantt_Export__c)**
 
 - **Type:** Checkbox
-- **Default:** [XXX - Verify default value]
+- **Default:** Unchecked
 - **Effect:** When checked, the Export button appears in the workspace toolbar.
 - **Note:** Exporting shares data with a third-party service for processing. Review your organization's data policy before enabling.
 
 1. Navigate to **Setup → Custom Settings**
 2. Click **Manage** next to **Klient Configuration**
-3. Click **Edit** on the organization-level default
+3. Click **Edit** next to the **Default** record
 4. Check **Allow Export**
 5. Click **Save**
 

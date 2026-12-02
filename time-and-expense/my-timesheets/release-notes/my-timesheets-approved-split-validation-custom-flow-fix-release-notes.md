@@ -3,8 +3,8 @@ title: "My Timesheets - Approved Split Validation Custom Flow Fix - Release Note
 type: "Release Notes"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E04JKAS"
+published: "2026-06-24"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AT2LKAW"
 keywords: "my timesheets, timesheet, timesheet details, timesheet splits, approved splits, validation, daily rates, custom flow, rate update, bug fix, 51.9, validateLockedSplits"
 ---
 
@@ -12,7 +12,7 @@ keywords: "my timesheets, timesheet, timesheet details, timesheet splits, approv
 
 > Release 51.9 bug fix: the validation that blocks edits to Timesheet Details with approved Timesheet Splits no longer errors on legitimate Daily Rate updates made by custom flows.
 
-*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E04JKAS)*
+*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AT2LKAW)*
 
 ---
 

@@ -3,8 +3,8 @@ title: "Resource Planner - Release Notes"
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-03-20"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xpJKAQ"
+published: "2026-06-12"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xpJKAQ"
 keywords: "resource planner, resource planning, resource allocation, capacity planning, utilization tracking, project staffing, PAS, TAS, time-based scheduling, distribute evenly, swap resource, compare resources, color coding"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, resource planning, resource allocation, capacity pl
 
 > The Resource Planner provides a comprehensive visual planning interface for allocating resources to projects, scheduling task assignments, and tracking utilization — all within the Salesforce platform.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xpJKAQ)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xpJKAQ)*
 
 ---
 

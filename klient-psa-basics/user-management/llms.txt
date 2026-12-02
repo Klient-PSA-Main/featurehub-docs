@@ -1,0 +1,7 @@
+# User Management
+
+> Yes. Create a Project Resource for the client and leave its User field blank. Only people who log in to Klient PSA need a Salesforce User.
+
+- [Can I assign tasks to a client who has no Salesforce license?](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/klient-psa-basics/user-management/faq/can-i-assign-tasks-to-a-client-who-has-no-salesforce-license.md) (FAQ): Yes. Create a Project Resource for the client and leave its User field blank. Only people who log in to Klient PSA need a Salesforce User.
+- [Klient PSA User Deactivation — Step-by-Step Checklist](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/klient-psa-basics/user-management/faq/klient-psa-user-deactivation-step-by-step-checklist.md) (FAQ): Step-by-step checklist for safely deactivating a Klient PSA user — covers freezing access, resource cleanup, pending approvals, project manager transfer, automations, and license r
+- [What is the “Klient Admin” user (psusername+…@klient.com) in my Salesforce org, and can I deactivate it?](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/klient-psa-basics/user-management/faq/what-is-the-klient-admin-user-psusername-klient-com-in-my-salesforce-o.md) (FAQ): The Klient Admin user is for paid Professional Services work only. You can deactivate it once that work is finished, after checking scheduled jobs and dashboards.

@@ -3,16 +3,16 @@ title: "Project Workspace - Milestone Duration - Release Notes"
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-09-29"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000009iLBKAY"
+published: "2026-07-30"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000009iLBKAY"
 keywords: "milestone duration, point-in-time milestone, milestone diamond, gantt milestone, klient configuration, project workspace, milestone configuration"
 ---
 
 # Project Workspace - Milestone Duration - Release Notes
 
-> Release notes for Milestone Duration support in the Project Workspace. Covers the new Milestone Duration setting in Klient Configuration, 0-duration milestone behavior, predecessor link handling, and duration preservation on convert/unmark.
+> Release notes for Milestone Duration support in the Project Workspace. Covers the new Milestone Duration setting in Klient Configuration, 0-duration milestone behavior, predecessor link handling, and duration preservatio
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000009iLBKAY)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000009iLBKAY)*
 
 ---
 

@@ -3,8 +3,8 @@ title: "Resource Planner - Assignment Schedule Deletion Sync Fix - Release Notes
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjL0KAK"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AquzKAC"
 keywords: "resource planner, task assignment schedule, project assignment schedule, delete schedule, assignment schedule sync, resource management, Salesforce"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, task assignment schedule, project assignment schedu
 
 > Deleting a Task Assignment Schedule in the Resource Planner now also removes the related Project Assignment Schedule.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjL0KAK)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AquzKAC)*
 
 ---
 

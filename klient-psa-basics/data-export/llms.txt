@@ -1,0 +1,5 @@
+# Data Export
+
+> How to back up every Klient PSA record before your licences end, remove your own dependencies on Klient objects, and uninstall the package without losing data.
+
+- [What should I do with my data if my company stops using Klient PSA?](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/klient-psa-basics/data-export/faq/what-should-i-do-with-my-data-if-my-company-stops-using-klient-psa.md) (FAQ): How to back up every Klient PSA record before your licences end, remove your own dependencies on Klient objects, and uninstall the package without losing data.

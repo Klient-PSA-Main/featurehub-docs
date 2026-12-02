@@ -3,8 +3,8 @@ title: "Project Workspace - Ctrl+Delete Duplicate Confirmation Popup Fix - Relea
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjZVKA0"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000Ar4fKAC"
 keywords: "project workspace, grid view, task deletion, keyboard shortcuts, ctrl delete, confirmation dialog"
 ---
 
@@ -12,7 +12,7 @@ keywords: "project workspace, grid view, task deletion, keyboard shortcuts, ctrl
 
 > Ctrl+Delete on a task now shows the delete confirmation popup once instead of twice.
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjZVKA0)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000Ar4fKAC)*
 
 ---
 

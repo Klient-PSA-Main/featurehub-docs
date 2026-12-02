@@ -3,8 +3,8 @@ title: "My Timesheets: Weekly Time Tracking for Salesforce PSA"
 type: "Feature Spotlight"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-03-17"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N300000092yfKAA"
+published: "2026-08-27"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N300000092yfKAA"
 keywords: "Salesforce timesheet management, Salesforce PSA time tracking, weekly timesheet entry Salesforce, Klient PSA timesheets, project time tracking Salesforce, timesheet approval workflow Salesforce, billable hours tracking PSA"
 ---
 
@@ -12,7 +12,7 @@ keywords: "Salesforce timesheet management, Salesforce PSA time tracking, weekly
 
 > Track billable and non-billable hours with Klient PSA My Timesheets. Enter time weekly, submit for approval, and manage your project hours directly in Salesforce.
 
-*Feature Spotlight · [My Timesheets](README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N300000092yfKAA)*
+*Feature Spotlight · [My Timesheets](README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N300000092yfKAA)*
 
 ---
 

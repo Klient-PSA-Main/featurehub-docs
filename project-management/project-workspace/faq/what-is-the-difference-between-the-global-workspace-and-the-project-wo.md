@@ -4,7 +4,7 @@ type: "FAQ"
 feature: "Project Workspace"
 category: "Project Management"
 published: "2026-04-27"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xe1KAA"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xe1KAA"
 keywords: "project workspace, global workspace, project management, Salesforce PSA, portfolio view"
 ---
 
@@ -12,7 +12,7 @@ keywords: "project workspace, global workspace, project management, Salesforce P
 
 > The Global Workspace shows all projects in a single view for portfolio management, while the Project Workspace focuses on a single project's tasks, timeline, and assignments.
 
-*FAQ · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xe1KAA)*
+*FAQ · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xe1KAA)*
 
 ---
 

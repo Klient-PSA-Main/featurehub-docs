@@ -3,8 +3,8 @@ title: "Project Workspace - Zero-Duration Milestone Predecessor Lag Fix - Releas
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjRSKA0"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AqyDKAS"
 keywords: "project workspace, milestone, zero-duration milestone, predecessor, finish to finish, start to finish, gantt scheduling, dependencies"
 ---
 
@@ -12,7 +12,7 @@ keywords: "project workspace, milestone, zero-duration milestone, predecessor, f
 
 > Zero-duration milestones with an FF or SF predecessor now land on the correct date instead of one day late.
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjRSKA0)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AqyDKAS)*
 
 ---
 

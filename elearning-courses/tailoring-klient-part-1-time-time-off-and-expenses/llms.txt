@@ -1,0 +1,5 @@
+# Tailoring Klient, Part 1: Time, Time Off & Expenses
+
+> Admin course: set up timesheets, approval processes, time off and expenses in Klient PSA so they match how your teams work.
+
+- [Tailoring Klient, Part 1: Time, Time Off & Expenses - eLearning](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/elearning-courses/tailoring-klient-part-1-time-time-off-and-expenses/elearning.md) (eLearning): Admin course: set up timesheets, approval processes, time off and expenses in Klient PSA so they match how your teams work.

@@ -3,8 +3,8 @@ title: "Resource Planner - Sync Schedule PAS Preservation Fix - Release Notes - 
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E04qKAC"
+published: "2026-06-23"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ALHhKAO"
 keywords: "resource planner, sync schedule, sync project task schedule, project assignment schedule, PAS, TAS, planned hours, Salesforce resource planning"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, sync schedule, sync project task schedule, project 
 
 > Klient PSA 51.7.1 fix: Sync Project/Task Schedule no longer deletes Project Assignment Schedules on assignments without Task Assignment Schedules.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E04qKAC)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ALHhKAO)*
 
 ---
 

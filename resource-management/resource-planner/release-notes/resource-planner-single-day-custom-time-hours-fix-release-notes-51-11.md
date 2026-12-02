@@ -3,14 +3,14 @@ title: "Resource Planner - Single-Day Custom Time Hours Fix - Release Notes - 51
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjMbKAK"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AqrlKAC"
 keywords: "resource planner, resource planning, resource allocation, capacity planning, utilization tracking, project staffing, PAS, TAS, time-based scheduling, distribute evenly, swap resource, compare resources, color coding, single-day schedule, start time, end time, scheduled hours"
 ---
 
 # Resource Planner - Single-Day Custom Time Hours Fix - Release Notes - 51.11
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjMbKAK)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AqrlKAC)*
 
 ---
 

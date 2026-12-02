@@ -3,16 +3,16 @@ title: "My Timesheets - eLearning"
 type: "eLearning"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000Fj1fKAC"
+published: "2026-10-31"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N300000092qbKAA"
 keywords: "my timesheets training, timesheet eLearning, time entry course, Klient PSA training"
 ---
 
 # My Timesheets - eLearning
 
-> Interactive course on My Timesheets: reading the weekly grid and its metrics, filling a week fast with Copy From Previous Week and Copy From Schedule, reshaping the view, adding daily notes, submitting and recalling, and fixing rejected time.
+> Interactive course on My Timesheets: reading the weekly grid and its metrics, filling a week fast with Copy From Previous Week and Copy From Schedule, reshaping the view, adding daily notes, submitting and recalling, and
 
-*eLearning · [My Timesheets](README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000Fj1fKAC)*
+*eLearning · [My Timesheets](README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N300000092qbKAA)*
 
 ---
 
@@ -79,7 +79,7 @@ Almost nobody should be adding rows by hand every Monday. Three buttons sit unde
 
 ![The My Timesheets grid with newly entered hours highlighted in yellow to mark unsaved changes, row totals of 20, 6 and 14 hours, green daily totals, and the Add Row, Copy From Previous Week and Copy From Schedule buttons beneath the grid.](https://klient.com/wp-content/uploads/2026/08/mytimesheets-unsaved.png)
 
-- **Copy From Previous Week** — brings in last week's project and task rows. It copies the *rows*, never the hours, so you get the structure and fill in this week's numbers.
+- **Copy From Previous Week** — brings in last week's project and task rows. By default it copies the *rows*, not the hours (an administrator can turn on **Copy Time Entries** in the Klient Timesheet Configuration custom setting to copy the hours too), so you get the structure and fill in this week's numbers.
 - **Copy From Schedule** — builds rows from what you are actually assigned to, which is the better choice when your work has changed since last week.
 - **Add Row** — one row at a time, for the thing nobody planned.
 
@@ -114,7 +114,8 @@ The **list icon** next to the gear opens **Group Rows**.
 ![The Group Rows panel opened from the list icon beside the resource picker, offering Group by Task and Group by Project toggles, both currently switched off.](https://klient.com/wp-content/uploads/2026/08/mytimesheets-group-rows.png)
 
 - **Group by Project** — collects every row for the same project together
-- **Group by Task** — groups by task instead
+- **Group by Task** — groups by task
+- The two toggles are independent: turn on either, both (project, then task within it) or neither. Klient remembers your choice from week to week, and the control is hidden in Comments Mode.
 
 ***A real use case.** Someone splitting a week across eight tasks on two projects has a wall of rows that all look alike. Grouping by project turns it into two readable blocks, and mis-keyed hours become obvious.*
 
@@ -125,7 +126,7 @@ Some teams need a description of the work, not just a number — consulting firm
 ![My Timesheets in Comments Mode, where project and task become separate stacked pickers and every day column gains a notes box beneath its hours, with two days already carrying written notes.](https://klient.com/wp-content/uploads/2026/08/mytimesheets-comments-mode.png)
 
 - Every day column gains a **notes box** underneath its hours, so you write one note per day per row
-- Project and task become **two stacked pickers** instead of one combined label, which makes long names readable
+- Project and task become **two stacked pickers** instead of one combined label, which makes long names readable, and if your administrator does not require tasks you can save a note without picking one
 - The pacing columns step aside to make room
 - Your hours are still there and still editable — this is the same timesheet, displayed differently
 
@@ -301,12 +302,12 @@ You are on the same three projects every week. What is the fastest way to set up
 
 Copy From Previous Week brings in last week's project and task rows without the hours, so the structure is there and you only type numbers. Copy From Schedule is the better choice when your assignments have changed since last week.
 
-Copy From Previous Week also copies last week's hours.
+With the default settings, Copy From Previous Week also copies last week's hours.
 
 - True
 - False
 
-False — it copies the rows only. That is deliberate: it would be far worse to submit last week's hours by accident than to type this week's. It does bring in every row though, so delete the ones you will not use before submitting.
+False — by default it copies the rows only. (An administrator can turn on Copy Time Entries in the Klient Timesheet Configuration custom setting to copy the hours as well.) The default is deliberate: it would be far worse to submit last week's hours by accident than to type this week's. It does bring in every row though, so delete the ones you will not use before submitting.
 
 Match each pacing column to what it tells you.
 
@@ -345,3 +346,14 @@ Which of these are good timesheet habits? Select all that apply.
 - Round every day to 8 hours so utilization always reads 100%
 
 The first five save time and produce data people can trust. The last two work against you: 0-hour rows clutter your approver's queue for no benefit, and rounding to hit a target makes billing, forecasting and utilization reporting all wrong at once.
+
+## Additional Resources
+
+Every resource linked in the lessons, plus a few more. Have a question this course didn't answer? Ask your organization's Klient administrator, or chat with KLARA, the Klient assistant, on the [Feature Hub Support page](https://krowsoftware.my.site.com/featurehub/support).
+
+📌 Knowledge article⚙️ Admin only
+
+- 📌 [My Timesheets - Quick Start Guide](https://krowsoftware.my.site.com/featurehub/article?urlName=my-timesheets-quick-start)
+- 📌 [My Timesheets - Feature Reference](https://krowsoftware.my.site.com/featurehub/article?urlName=my-timesheets-feature-reference)
+- 📌 [Mass Timesheet Operations - Feature Reference](https://krowsoftware.my.site.com/featurehub/article?urlName=mass-timesheet-operations-feature-reference)
+- ⚙️ [My Timesheets - Admin Guide](https://krowsoftware.my.site.com/featurehub/article?urlName=my-timesheets-admin-guide)

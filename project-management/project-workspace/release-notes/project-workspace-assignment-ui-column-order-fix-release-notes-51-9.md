@@ -3,8 +3,8 @@ title: "Project Workspace — Assignment UI Column Order Fix — Release Notes �
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E043KAC"
+published: "2026-06-24"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AOyjKAG"
 keywords: "project assignment columns, PA column order, assignment UI, workspace assignee columns, column reorder, move left, move right, column order persistence"
 ---
 
@@ -12,7 +12,7 @@ keywords: "project assignment columns, PA column order, assignment UI, workspace
 
 > Fixed: PA column order in the Workspace Assignment UI now persists correctly across sessions — drag-to-reorder and Move Left/Right changes are saved and restored on reload.
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E043KAC)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AOyjKAG)*
 
 ---
 

@@ -1,0 +1,5 @@
+# Klient AI Agents
+
+> A package upgrade updates the agent’s code, but not the agent you created from its script. If the release note says the agent script changed, download the new script from the agent’s Admin Guide, paste it into a new vers
+
+- [Klient AI Agents - How do I update my Klient agent after a package upgrade?](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/ai-agents/klient-ai-agents/faq/klient-ai-agents-how-do-i-update-my-klient-agent-after-a-package-upgra.md) (FAQ): A package upgrade updates the agent’s code, but not the agent you created from its script. If the release note says the agent script changed, download the new script from the agent

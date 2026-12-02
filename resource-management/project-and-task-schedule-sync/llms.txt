@@ -1,0 +1,5 @@
+# Project & Task Schedule Sync
+
+> Adding new Task Assignment Schedules now reliably updates Project Assignment Schedules when schedule sync is enabled.
+
+- [Project & Task Schedule Sync - Reliable Project Assignment Schedule Update - Release Notes - 51.11](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/resource-management/project-and-task-schedule-sync/release-notes/project-and-task-schedule-sync-reliable-project-assignment-schedule-up.md) (Release Notes): Adding new Task Assignment Schedules now reliably updates Project Assignment Schedules when schedule sync is enabled.

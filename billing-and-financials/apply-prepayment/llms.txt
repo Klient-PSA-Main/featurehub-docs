@@ -1,0 +1,5 @@
+# Apply Prepayment
+
+> A misspelled field label in Step 2 of the Apply Prepayment wizard now correctly reads "Prepayment."
+
+- [Apply Prepayment - Field Label Typo Fix - Release Notes - 51.11](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/billing-and-financials/apply-prepayment/release-notes/apply-prepayment-field-label-typo-fix-release-notes-51-11.md) (Release Notes): A misspelled field label in Step 2 of the Apply Prepayment wizard now correctly reads "Prepayment."

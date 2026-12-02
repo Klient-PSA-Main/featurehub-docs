@@ -3,14 +3,14 @@ title: "Resource Planner - Hide Holiday PTO Toggle and Row Height Fix - Release 
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-06-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000AFc5KAG"
+published: "2026-08-25"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AFc5KAG"
 keywords: "hide holiday pto toggle not working, pto still counted in totals, holiday hours in scheduled total, time off not excluded, white line between planner cells, hide pto no effect, exclude vacation hours planner, row height gap resource planner"
 ---
 
 # Resource Planner - Hide Holiday PTO Toggle and Row Height Fix - Release Notes - 51.7
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000AFc5KAG)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AFc5KAG)*
 
 ---
 

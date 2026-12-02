@@ -3,14 +3,14 @@ title: "My Timesheets - Holiday Cross-Month Split Validation Fix - Release Notes
 type: "Release Notes"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05AKAS"
+published: "2026-06-24"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ASvtKAG"
 keywords: "timesheet split, holiday timesheet, split timesheets by month, cross-month, timesheet master dates, work schedule, Salesforce timesheet"
 ---
 
 # My Timesheets - Holiday Cross-Month Split Validation Fix - Release Notes - 51.9
 
-*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05AKAS)*
+*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ASvtKAG)*
 
 ---
 

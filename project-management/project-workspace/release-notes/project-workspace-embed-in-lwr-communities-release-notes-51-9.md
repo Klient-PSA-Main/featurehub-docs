@@ -3,16 +3,16 @@ title: "Project Workspace — Embed in LWR Communities — Release Notes — 51.
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E03nKAC"
+published: "2026-06-25"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AVFRKA4"
 keywords: "project workspace, lwr, experience cloud, community, embed, gantt, public workspace, 51.9"
 ---
 
 # Project Workspace — Embed in LWR Communities — Release Notes — 51.9
 
-> Release notes for Klient PSA v51.9. A new Public Workspace Community Lightning Web Component lets admins embed the public Project Workspace (Gantt) directly on a Lightning Web Runtime (LWR) Experience Cloud community page. Configure the Project, Default Preset, and Height in Experience Builder. Renders for guest and community users.
+> Release notes for Klient PSA v51.9. A new Public Workspace Community Lightning Web Component lets admins embed the public Project Workspace (Gantt) directly on a Lightning Web Runtime (LWR) Experience Cloud community pag
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E03nKAC)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AVFRKA4)*
 
 ---
 

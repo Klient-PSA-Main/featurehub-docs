@@ -3,8 +3,8 @@ title: "Resource Planner - Monthly Edit Fixed Duration Warning - Release Notes -
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05WKAS"
+published: "2026-06-24"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ATC1KAO"
 keywords: "resource planner, monthly view, fixed duration, edit hours, scheduling mode, task assignment, weekly view, warning"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, monthly view, fixed duration, edit hours, schedulin
 
 > Editing hours from the Resource Planner monthly view on a Fixed Duration task now shows a clear message and is blocked, instead of silently saving a value that appeared to be ignored.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05WKAS)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ATC1KAO)*
 
 ---
 

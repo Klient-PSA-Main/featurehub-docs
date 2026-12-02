@@ -4,7 +4,7 @@ type: "FAQ"
 feature: "Resource Planner"
 category: "Resource Management"
 published: "2026-04-27"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008y0bKAA"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008y0bKAA"
 keywords: "resource planner, missing project, missing resource, project assignment, filters, date reside"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, missing project, missing resource, project assignme
 
 > Projects and resources must have active Project Assignments to appear on the Resource Planner. Check filters, Exclude from Planner flag, and Date Reside settings.
 
-*FAQ · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008y0bKAA)*
+*FAQ · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008y0bKAA)*
 
 ---
 

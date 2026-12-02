@@ -3,8 +3,8 @@ title: "🔥💡 Project Workspace - Copy/Paste Includes Assignees & Checklists 
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjHlKAK"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000Ar6HKAS"
 keywords: "project workspace, copy paste, duplicate task, task assignments, checklist items, grid view"
 ---
 
@@ -12,7 +12,7 @@ keywords: "project workspace, copy paste, duplicate task, task assignments, chec
 
 > Copy/pasting a task in Workspace now carries over its team assignees and checklist too, not just the task name.
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjHlKAK)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000Ar6HKAS)*
 
 ---
 

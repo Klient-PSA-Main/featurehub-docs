@@ -4,7 +4,7 @@ type: "FAQ"
 feature: "Resource Planner"
 category: "Resource Management"
 published: "2026-04-27"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008yAHKAY"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008yAHKAY"
 keywords: "resource planner, time-based scheduling, hours per week, hours per month, work schedule, scheduling"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, time-based scheduling, hours per week, hours per mo
 
 > Time-Based Scheduling lets you specify hours per week/month. The system auto-calculates daily hours from the resource's Work Schedule.
 
-*FAQ · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008yAHKAY)*
+*FAQ · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008yAHKAY)*
 
 ---
 

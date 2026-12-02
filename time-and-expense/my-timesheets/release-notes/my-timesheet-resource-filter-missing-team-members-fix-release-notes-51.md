@@ -3,14 +3,14 @@ title: "My Timesheet - Resource Filter Missing Team Members Fix - Release Notes 
 type: "Release Notes"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05GKAS"
+published: "2026-06-24"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ASsfKAG"
 keywords: "My Timesheet, resource filter, resource picklist, project owner, timesheet team members, Salesforce PSA"
 ---
 
 # My Timesheet - Resource Filter Missing Team Members Fix - Release Notes - 51.9
 
-*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05GKAS)*
+*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ASsfKAG)*
 
 ---
 

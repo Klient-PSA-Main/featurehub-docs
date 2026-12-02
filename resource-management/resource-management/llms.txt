@@ -1,0 +1,5 @@
+# Resource Management
+
+> Holiday schedules for inactive resources no longer appear in reports.
+
+- [Resource Management - Holiday Schedule Cleanup for Inactive Resources - Release Notes - 51.7](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/resource-management/resource-management/release-notes/resource-management-holiday-schedule-cleanup-for-inactive-resources-re.md) (Release Notes): Holiday schedules for inactive resources no longer appear in reports.

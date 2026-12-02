@@ -1,0 +1,5 @@
+# Creating Your First Project
+
+> 65-minute Use-Case course: follow Roxanne from a signed deal to a staffed Klient PSA project. The New Project page, the Project Import Wizard, the fields that drive billing and planning, adding the team, checking the res
+
+- [Creating Your First Project - eLearning](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/project-management/creating-your-first-project/elearning.md) (eLearning): 65-minute Use-Case course: follow Roxanne from a signed deal to a staffed Klient PSA project. The New Project page, the Project Import Wizard, the fields that drive billing and pla

@@ -3,8 +3,8 @@ title: "Project Workspace — Task Status Color Mapping Fix — Release Notes �
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05PKAS"
+published: "2026-06-24"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AP8PKAW"
 keywords: "task status color, color mapping, workspace status colors, task status, color coding, status indicator"
 ---
 
@@ -12,7 +12,7 @@ keywords: "task status color, color mapping, workspace status colors, task statu
 
 > Fixed: Custom task status color mappings configured by admins are now correctly applied to task rows in the Project Workspace.
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05PKAS)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AP8PKAW)*
 
 ---
 

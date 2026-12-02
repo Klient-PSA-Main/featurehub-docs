@@ -3,14 +3,14 @@ title: "My Timesheet - Task Selector Scroll Fix - Release Notes - 51.7"
 type: "Release Notes"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-06-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000AFU1KAO"
+published: "2026-08-25"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AFU1KAO"
 keywords: "can't scroll task selector, task dropdown cut off bottom, popover off screen last row, can't select task on bottom project, have to zoom out to pick task, project task picker hidden, task list overflows viewport, cannot choose task last row"
 ---
 
 # My Timesheet - Task Selector Scroll Fix - Release Notes - 51.7
 
-*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000AFU1KAO)*
+*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AFU1KAO)*
 
 ---
 

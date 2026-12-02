@@ -4,7 +4,7 @@ type: "FAQ"
 feature: "Resource Planner"
 category: "Resource Management"
 published: "2026-04-27"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008y2DKAQ"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008y2DKAQ"
 keywords: "resource planner views, planned view, scheduled view, utilization view, availability view, PAS, TAS, sync schedules"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner views, planned view, scheduled view, utilization vie
 
 > Planned = PAS (project-level allocation), Scheduled = TAS (task-level work), Utilization = percentage metrics, Availability = remaining capacity. Sync is one-way: TAS → PAS.
 
-*FAQ · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008y2DKAQ)*
+*FAQ · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008y2DKAQ)*
 
 ---
 

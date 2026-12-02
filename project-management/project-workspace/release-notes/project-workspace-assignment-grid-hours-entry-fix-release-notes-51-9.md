@@ -3,8 +3,8 @@ title: "Project Workspace - Assignment Grid Hours Entry Fix - Release Notes - 51
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05kKAC"
+published: "2026-06-24"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AP0LKAW"
 keywords: "project workspace, assignment grid, time entry, hours logging, workspace fix, Klient PSA"
 ---
 
@@ -12,7 +12,7 @@ keywords: "project workspace, assignment grid, time entry, hours logging, worksp
 
 > Release 51.9 fix: Clicking on hours cells in the Workspace Assignment grid now consistently activates inline time entry instead of opening the Task Side Panel.
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E05kKAC)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AP0LKAW)*
 
 ---
 

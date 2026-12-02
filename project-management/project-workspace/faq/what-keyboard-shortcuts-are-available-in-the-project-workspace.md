@@ -4,7 +4,7 @@ type: "FAQ"
 feature: "Project Workspace"
 category: "Project Management"
 published: "2026-04-27"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xkTKAQ"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xkTKAQ"
 keywords: "keyboard shortcuts, workspace shortcuts, task creation, indent, outdent, multi-select"
 ---
 
@@ -12,7 +12,7 @@ keywords: "keyboard shortcuts, workspace shortcuts, task creation, indent, outde
 
 > The Workspace includes comprehensive keyboard shortcuts for task creation, hierarchy management, multi-selection, deletion, and full screen. Right-click any task for the full shortcut legend.
 
-*FAQ · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xkTKAQ)*
+*FAQ · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xkTKAQ)*
 
 ---
 

@@ -4,7 +4,7 @@ type: "FAQ"
 feature: "My Timesheets"
 category: "Time & Expense"
 published: "2026-02-26"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N300000093DBKAY"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N300000093DBKAY"
 keywords: "delete row, copy from previous week, remove row, kebab menu, completed tasks"
 ---
 
@@ -12,7 +12,7 @@ keywords: "delete row, copy from previous week, remove row, kebab menu, complete
 
 > Click the kebab menu (three dots) on the row and select Delete Row. Rows for completed tasks copied via Copy From Previous Week may appear greyed out but can still be deleted via the kebab menu. 
 
-*FAQ · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N300000093DBKAY)*
+*FAQ · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N300000093DBKAY)*
 
 ---
 

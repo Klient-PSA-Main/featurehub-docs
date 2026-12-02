@@ -3,8 +3,8 @@ title: "Resource Planner - Project Filter Access Fix - Release Notes - 51.9"
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E045KAC"
+published: "2026-06-24"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AT0jKAG"
 keywords: "resource planner, project filter, project assignment, resource planning, filter access, unassigned projects"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, project filter, project assignment, resource planni
 
 > The Resource Planner Project filter now shows only projects you have an active project assignment on, instead of listing projects you aren't assigned to.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E045KAC)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AT0jKAG)*
 
 ---
 

@@ -1,0 +1,5 @@
+# Share Task With Manager
+
+> Updating a User's Manager no longer errors when Share Task With Manager is on and the user owns very many Klient tasks.
+
+- [Share Task With Manager - Manager Update Fix for High-Volume Task Owners - Release Notes - 51.11](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/klient-psa-basics/share-task-with-manager/release-notes/share-task-with-manager-manager-update-fix-for-high-volume-task-owners.md) (Release Notes): Updating a User's Manager no longer errors when Share Task With Manager is on and the user owns very many Klient tasks.

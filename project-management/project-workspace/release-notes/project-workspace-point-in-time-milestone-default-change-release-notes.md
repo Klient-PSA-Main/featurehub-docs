@@ -3,8 +3,8 @@ title: "Project Workspace — Point in Time Milestone Default Change — Release
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-06-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000ABLZKA4"
+published: "2026-08-25"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ABLZKA4"
 keywords: "milestone diamond default new install, point in time milestone enabled default, milestone marker out of the box, milestone displays as diamond automatically, default milestone setting new customers, gantt milestone point in time default"
 ---
 
@@ -12,7 +12,7 @@ keywords: "milestone diamond default new install, point in time milestone enable
 
 > Release notes for Klient PSA v51.7. The Point in Time Milestone custom setting now defaults to ON for new installs, ensuring milestone tasks display as point-in-time markers out of the box.
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000ABLZKA4)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ABLZKA4)*
 
 ---
 

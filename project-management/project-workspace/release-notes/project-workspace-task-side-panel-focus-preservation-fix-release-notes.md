@@ -3,8 +3,8 @@ title: "Project Workspace — Task Side Panel Focus Preservation Fix — Release
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E03iKAC"
+published: "2026-06-24"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AP5BKAW"
 keywords: "task side panel, row selection, workspace focus, line selection, grid scroll, yellow highlight, side panel focus"
 ---
 
@@ -12,7 +12,7 @@ keywords: "task side panel, row selection, workspace focus, line selection, grid
 
 > Fixed: Opening or closing the Task Side Panel no longer loses the selected row highlight in the Workspace grid or scrolls the view away from the selected task. Restores pre-51.6 behavior.
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E03iKAC)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AP5BKAW)*
 
 ---
 

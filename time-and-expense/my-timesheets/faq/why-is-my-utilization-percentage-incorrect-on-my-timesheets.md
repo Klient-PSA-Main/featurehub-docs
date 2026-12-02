@@ -4,15 +4,15 @@ type: "FAQ"
 feature: "My Timesheets"
 category: "Time & Expense"
 published: "2026-02-26"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N300000093EnKAI"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N300000093EnKAI"
 keywords: "utilization, percentage, work schedule, billable hours, utilization display"
 ---
 
 # Why is my utilization percentage incorrect on My Timesheets?
 
-> Utilization is calculated from your Work Schedule and logged hours for the week. Check that your Work Schedule is correctly assigned, that billable vs non-billable hours are categorized properly, and 
+> Utilization is calculated from your Work Schedule and logged hours for the week. Check that your Work Schedule is correctly assigned, that billable vs non-billable hours are categorized properly, and that you are compari
 
-*FAQ · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N300000093EnKAI)*
+*FAQ · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N300000093EnKAI)*
 
 ---
 

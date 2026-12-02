@@ -4,7 +4,7 @@ type: "FAQ"
 feature: "Project Workspace"
 category: "Project Management"
 published: "2026-04-27"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xnhKAA"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xnhKAA"
 keywords: "project workspace, Salesforce reports, dashboards, project management, comparison"
 ---
 
@@ -12,7 +12,7 @@ keywords: "project workspace, Salesforce reports, dashboards, project management
 
 > The Project Workspace is an interactive project management interface for real-time task management, while Salesforce reports and dashboards show static data visualizations.
 
-*FAQ · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xnhKAA)*
+*FAQ · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xnhKAA)*
 
 ---
 

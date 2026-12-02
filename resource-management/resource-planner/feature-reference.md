@@ -3,16 +3,16 @@ title: "Resource Planner - Feature Reference"
 type: "Feature Reference"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-09-29"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xu9KAA"
+published: "2026-10-21"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xu9KAA"
 keywords: "resource planner feature reference, planned view, scheduled view, utilization, availability, filtering, assignment management, swap resource, compare resources, time-based scheduling, distribute evenly, color coding, work schedules, holiday schedules, permission sets"
 ---
 
 # Resource Planner - Feature Reference
 
-> Comprehensive reference for every Resource Planner capability across 11 categories: planner modes, views and timeline, filtering and search, assignment management, task scheduling, display and visual options, navigation, resource comparison, work schedules and time off, utilization, and administration.
+> Comprehensive reference for every Resource Planner capability across 11 categories: planner modes, views and timeline, filtering and search, assignment management, task scheduling, display and visual options, navigation,
 
-*Feature Reference · [Resource Planner](README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xu9KAA)*
+*Feature Reference · [Resource Planner](README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xu9KAA)*
 
 ---
 
@@ -24,7 +24,7 @@ Comprehensive documentation for all Resource Planner capabilities organized by c
 
 Planner Access and Modes
 
-[1.1 Global Resource Planner](#feature-1-1) [1.2 Project Resource Planner](#feature-1-2) [1.3 My Resource Planner](#feature-1-3) [1.4 Resource Request Planner](#feature-1-4)
+[1.1 Global Resource Planner](#feature-1-1) [1.2 Project Resource Planner](#feature-1-2) [1.3 My Resource Planner](#feature-1-3) [1.4 Resource Request Planner](#feature-1-4) [1.5 Draft Mode](#feature-1-5)
 
 Views and Timeline
 
@@ -44,7 +44,7 @@ Task Assignment and Scheduling
 
 Display and Visual
 
-[6.1 Group By](#feature-6-1) [6.2 Group By Role](#feature-6-2) [6.3 Sort By Role](#feature-6-3) [6.4 Color Coding](#feature-6-4) [6.5 Status Colors](#feature-6-5) [6.6 Summary Row](#feature-6-6) [6.7 Hours/%](#feature-6-7) [6.8 Actual Hours](#feature-6-8)
+[6.1 Group By](#feature-6-1) [6.2 Group By Role](#feature-6-2) [6.3 Sort By Role](#feature-6-3) [6.4 Color Coding](#feature-6-4) [6.5 Status Colors](#feature-6-5) [6.6 Summary Row](#feature-6-6) [6.7 Hours/%](#feature-6-7) [6.8 Actual Hours](#feature-6-8) [6.9 Fields Below Task](#feature-6-9) [6.10 Fields Below Resource](#feature-6-10)
 
 Navigation and Controls
 
@@ -186,6 +186,39 @@ Streamlines the staffing process by combining request details, resource search, 
 - Filter by skills to find resources with specific competencies
 - The Compare Resources feature shows side-by-side cards for detailed evaluation
 
+### 1.5 Draft Mode
+
+A sandbox for the Resource Planner. Scheduling changes are applied to the grid on screen and held as pending changes; nothing is written to your records until you save.
+
+#### What it does
+
+Turns the planner into a local sandbox. Create, move, edit, reassign, split and delete gestures behave exactly as they do normally, but each one is staged rather than saved. Utilization, availability and over-scheduling validations recalculate against the pending changes, so the scenario can be judged in full before it is committed. Saving replays every staged change through the same validation the live planner uses; exiting discards them.
+
+#### Who it’s for
+
+Resource Managers and Project Managers who need to test an allocation scenario without affecting live schedules.
+
+#### Why use it
+
+Allows a staffing scenario to be built and compared end to end, then applied in a single action or abandoned with no trace left behind.
+
+#### How to Use It
+
+1. Open the **Resource Planner**
+2. Click the **Draft** toggle in the toolbar. A banner appears reading **Draft mode — changes are local until you save**
+3. Make scheduling changes as normal. The banner counter shows how many changes are **unsaved**
+4. Click the **unsaved** counter to open the list of pending changes, where each entry has its own **Discard** button
+5. Click **Undo** (or press Ctrl+Z) to reverse the most recent change
+6. Click **Save** to apply every staged change, or **Exit** to leave draft mode and discard them
+
+#### Tips
+
+- The planner can also be opened directly in draft mode by adding `?draft=1` to the planner URL
+- Filters and presets are locked while a draft is open
+- Switching between the Planned, Scheduled and Availability views mid-draft recalculates the cells using each view’s own rules
+- The Utilization view reports actuals, so staged changes do not alter it
+- If the server rejects one of the changes while saving, the draft is cleared and the planner reloads from the server. Changes that were already applied are kept; the rejected one has to be redone
+
 ## 2. Views and Timeline
 
 ### 2.1 Planned View (PAS)
@@ -282,7 +315,7 @@ Shows remaining resource capacity after scheduled work.
 
 #### What it does
 
-Displays how many hours each resource has available per time period. Calculates availability by subtracting scheduled hours from the resource’s Work Schedule hours. Supports Plan Availability (based on PAS) and Actual Availability (based on TAS) sub-views.
+Displays how many hours each resource has available per time period. Calculates availability by subtracting scheduled hours from the resource’s Work Schedule hours. Supports Plan Availability (based on PAS) and Actual Availability (based on TAS) sub-views. Turn on **Apply Target Utilization %**, which appears only in this view, to use the scheduled hours multiplied by the Work Schedule’s **Target Utilization %** as capacity instead. A blank or 0 target counts as 100%, so the numbers do not change.
 
 #### Who it’s for
 
@@ -924,11 +957,11 @@ Instantly identifies resource allocation issues through visual cues.
 
 ### 6.5 Status Colors
 
-Customizable colors for Project Status, PA Status, and TAS Status displayed on assignment blocks.
+Customizable colors for Project Status (the band beside each project name) and for Project Assignment Schedule and Task Assignment Schedule status (the assignment blocks).
 
 #### What it does
 
-Each assignment block on the grid is colored based on its status. Three separate color sets are available: Project Status colors, Project Assignment Status colors, and Task Assignment Status colors.
+Three separate color sets are available. **Project Status** colors fill only the band beside each project name; they do not color assignment blocks. Each assignment block takes the color of its schedule’s status: the Project Assignment Schedule (Krow__Project_Assignment_Schedule__c) status in the **Planned** view, and the Task Assignment Schedule (Krow__Task_Assignment_Schedule__c) status in the **Scheduled** view. When a schedule has no status, the status of its Project Assignment or Task Assignment is used. A Task Assignment with **Hold** (Krow__Hold__c) checked always shows yellow, whatever its status.
 
 #### Who it’s for
 
@@ -936,14 +969,14 @@ All planner users.
 
 #### How to Configure
 
-1. Open the **App Launcher** and search for **Colour Mapping**
+1. Open the **App Launcher** and search for **Color Mapping**
 2. Modify colors for each status value
-3. Colors apply across all planner views
+3. Colors apply to assignment blocks and project bands. Summary rows and availability cells use separate range colors, so they do not change with these settings.
 
 #### Tips
 
 - The system matches colors using the API name (not label) of custom Project Status values
-- If your custom status colors don’t match, verify the API name in the **Colour Mapping** configuration
+- If your custom status colors don’t match, verify the API name in the **Color Mapping** configuration
 
 ### 6.6 Summary Row
 
@@ -992,6 +1025,72 @@ Project Managers monitoring schedule adherence.
 
 1. Click the **Display Actual Hours** toggle in the toolbar
 2. Actual hours appear on the grid, allowing comparison with scheduled hours
+
+### 6.9 Fields Below Task Name
+
+A configurable line of Klient Task fields shown beneath each task name on the planner grid.
+
+#### What it does
+
+Shows the fields in the **Resource Planner - Fields Below Task Name** field set on Klient Task as one comma-separated line under each task name. Hovering over a value shows which field it comes from. Empty values are skipped, so a task with no values shows its name only.
+
+#### Who it’s for
+
+Resource Managers and planners who need task details such as dates, status, priority or hours while they plan.
+
+#### Why use it
+
+Read a task’s key details straight from the planning grid instead of opening the task or hovering over its information icon.
+
+![Global Resource Planner in the Scheduled view, with resource Bailey Noir expanded over the project Acme - SaaS Implementation and three task rows highlighted and labelled NEW IN 51.12: each task name - BUILD, DELIVER and TRAIN - carries a compact comma-separated line beneath it showing the configured Klient Task fields, for example 2026-02-12, 2026-09-23, In Progress, High, 40, 144 for start date, due date, status, priority, estimated hours and scheduled hours, with the timeline bars alongside staying aligned as the rows grow.](https://klient.com/wp-content/uploads/2026/09/resource-planner-fields-below-task-name-51-12-scaled.png)
+
+#### How to Use It
+
+1. Go to **Setup → Object Manager → Klient Task → Field Sets**
+2. Edit **Resource Planner - Fields Below Task Name**
+3. Add, remove or reorder fields, then save
+4. Open the Resource Planner and expand a project: the line appears under each task name
+
+#### Tips
+
+- By default the field set shows **Start Date**, **Due Date**, **Status**, **Priority**, **Estimated Hours** and **Scheduled Hours**
+- Works in the **Day**, **Week**, **Month** and **Quarter** views, grouped by **Role**, **Resource** or **Project**
+- Fields a user is not allowed to read are left out for that user
+- Task rows grow to fit the line; emptying the field set returns them to name only at their original height
+- Around five fields keeps each row easy to read
+
+### 6.10 Fields Below Resource Name
+
+A configurable line of Project Resource fields shown beneath each resource name on the planner grid.
+
+#### What it does
+
+Shows the fields in the **Resource Planner - Fields Below Resource Name** field set on Project Resource as one comma-separated line under each resource name. Hovering over a value shows which field it comes from. When the line is too long for the column it is shortened, and the information icon (ⓘ) on the resource row shows every field in full.
+
+#### Who it’s for
+
+Resource Managers and planners who need resource attributes such as role, region, practice or location while they plan.
+
+#### Why use it
+
+See the attributes that matter for a staffing decision straight from the planning grid, without opening the resource record.
+
+![Resource Planner grid where the resource Blake Gurpreet shows the configured Project Resource fields on a line beneath the name, highlighted and labelled NEW IN 51.11, with that same resource's information icon tooltip open alongside listing Project Role Integrator, Region Asia Pacific, Practice Managed Services, Location Remote and Organization Klient PSA as Label colon Value pairs](https://klient.com/wp-content/uploads/2026/08/resource-planner-fields-below-resource-name-tooltip-51-11.png)
+
+#### How to Use It
+
+1. Go to **Setup → Object Manager → Project Resource → Field Sets**
+2. Edit **Resource Planner - Fields Below Resource Name**
+3. Add, remove or reorder fields, then save
+4. Open the Resource Planner grouped by **Resource** or **Role**: the line appears under each resource name
+
+#### Tips
+
+- By default the field set shows **Project Role**, **Region**, **Practice**, **Location** and **Organization**
+- This line replaces the role line that used to appear under the resource name; Project Role is in the default field set, so the role stays visible
+- Empty values are skipped, and fields a user is not allowed to read are left out for that user
+- Emptying the field set restores the original role-only line
+- For the same kind of line under task names, see [6.9 Fields Below Task Name](#feature-6-9)
 
 ## 7. Navigation and Controls
 
@@ -1363,7 +1462,7 @@ Resource Schedules are resolved centrally, so every part of Klient that reads a 
 
 | Area | What reads the Resource Schedule |
 | --- | --- |
-| Resource Planner (Global, Project, My) | Capacity, availability, utilization percentages and the colour bands built on them, in Day, Week, Month and Quarter views — on resource rows, project rows and task rows alike. Inline cell edits and the week-total edit modal distribute against Resource Schedule hours. |
+| Resource Planner (Global, Project, My) | Capacity, availability, utilization percentages and the color bands built on them, in Day, Week, Month and Quarter views — on resource rows, project rows and task rows alike. Inline cell edits and the week-total edit modal distribute against Resource Schedule hours. |
 | Compare Resources | Available Hours for the compared period. |
 | Resource Request Planner | Capacity and availability when matching resources to a request. |
 | Task assignment scheduling | Hour distribution and the hours-to-percentage conversion, in every scheduling mode except Manual (Normal, Fixed Effort, Fixed Duration, % Actual Workday). Manual is unaffected because you enter the hours yourself. |
@@ -1525,6 +1624,7 @@ All out-of-the-box Klient Permission Set Groups include Resource Planner access.
 | 1.2 | Project Resource Planner | Planner Access and Modes | Project-scoped staffing management |
 | 1.3 | My Resource Planner | Planner Access and Modes | Personal schedule view |
 | 1.4 | Resource Request Planner | Planner Access and Modes | Fill staffing requests |
+| 1.5 | Draft Mode | Planner Access and Modes | Stage scheduling changes without saving them |
 | 2.1 | Planned View | Views and Timeline | High-level PAS allocation |
 | 2.2 | Scheduled View | Views and Timeline | Task-level TAS scheduling |
 | 2.3 | Utilization View | Views and Timeline | Percentage utilization metrics |
@@ -1558,6 +1658,8 @@ All out-of-the-box Klient Permission Set Groups include Resource Planner access.
 | 6.6 | Summary Row | Display and Visual | Aggregated capacity totals |
 | 6.7 | Hours/Percentage Toggle | Display and Visual | Format switching |
 | 6.8 | Display Actual Hours | Display and Visual | Plan vs. actual comparison |
+| 6.9 | Fields Below Task Name | Display and Visual | Task details under each task name |
+| 6.10 | Fields Below Resource Name | Display and Visual | Resource attributes under each resource name |
 | 7.1 | Calendar Widget and Date Picker | Navigation and Controls | Date navigation |
 | 7.2 | Full Screen | Navigation and Controls | Maximize grid space |
 | 7.3 | Expand / Collapse All | Navigation and Controls | Group visibility control |
@@ -1579,4 +1681,4 @@ All out-of-the-box Klient Permission Set Groups include Resource Planner access.
 | 11.3 | Field Sets | Configuration and Administration | Tooltip customization |
 | 11.4 | Permission Sets | Configuration and Administration | Access control |
 
-**Total Features: 52**
+**Total Features: 53**

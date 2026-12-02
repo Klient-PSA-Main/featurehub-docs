@@ -1,0 +1,6 @@
+# Timesheet Split
+
+> Build a Salesforce report on Timesheet Split, filter on the project, group by Project Resource and by month of the Date, and sum Hours.
+
+- [Timesheet Split - Inactive Resource Holiday Schedule Fix - Release Notes - 51.7](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/time-and-expense/timesheet-split/release-notes/timesheet-split-inactive-resource-holiday-schedule-fix-release-notes-5.md) (Release Notes)
+- [How do I report hours logged per resource per month on a project?](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/time-and-expense/timesheet-split/faq/how-do-i-report-hours-logged-per-resource-per-month-on-a-project.md) (FAQ): Build a Salesforce report on Timesheet Split, filter on the project, group by Project Resource and by month of the Date, and sum Hours.

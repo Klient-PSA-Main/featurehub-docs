@@ -3,16 +3,16 @@ title: "Project Workspace — Datetime Column Inline Editing — Release Notes �
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-06-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000ABJxKAO"
+published: "2026-08-25"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ABJxKAO"
 keywords: "edit datetime column in gantt, inline datetime picker workspace, set date and time in grid, edit custom datetime field, double click datetime cell, 24 hour time input limitation, change time on custom column, edit date without side panel"
 ---
 
 # Project Workspace — Datetime Column Inline Editing — Release Notes — 51.7
 
-> Release notes for Klient PSA v51.7. The Gantt grid now supports inline editing for custom datetime columns. Double-click a datetime cell to open a datetime picker directly in the grid. Integrated with undo/redo. 24h time input only.
+> Release notes for Klient PSA v51.7. The Gantt grid now supports inline editing for custom datetime columns. Double-click a datetime cell to open a datetime picker directly in the grid. Integrated with undo/redo. 24h time
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000ABJxKAO)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ABJxKAO)*
 
 ---
 

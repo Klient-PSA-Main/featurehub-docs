@@ -3,14 +3,14 @@ title: "💡 My Timesheets - Group Rows by Project - Release Notes - 51.11"
 type: "Release Notes"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FiiJKAS"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AhoTKAS"
 keywords: "My Timesheets, group rows, group by project, group by task, timesheet grouping, weekly timesheet, Klient PSA, time tracking"
 ---
 
 # 💡 My Timesheets - Group Rows by Project - Release Notes - 51.11
 
-*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FiiJKAS)*
+*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AhoTKAS)*
 
 ---
 

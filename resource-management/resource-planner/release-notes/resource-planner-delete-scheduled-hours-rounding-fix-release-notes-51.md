@@ -3,14 +3,14 @@ title: "Resource Planner - Delete Scheduled Hours Rounding Fix - Release Notes -
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-06-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000AFSPKA4"
+published: "2026-08-25"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AFSPKA4"
 keywords: "resource cannot be assigned a negative amount of hours, can't delete scheduled hours, negative hours error deleting schedule, delete schedule blocked validation, hour cannot be negative error, rounding error scheduled hours, remove scheduled hours fails, task assignment schedule delete error"
 ---
 
 # Resource Planner - Delete Scheduled Hours Rounding Fix - Release Notes - 51.7
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000AFSPKA4)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AFSPKA4)*
 
 ---
 

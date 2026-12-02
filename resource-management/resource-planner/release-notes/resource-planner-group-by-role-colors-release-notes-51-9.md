@@ -3,8 +3,8 @@ title: "Resource Planner - Group by Role Colors - Release Notes - 51.9"
 type: "Release Notes"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E04eKAC"
+published: "2026-07-16"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ATDdKAO"
 keywords: "resource planner, group by role, color coding, role colors, scheduling colors, utilization, availability, over-allocation"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, group by role, color coding, role colors, schedulin
 
 > The Resource Planner Group by Role view now color-codes role header rows using the same scheduling colors as individual resource rows, across all planner views.
 
-*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E04eKAC)*
+*Release Notes · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ATDdKAO)*
 
 ---
 

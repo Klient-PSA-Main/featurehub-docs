@@ -1,0 +1,144 @@
+# Klient PSA Basics & Objects
+
+> How Klient PSA is set up and what each object and field does.
+
+- [Account](account.md) — Account is a standard Salesforce object. Klient PSA adds custom fields to support project delivery, billing, and resource management. This reference documents t
+- [Account Code Mapping](account-code-mapping.md) — Reference for Krow__Account_Code_Mapping__c: account codes for QuickBooks/Xero plus Sage Intacct custom field mappings, with field dictionary and validation rul
+- [Add an Element to a Page Layout](add-an-element-to-a-page-layout.md) — Find out how to add a field or other element to the page layout of a Klient custom object after a software upgrade.
+- [Approval Processes Overview](approval-processes-overview.md) — Klient recommends you to set up Approval Processes to streamline the review and approval of records created by your users. Read this article to find out more.
+- [Assign Project Resources](assign-project-resources.md) — Now that you have modelized the project in your Klient environment, learn how to assign the work to the right team members with Task Assignments.
+- [Batched Time Rollups with Scheduler](batched-time-rollups-with-scheduler.md) — In order to maintain Klient performance when many timesheets, project assignments, and/or task assignments are being created and updated, Klient has created a p
+- [Billing Type](billing-type.md) — Reference for the Klient PSA Billing Type object (Krow__Billing_Type__c): billing method, default product, overage and pre-paid hours settings, and related reco
+- [Build a Project Estimate Using Proposals](build-a-project-estimate-using-proposals.md) — Estimate the scope, cost, revenue, and duration of your project, present this estimate to your customer and use it as a baseline to track the evolution of your 
+- [Capture an Invoice Payment](capture-an-invoice-payment.md) — Keep track of your finances by entering payments sent by customers into the platform.
+- [Clone Template Project API](clone-template-project-api.md)
+- [Color Mapping - Recommended Default Values](color-mapping-recommended-default-values.md) — You can customize the default colors of several items visible in the Workspace or Resource Planner in Klient PSA, such as Task Status, Priority, and Utilization
+- [Configure a Time Off Approval Process](configure-a-time-off-approval-process.md) — Find out how to create a basic Approval Process for the Time Off requests submitted by your users in Klient.
+- [Configure a Timesheet Approval Process](configure-a-timesheet-approval-process.md) — Find out how to create a basic Approval Process for the Timesheets submitted by your users in Klient.
+- [Configure an Expense Approval Process](configure-an-expense-approval-process.md) — Find out how to create a basic Approval Process for the Expenses submitted by your users in Klient.
+- [Configure Klient Surveys](configure-klient-surveys.md) — Follow these steps to configure your Klient environment in order to create and send surveys to your users.
+- [Configure the Advisory Bar](configure-the-advisory-bar.md) — Add the Advisory Bar Lightning component to your page layouts and give your users a quick and easy way to access our support resources.
+- [Configure the Invoice Workspace](configure-the-invoice-workspace.md) — Find out how to use the Invoice Workspace to quickly create invoices for your projects.
+- [Configure the Sage Intacct Integration](configure-the-sage-intacct-integration.md)
+- [Connect Klient to Your Accounting System](connect-klient-to-your-accounting-system.md) — Thanks to our accounting integrations, you can sync your Klient environment with some accounting software such as Sage, Xero, AccountingSeed or Intacct.
+- [Contract Line](contract-line.md) — Field reference for the Contract Line object (Krow__Contract_Line__c): the revenue lines of Revenue Recognition, how they are built and synced, billing and reve
+- [Contribute to a Project](contribute-to-a-project.md) — In the third chapter of our Getting Started series, you will learn how to keep track of your daily activities with Klient.
+- [Create a Calendar Event from a Klient Task](create-a-calendar-event-from-a-klient-task.md) — The calendar sync gives users the ability to create Salesforce Events from Klient Tasks. When Events are created, it uses the Task Dates and Start/End Times on 
+- [Create a Calendar Event from a Time Off request](create-a-calendar-event-from-a-time-off-request.md) — The calendar sync gives users the ability to create Salesforce Events from Time Off requests automatically
+- [Create a Klient Project](create-a-klient-project.md) — Discover the key elements of the Klient Project object and create the basic structure of your project.
+- [Create a Klient Survey](create-a-klient-survey.md) — Learn how to create a customized survey to send your customers and gain valuable business insight.
+- [Create a Klient Task from a Calendar Event](create-a-klient-task-from-a-calendar-event.md) — The calendar sync gives users the ability to create multiple Klient Tasks from multiple Salesforce Calendar Events. In this two-step process, you create the eve
+- [Create a Klient User](create-a-klient-user.md) — The following will walk you through the steps on creating a new user record for Klient
+- [Create and Manage Teams](create-and-manage-teams.md) — Find out more about managing your resources in Klient using our Team features.
+- [Create and Share a Project Status Report](create-and-share-a-project-status-report.md) — Use the Project Status Report to share your information about your project with customers and external stakeholders.
+- [Create Custom Permission Set Groups](create-custom-permission-set-groups.md) — Find out how to create your own Permission Set groups tailored to the specific needs of your organization.
+- [Create Klient Tasks from the Project Kanban](create-klient-tasks-from-the-project-kanban.md) — The Kanban is a visual tool that helps you track the progress of your project with intuitive click-and-drag functionalities. In this article, you will find out 
+- [Create Klient Tasks from the Project Workspace](create-klient-tasks-from-the-project-workspace.md) — Explore the Project Workspace, a Klient proprietary interface, and use it to divide your project into tasks and subtasks.
+- [Create Your First Projects in Klient](create-your-first-projects-in-klient.md) — The second chapter of our Getting Started series focuses on Klient Projects. You will learn how to create projects and tasks, and assign them to the right team 
+- [Customize the Invoice PDF](customize-the-invoice-pdf.md) — Configure the format of the Invoice PDF you send your customers and tailor it to your organization's branding.
+- [Edit a Klient Object Field Set](edit-a-klient-object-field-set.md) — Find out how to display fields to your users by adding them to an Object field set.
+- [Edit Invoices in the Invoice Workspace](edit-invoices-in-the-invoice-workspace.md) — Use our intuitive Invoice Workspace to review Invoices generated by Klient and remove or write off specific invoice lines.
+- [Expense](expense.md) — Reference for the Klient Expense object (Krow__Expense_Krow__c): field dictionary, roll-up totals, approval status, accounting-sync fields, and buttons.
+- [Expense Line](expense-line.md) — Reference for the Expense Line object (Krow__Expense_Line__c): an itemized cost line under an Expense, with amount, tax, allocation, billing, multi-currency and
+- [Expense Rate](expense-rate.md) — Reference for the Expense Rate object (Krow__Expense_Rate__c): the per-unit rate applied to an Expense Type, optionally scoped to a Project and effective-dated.
+- [Expense Type](expense-type.md) — Reference for the Krow__Expense_Type__c configuration object: fields controlling expense category behavior, limits, billable/reimbursable defaults, tax, and acc
+- [Filters and Presets](filters-and-presets.md) — Find out how to define filters and presets that control your view in the Workspace, Kanban and Resource Planner.
+- [Generate Customer Invoices](generate-customer-invoices.md) — Select a Project, Account and date range to create new invoices instantly.
+- [Generate Invoice API](generate-invoice-api.md) — Find out all the details and parameters of the GenerateInvoiceAPI Apex Action.
+- [Generate Invoice PDF API](generate-invoice-pdf-api.md) — Find out all the details and parameters of the GenerateInvoicePDFAPI Apex Action.
+- [Getting Started with Klient](getting-started-with-klient.md) — Are you new to Klient? Read on to begin your self-onboarding journey!
+- [Global Kanban Overview](global-kanban-overview.md) — This detailed overview will show you how to navigate on Klient's Global Kanban page.
+- [Global Workspace Overview](global-workspace-overview.md) — Find out how to get an overview of all your projects in Klient's Global Workspace.
+- [Grant Klient Support login access to your organization](grant-klient-support-login-access-to-your-organization.md) — Instructions for granting login access to Klient Support so that the Klient Support Team can access your org to investigate and assist.
+- [Holiday Dates](holiday-dates.md) — Holiday Dates are used within Holiday Schedules to specify the individual holidays observed by your organization.
+- [Holiday Schedule](holiday-schedule.md) — A Holiday Schedule is a collection of holidays observed by your company, stored as individual Holiday Date records.
+- [How to Schedule Resource Utilization](how-to-schedule-resource-utilization.md) — Scheduling your Utilization calculation job takes the onus off of your team in having to manually run utilization for reporting purposes. It is recommended that
+- [How to Upgrade Klient PSA](how-to-upgrade-klient-psa.md) — Learn how to upgrade Klient PSA to a new release: prerequisites, a recommended upgrade checklist, where to find your installation links in the Klient Feature Hu
+- [How to Use the Multi-Lingual PDF Invoice](how-to-use-the-multi-lingual-pdf-invoice.md)
+- [Initial Configuration](initial-configuration.md) — In this first chapter of our Self Onboarding program, we will guide you through the installation of Klient and the setup of your users and organizational data.
+- [Install the Klient Package](install-the-klient-package.md) — The very first step of your Klient onboarding journey: installing the Klient Package in your Salesforce environment!
+- [Invoice](invoice.md) — Field reference for the Invoice object (Krow__Invoice__c) in Klient PSA: billing fields, totals, tax, PDF formatting, accounting integrations, and child items.
+- [Invoice Additional Item](invoice-additional-item.md) — Reference for the Invoice Additional Item object (Krow__Invoice_Additional_Item__c): manual invoice lines for charges, products, prepayment credits, and write-o
+- [Invoice Expense Item](invoice-expense-item.md) — Object reference for Krow__Invoice_Expense_Item__c: the billing line tying a reimbursable expense to a Klient PSA Invoice for inclusion, tax, and accounting syn
+- [Invoice Fixed-Fee Item](invoice-fixed-fee-item.md) — Reference for Krow__Invoice_Fixed_Fee_Item__c: a fixed-fee line on a Klient Invoice covering amounts, pricing, tax, prepayment, write-off, and accounting fields
+- [Invoice Line Item](invoice-line-item.md) — Reference for the Invoice Line Item object (Krow__Invoice_Line_Item__c): a billable detail line on a Klient Invoice capturing hours, rate, tax, and amounts.
+- [Invoice Your Customers](invoice-your-customers.md) — Find out how to generate invoices, send them to your customers and keep track of payments.
+- [Klient Candidate Job Portal (Launch & Use)](klient-candidate-job-portal-launch-and-use.md) — Launch your Klient Candidate Job Portal website, so Candidates can apply to your Job Openings. This article helps you create a Candidate Job Portal and post Job
+- [Klient Permission Set Groups](klient-permission-set-groups.md) — Our permission set groups based on user profiles help you assign and manage access to your organization's data in a few clicks.
+- [Klient Project](klient-project.md) — The Klient Project object is at the core of all your project management activities in Klient PSA. This article provides a complete reference of all fields, comp
+- [Klient Reports and Dashboards](klient-reports-and-dashboards.md) — A brief description of all the Reports and Dashboards available out of the box with Klient.
+- [Klient Survey](klient-survey.md) — The Klient Survey object stores the configuration of a survey sent to your customers, including its questions and responses.
+- [Klient Survey Answer](klient-survey-answer.md) — The Klient Survey Answer object contains the answer to a specific question within a Klient Survey Response.
+- [Klient Survey Question](klient-survey-question.md) — The Klient Survey Question object contains the information for a specific question within a related Klient Survey.
+- [Klient Survey Response](klient-survey-response.md) — A Klient Survey Response is created for each survey recipient to store data about their response and related answers.
+- [Klient Task](klient-task.md) — The Klient Task object (Krow__Task__c) is the core building block of project execution in Klient PSA. It allows you to divide your project into several parts, t
+- [Klient Timesheet Configuration Custom Setting](klient-timesheet-configuration-custom-setting.md) — The Klient Timesheet Configuration custom setting allows you customize how timesheets work in Klient.
+- [Location](location.md) — Reference for the Klient PSA Location object (Krow__Location__c): a lightweight reference record storing a location name, created via the Onboarding Wizard.
+- [Log Time Against a Klient Project](log-time-against-a-klient-project.md) — Fill out your work Timesheet while simultaneously adding your billable time to the customer’s invoice.
+- [Mapping QuickBooks Online (QBO) Records to Klient Fields](mapping-quickbooks-online-qbo-records-to-klient-fields.md)
+- [Milestone Tasks](milestone-tasks.md) — Use Milestone Tasks to define key event within your Klient Project.
+- [Missing Timesheet Notification](missing-timesheet-notification.md)
+- [Mobile Timesheet](mobile-timesheet.md) — The Mobile Timesheet gives you a convenient way to log your time from a mobile device. Whether you’re on the road or simply prefer to log time with the Salesfor
+- [Organization](organization.md) — Reference for the Organization object (Krow__Organization__c) in Klient PSA: billing Company and Vendor record with logo, tax, invoicing, work schedule, and acc
+- [Payment](payment.md) — Reference for the Payment object (Krow__Payment__c): records an amount paid against a customer Invoice, with Account, Payment Date, and QuickBooks ID.
+- [Practice](practice.md) — The Practice object helps you classify and filter records (projects, resources) in Klient views and reports.
+- [Proficiency Rating](proficiency-rating.md) — Reference for the Proficiency Rating object (Krow__Proficiency_Rating__c): named skill-proficiency levels stored as percentage values.
+- [Project Analytics Component - Admin Guide](project-analytics-component-admin-guide.md) — Setup, configuration, and troubleshooting guide for Salesforce administrators
+- [Project Analytics Component - Feature Reference](project-analytics-component-feature-reference.md) — Comprehensive documentation for all Project Analytics capabilities organized by category.
+- [Project Analytics Component - Quick Start Guide](project-analytics-component-quick-start-guide.md) — Learn how to read and interpret the Project Analytics dashboard to monitor project health, hours utilization, and financial performance at a glance.
+- [Project and Task Filters](project-and-task-filters.md) — Learn how to filter projects and tasks in Klient PSA using standard filters, custom conditions, filter logic, and relative dates across Workspace and Kanban vie
+- [Project and Task Templates](project-and-task-templates.md) — Set up templates that will help you create new Klient Projects and related Klient Tasks in only a few clicks.
+- [Project Assignment](project-assignment.md) — Field dictionary, validation rules, layouts, and data model for the Klient PSA Project Assignment object (Krow__Project_Assignment__c).
+- [Project Board](project-board.md) — The Project Board is an easy way to manage your tasks from the Klient Projects tab. It allows you to group task cards into columns by a number of different attr
+- [Project Gantt - Presets](project-gantt-presets.md) — Apply pre-configured views to control the appearance of the Project Gantt display without having to reset preferences each time the Gantt is loaded. Quickly and
+- [Project Gantt - Task Filters](project-gantt-task-filters.md) — Task Filters level-up your Project Gantt display. Apply a standard filter option, or leverage custom filter logic to create your own, bespoke criteria, refining
+- [Project Kanban Overview](project-kanban-overview.md) — This detailed overview will show you how to navigate on Klient's Project Kanban page.
+- [Project Management Overview](project-management-overview.md) — You have completed the initial setup of your Klient PSA and are now ready to manage projects, but you need some pointers? Start with this overview of our main P
+- [Project Rate Card](project-rate-card.md) — Reference for the Project Rate Card object (Krow__Krow_Rate_Card__c): a reusable set of billing rates applied to projects to populate Bill Rates on assignments.
+- [Project Rate Card Role](project-rate-card-role.md) — Reference for the Project Rate Card Role object (Krow__Krow_Rate_Card_Role__c): a master-detail child of Project Rate Card linking a Role to a Bill Rate.
+- [Project Resource](project-resource.md) — The Project Resource object (Krow__Project_Resources__c) represents a person or placeholder resource in Klient PSA. It stores default rates, roles, and organiza
+- [Project Resource Plan Overview](project-resource-plan-overview.md) — Learn more about the Resource Plan, a convenient interface that provides you with a snapshot of your Klient Project's assignments and hours.
+- [Project Resource Team](project-resource-team.md) — Junction object linking a Project Resource to a Team, supporting multi-team membership with a Primary flag and derived team context fields.
+- [Project Role](project-role.md) — Reference for the Klient PSA Project Role object (Krow__Krow_Role__c): a role with Name and Active flag, looked up by Klient Tasks and resources.
+- [Project Workspace Overview](project-workspace-overview.md) — Find out how to use Klient's Project Workspace to manage your projects efficiently.
+- [Recommended Organization-Wide Default Sharing Settings](recommended-organization-wide-default-sharing-settings.md) — Review Klient's recommended default settings for Organization-Wide sharing of custom objects.
+- [Record Sharing and Visibility](record-sharing-and-visibility.md) — Learn more about the various settings and configurations that impact users' visibility of records in Klient.
+- [Region](region.md) — The Region object helps you classify and filter records in Klient views and reports by geographic region.
+- [Remove Unworked Scheduled Hours](remove-unworked-scheduled-hours.md)
+- [Request Time Off](request-time-off.md) — Keep your work schedule up to date by adding your time off in the system.
+- [Resource Planner Overview](resource-planner-overview.md) — Find out how to configure the Resource Planner and use it to schedule your projects
+- [Resource Utilization](resource-utilization.md) — Reference for the Resource Utilization object (Krow__Resource_Utilization__c): period hours, capacity, and the formula utilization percentages it derives.
+- [Revenue Recognition Detail Object Reference](revenue-recognition-detail-object-reference.md) — Field reference for the Revenue Recognition Detail object (Krow__Revenue_Recognition_Detail__c): posted revenue transactions, entry types, reversals and journal
+- [Revenue Recognition Summary Object Reference](revenue-recognition-summary-object-reference.md) — Field reference for the Revenue Recognition Summary object (Krow__Revenue_Recognition_Summary__c): revenue recognition runs, status, posting and reversal.
+- [Revenue Template Object Reference](revenue-template-object-reference.md) — Field reference for the Revenue Template object (Krow__Revenue_Template__c) in Klient PSA: template types, presets, revenue source, cap and the In Use lock.
+- [Review and Approve Timesheets](review-and-approve-timesheets.md) — Find out how to review and approve the Timesheets submitted by other users in your Klient environment.
+- [Scheduling Modes](scheduling-modes.md) — Find out more about Klient's different Scheduling Modes and how they can help you manage your employees' schedule and workload according to your needs.
+- [Send a Klient Survey and Review Responses](send-a-klient-survey-and-review-responses.md) — Send your customized Klient Surveys to customers and analyze their responses in order to make better business decisions.
+- [Send an Invoice PDF to Your Customer](send-an-invoice-pdf-to-your-customer.md) — Once your invoice is finalized, generate a professional-looking PDF and send it to your customer in a few clicks.
+- [Service Contract](service-contract.md) — Field reference for the Service Contract object (Krow__Contract__c): the contract header, how contracts are built and synced, and its billed, recognized, deferr
+- [Set Up Klient with the Onboarding Wizard](set-up-klient-with-the-onboarding-wizard.md) — The Onboarding Wizard is designed to help you through the initial configuration of your Klient organization.
+- [Set Up the Time Off Type Picklist](set-up-the-time-off-type-picklist.md) — Find out how to add your Time Off Type records to the Type picklist of your Time Off objects.
+- [Setup Objects Overview](setup-objects-overview.md) — Are you working on the initial configration of your Klient account? Read this brief description of the custom Klient objects that can help you set up your organ
+- [Skill & Certification](skill-and-certification.md) — The Skill & Certification object identifies the skills and certifications of your team members so you can plan resources more efficiently.
+- [Split Task Assignments](split-task-assignments.md) — You can split a Task Assignment if you want to assign it to a different Project Resource for only a part of its duration.
+- [Submit an Expense Report](submit-an-expense-report.md) — Send your work expenses for approval and reimbursement, and effortlessly include them in the project’s financials.
+- [Survey Scheduler](survey-scheduler.md) — Klient makes it easy to create, send, and report on surveys to gather feedback so that you can best serve your customers. Go one step further and schedule Klien
+- [Sync Klient Data with Sage Intacct](sync-klient-data-with-sage-intacct.md) — Find out how to connect Klient to your Sage Intacct account and streamline your invoicing process.
+- [Task Assignment](task-assignment.md) — Field dictionary, data model, and validation rules for the Klient PSA Task Assignment object (Krow__Task_Assignment__c), which assigns a resource to a task.
+- [Task Checklist](task-checklist.md) — The Task Checklist object lets you add to-do (checklist) items to a Klient Task, optionally driving task completion when all items are checked.
+- [Task Side Panel Overview](task-side-panel-overview.md) — Learn more about the different tabs of the Task Side Panel and how they can help you manage your Klient Tasks more efficiently.
+- [Team](team.md) — A Team groups Project Resources together for collective assignment to project work, with an optional Team Lead acting as the default task owner.
+- [Time Off](time-off.md) — The Time Off object represents a period during which a Project Resource is normally scheduled to be available but is not working.
+- [Time Off Type](time-off-type.md) — Configuration object that classifies time-off categories and controls whether each type is counted in resource utilization.
+- [Time-Off Split](time-off-split.md) — The Time-Off Split object represents a single day within a Time Off record.
+- [Timesheet](timesheet.md) — Reference for the Timesheet object (Krow__Timesheet__c): weekly time container per resource driving approval, utilization, billing, and cost.
+- [Timesheet Detail](timesheet-detail.md) — Object reference for Krow__Timesheet_Detail__c (Timesheet Detail) in Klient PSA: a weekly Timesheet line capturing daily hours, rates, notes and PTO/holiday fla
+- [Timesheet Split](timesheet-split.md) — Field reference for the Timesheet Split object (Krow__Timesheet_Split__c): the line-item breakdown of a Timesheet recording hours logged per date, project, and 
+- [Update a Klient Task’s Status](update-a-klient-task-s-status.md) — Use the Status field of your Klient Tasks to make sure your team has visibility on the project’s progress.
+- [Update the Help Text of a Field](update-the-help-text-of-a-field.md) — Find out how to edit the help text of a Klient custom field after a software upgrade.
+- [Update the Picklist Values of a Field](update-the-picklist-values-of-a-field.md) — Find out how to edit the picklist values of a Klient custom field after a software upgrade.
+- [Work Schedule](work-schedule.md) — Work Schedules are associated to Project Resources to define their weekly availability (planned hours per day).
+- [Workspace Assignment View](workspace-assignment-view.md) — Learn how to navigate through your project using the Assignment View of the Klient Workspace.
+- [Workspace Grid View](workspace-grid-view.md) — Learn how to navigate through your project using the Grid View of the Klient Project Workspace and Global Workspace.
+- [Workspace Timeline View](workspace-timeline-view.md) — Learn how to navigate through your project using the Chart View of the Klient Workspace.
+- [Xero Integration Overview](xero-integration-overview.md) — Find out how to connect Klient to your Xero account and streamline your invoicing process.

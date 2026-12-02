@@ -1,0 +1,5 @@
+# Packaging & Upgrade
+
+> 51.8 removes the Connected App from the Klient PSA package, fixing upgrade failures on Salesforce Summer '26.
+
+- [Connected App Removed from Package — Summer '26 Upgrade Fix](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/klient-psa-basics/packaging-and-upgrade/release-notes/connected-app-removed-from-package-summer-26-upgrade-fix.md) (Release Notes): 51.8 removes the Connected App from the Klient PSA package, fixing upgrade failures on Salesforce Summer '26.

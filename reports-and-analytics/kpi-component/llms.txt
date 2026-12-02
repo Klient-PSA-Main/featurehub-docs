@@ -1,0 +1,5 @@
+# KPI Component
+
+
+
+- [KPI Component - No Currency PSG Data Fix - Release Notes - 51.7](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/reports-and-analytics/kpi-component/release-notes/kpi-component-no-currency-psg-data-fix-release-notes-51-7.md) (Release Notes)

@@ -3,14 +3,14 @@ title: "My Timesheet - Save With No Changes Stuck Loading Fix - Release Notes - 
 type: "Release Notes"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-06-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000AFYrKAO"
+published: "2026-08-25"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AFYrKAO"
 keywords: "timesheet stuck loading, save button spinning forever, page frozen after saving timesheet, loading overlay won't go away, timesheet screen greyed out, can't click anything after save, save with no changes hangs, my timesheet not responding, blank loading screen, save button stays disabled"
 ---
 
 # My Timesheet - Save With No Changes Stuck Loading Fix - Release Notes - 51.7
 
-*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000AFYrKAO)*
+*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AFYrKAO)*
 
 ---
 

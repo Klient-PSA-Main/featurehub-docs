@@ -1,0 +1,5 @@
+# Vendor Invoice
+
+
+
+- [Vendor Invoice - Cost Rate on Vendor Line Items - Release Notes - 51.9](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/billing-and-financials/vendor-invoice/release-notes/vendor-invoice-cost-rate-on-vendor-line-items-release-notes-51-9.md) (Release Notes)

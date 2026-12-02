@@ -1,0 +1,7 @@
+# Mobile Timesheet
+
+> Log time from the Salesforce mobile app: see your week at a glance, log hours for one day or the whole week on one screen, and submit, with the same rules as the desktop.
+
+- [Mobile Timesheet - Feature Spotlight](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/time-and-expense/mobile-timesheet/feature-spotlight.md) (Feature Spotlight): Log time from the Salesforce mobile app: see your week at a glance, log hours for one day or the whole week on one screen, and submit, with the same rules as the desktop.
+- [Mobile Timesheet - Feature Reference](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/time-and-expense/mobile-timesheet/feature-reference.md) (Feature Reference): Comprehensive documentation for the Klient PSA Mobile Timesheet — access and setup, navigating the week, logging time by day or for a whole week, and submitting or recalling a time
+- [💡 Mobile Timesheet - Whole Week Entry - Release Notes - 51.11](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/time-and-expense/mobile-timesheet/release-notes/mobile-timesheet-whole-week-entry-release-notes-51-11.md) (Release Notes): New on the mobile timesheet: create a time entry for the whole week at once — pick a task, fill a per-day grid with a live week total, and save the whole week in one action.

@@ -1,0 +1,149 @@
+# Release Notes (general)
+
+> Release notes that are not filed under one feature.
+
+- [Global Kanban - Assignee Filter Avatar Fix - Release Notes - 51.11.3](global-kanban-assignee-filter-avatar-fix-release-notes-51-11-3.md) — The Kanban Assignees filter now shows real profile photos instead of initials, matching the task card avatars. Initials remain the fallback for people with no p
+- [New Project Page - Duplicate Project Assignment Fix - Release Notes - 51.7.1](new-project-page-duplicate-project-assignment-fix-release-notes-51-7-1.md) — Release notes for Klient PSA v51.7.1. Fixed: when the resource creating a project was also a member of the team assigned to it, two Project Assignments were cre
+- [Klient 51.6.5 Release Notes](klient-51-6-5-release-notes.md) — This release fixes issues with date picker on My Timesheet
+- [Klient 51.6.4 Release Notes](klient-51-6-4-release-notes.md) — This release fixes following issues with Snap Workspace - Increasing the field length of numeric field of Daily Snap object to accommodate large data Some Snap 
+- [Klient 51.6 Release Notes](klient-51-6-release-notes.md) — This release adds Jira Summary field to Jira Time tracker and also fixes issues with Global Workspace not loading for large projects along with issue with openi
+- [Klient 51.5 Release Notes](klient-51-5-release-notes.md) — This release delivers targeted improvements and fixes across Workspace, Timesheets, Resource Planner, and Invoicing — including 0-duration milestone tasks, Prac
+- [Klient 51.4.3 Release Notes](klient-51-4-3-release-notes.md) — This release adds fixes to the flow action of Snap Workspace for bulk snap generation and stamping timesheet splits on PA
+- [Klient 51.4 - BETA Release Notes](klient-51-4-beta-release-notes.md) — This release fixes issues with Snap Workspace and adds new enhancements "If you’d like to test this Beta version, email support@klient.com to request the upgrad
+- [Klient 51.3.3 - BETA Release Notes](klient-51-3-3-beta-release-notes.md) — This release fixes issues found in v51.3.1 testing If you’d like to test this Beta version, email support@klient.com to request the upgrade link (subject: 'v51.
+- [Klient 51.3.2 Release Notes](klient-51-3-2-release-notes.md) — This release fixes issues found in v51.3.1 testing
+- [Klient 51.3.1 - BETA Release Notes](klient-51-3-1-beta-release-notes.md) — If you’d like to test this Beta version, email support@klient.com to request the upgrade link (subject: 'v51.3 Beta upgrade link needed') This release fixes iss
+- [Klient 51.3 Release Notes](klient-51-3-release-notes.md) — This release transforms daily workflows with a modernized My Timesheet interface featuring intelligent grouping and enhanced Comment Mode editing, one-click AI 
+- [Klient 51.2.6 Release Notes](klient-51-2-6-release-notes.md) — This release fixes issue found in 51.2 testing
+- [Klient 51.2.5 - BETA Release Notes](klient-51-2-5-beta-release-notes.md) — ﻿If you’d like to test this Beta version, email support@klient.com to request the upgrade link (subject: 'v51.2 Beta upgrade link needed') ﻿This release fixes i
+- [Klient 51.2.4 - BETA Release Notes](klient-51-2-4-beta-release-notes.md) — ﻿If you’d like to test this Beta version, email support@klient.com to request the upgrade link (subject: 'v51.2 Beta upgrade link needed') This release fixes is
+- [Klient 51.2.3 - BETA Release Notes](klient-51-2-3-beta-release-notes.md) — ﻿If you’d like to test this Beta version, email support@klient.com to request the upgrade link (subject: 'v51.2 Beta upgrade link needed') This release fixes is
+- [Klient 51.2.2 - BETA Release Notes](klient-51-2-2-beta-release-notes.md) — This release fixes issues found in 51.2.1 testing
+- [Klient 51.2.1 Release Notes](klient-51-2-1-release-notes.md) — This release fixes issues found in 50.2 testing
+- [Klient 51.2 Release Notes](klient-51-2-release-notes.md) — This release streamlines scheduling and staffing with one-click reassignment of TAS/PAS directly in the Resource Planner, clearer resource comparisons through p
+- [Klient 51.1 Release Notes](klient-51-1-release-notes.md) — This release fixes issues with Outlook Integration on My Timesheet
+- [Klient 51.0 Release Notes](klient-51-0-release-notes.md) — This release introduces Snap Workspace which brings point-in-time project analytics to Klient PSA allowing users to create snapshots of project data, track perf
+- [Klient 50.11.4 Release Notes](klient-50-11-4-release-notes.md) — This releasee fixes issues found in v50.11.3 testing
+- [Klient 50.11.3 Release Notes](klient-50-11-3-release-notes.md) — This release fixes issues found in v50.11.2 testing
+- [Klient 50.11.2 Release Notes](klient-50-11-2-release-notes.md) — This release fixes issues found in v50.11 testing
+- [Klient 50.11.1 Release Notes](klient-50-11-1-release-notes.md) — This release fixes issues found in v50.11 testing
+- [Klient 50.11 Release Notes](klient-50-11-release-notes.md) — This release delivers meaningful usability and productivity enhancements across timesheets, workspace personalization, surveys, and planning workflows. My Times
+- [Klient 50.9.5 Release Notes](klient-50-9-5-release-notes.md) — This release fixes issues found in 50.9.4 testing
+- [Klient 50.9.4 Release Notes](klient-50-9-4-release-notes.md) — This release fixes issues found in 50.9.2 and 50.9.3 testing
+- [Klient 50.9.2 Release Notes](klient-50-9-2-release-notes.md) — This release fixes issues found in 50.9.1 testing
+- [Klient 50.9.1 Release Notes](klient-50-9-1-release-notes.md) — This release fixes issues found in v50.9 testing
+- [Klient 50.9 Release Notes](klient-50-9-release-notes.md) — This release delivers powerful productivity enhancements across workspace management, timesheet handling, and accounting integrations. The new Mass Update funct
+- [Klient 50.8.2 Release Notes](klient-50-8-2-release-notes.md) — This release fixes issues found in 50.8.1 testing
+- [Klient 50.8.1 Release Notes](klient-50-8-1-release-notes.md) — This Release fixes issues found in Release 50.8
+- [Klient 50.8 Release Notes](klient-50-8-release-notes.md) — This release delivers comprehensive improvements across timesheet management, project scheduling, and calendar integration. The redesigned My Timesheet features
+- [Klient 50.7.2 Release Notes](klient-50-7-2-release-notes.md) — This Release fixes issues found in Release 50.7.1 testing along with updating the font family of Project Status Report PDF
+- [Klient 50.7.1 Release Notes](klient-50-7-1-release-notes.md) — This release fixes issues found in v50.7 testing
+- [Klient 50.7 Release Notes](klient-50-7-release-notes.md) — This release delivers improvements across Project Status Report, Financial tracking and resource management. The enhanced Project Status Report now ensures cons
+- [Klient 50.6.2 Release Notes](klient-50-6-2-release-notes.md) — This release fixes issues found in 50.6.1 testing
+- [Klient 50.6.1 Release Notes](klient-50-6-1-release-notes.md) — This release fixes issues found in 50.6 testing
+- [Klient 50.6 Release Notes](klient-50-6-release-notes.md) — This release introduces powerful new capabilities and usability enhancements across multiple modules. A major addition is the Customizable Project Status Report
+- [Klient 50.5.1 Release Notes](klient-50-5-1-release-notes.md) — This release fixes issues found in Release 50.5
+- [Klient 50.5 Release Notes](klient-50-5-release-notes.md) — This release delivers powerful enhancements focused on automation, localization, and user experience. Tasks now auto-schedule based on updates to their dependen
+- [Klient 50.4.6 Release Notes](klient-50-4-6-release-notes.md) — This release fixes issue found with My Timesheet holiday and PTO icon getting overlapped with the Project/Task column
+- [Klient 50.4.4 Release Notes](klient-50-4-4-release-notes.md) — This release resolves bug found in version 50.4
+- [Klient 50.4.3 Release Notes](klient-50-4-3-release-notes.md) — This release resolves bug found in version 50.4
+- [Klient 50.4.2 Release Notes](klient-50-4-2-release-notes.md) — This release resolves bug found in version 50.4
+- [Klient 50.4.1 Release Notes](klient-50-4-1-release-notes.md) — This release resolves bug found in version 50.4
+- [Klient 50.4 Release Notes](klient-50-4-release-notes.md) — This release introduces impactful improvements across scheduling, financial operations, and task tracking, all designed to enhance efficiency, clarity, and user
+- [Klient 50.3.2 Release Notes](klient-50-3-2-release-notes.md) — This release resolves bug found in version 50.3
+- [Klient 50.3.1 Release Notes](klient-50-3-1-release-notes.md) — This release resolves bug found in version 50.3
+- [Klient 50.3 Release Notes](klient-50-3-release-notes.md) — This release brings a host of valuable enhancements focused on improving scheduling, usability, and collaboration. A new time-based scheduling method has been i
+- [Klient 50.2.3 Release Notes](klient-50-2-3-release-notes.md) — This release resolves bug found in version 50.2
+- [Klient 50.2.2 Release Notes](klient-50-2-2-release-notes.md) — This release resolves bug found in version 50.2
+- [Klient 50.2.1 Release Notes](klient-50-2-1-release-notes.md) — This release resolves bug found in version 50.2
+- [Klient 50.2 Release Notes](klient-50-2-release-notes.md) — This release delivers a range of usability enhancements across key modules. Notable updates include support for 0 in the NPS scale, and the addition of a new fi
+- [Klient 50.1.2 Release Notes](klient-50-1-2-release-notes.md) — This release resolves bug found in version 50.1
+- [Klient 50.1.1 Release Notes](klient-50-1-1-release-notes.md) — This release resolves bug found in version 50.1
+- [Klient 50.1 Release Notes](klient-50-1-release-notes.md) — This release introduces several key features such as Filters in My Deadline page, enhancements to Resource Planner such as configurable # of columns, supports d
+- [Klient 50.0.4 Release Notes](klient-50-0-4-release-notes.md) — This release resolves bug found in version 50
+- [Klient 50.0.3 Release Notes](klient-50-0-3-release-notes.md) — This release resolves bug found in version 50
+- [Klient 50.0.2 Release Notes](klient-50-0-2-release-notes.md) — This release resolves bug found in version 50
+- [Klient 50.0.1 Release Notes](klient-50-0-1-release-notes.md) — This release resolves bug found in version 50
+- [Klient 49.14.2 Release Notes](klient-49-14-2-release-notes.md) — This release brings key updates and fixes to enhance functionality and user experience. Project Forecast Amount behaviors have been reverted for better usabilit
+- [Klient 49.14.1 Release Notes](klient-49-14-1-release-notes.md) — This release resolves minor bugs found in 49.14 version of Klient.
+- [Klient 49.14 Release Notes](klient-49-14-release-notes.md) — This release introduces a "No - Due Date" section in My Work page so tasks that don't have a due date are visible in that section and adds the ability to create
+- [Klient 49.13 Release Notes](klient-49-13-release-notes.md) — This release introduces new enhancements on Resource Planner such as ability to filter resources based on Scheduled Utilization, Right Click - Delete, Move sing
+- [Klient 49.12.2 Release Notes](klient-49-12-2-release-notes.md) — This release updates the functionality of Remove Unworked Hours to Align Schedule with Logged Hours ensuring schedule and logged hours stay aligned.
+- [Klient 49.12.1 Release Notes](klient-49-12-1-release-notes.md) — This release resolves bug found in version 49.12
+- [Klient 49.12 Release Notes](klient-49-12-release-notes.md) — This release streamlines execution by introducing components for My Work, My Resource Planner, My Timesheet and My Kanban Board that could be added to Lightning
+- [Klient 49.11.1 Release Notes](klient-49-11-1-release-notes.md) — This release resolves bug found in version 49.11 along with some issue fixes with Sage Intact Integration
+- [Klient 49.11 Release Notes](klient-49-11-release-notes.md) — We’re excited to announce new updates that enhance resource planning, task management, and workspace usability! The Resource Planner now features Skills Visibil
+- [Klient 49.10.2 Release Notes](klient-49-10-2-release-notes.md) — This release resolves bug found in version 49.10
+- [Klient 49.10.1 Release Notes](klient-49-10-1-release-notes.md) — This release resolves bug found in version 49.10
+- [Klient 49.9 Release Notes](klient-49-9-release-notes.md) — We’re excited to introduce new features that enhance project analytics, task management, and workspace flexibility. The Project Analytics - LWC provides deeper 
+- [Klient 49.8 Release Notes](klient-49-8-release-notes.md) — We’re excited to introduce new features that streamline task management and enhance user experience. Enjoy drag-and-drop checklist items, an expanded descriptio
+- [Klient 49.7.2 Release Notes](klient-49-7-2-release-notes.md) — This release resolves minor bugs found in prior versions of Klient.
+- [Klient 49.7 Release Notes](klient-49-7-release-notes.md) — Our latest release introduces features designed to make your workflows efficient. Leverage the out-of-the-box presets in Project Workspace and seamlessly share 
+- [Klient 49.6 Release Notes](klient-49-6-release-notes.md) — Our latest release introduces improvements to enhance the integration capabilities between Klient and Sage Intacct and many other bug fixes and enhancements! Re
+- [Klient 49.4 Release Notes](klient-49-4-release-notes.md) — Our latest release introduces features designed to make your workflows efficient. Seamlessly identify and address rejected timesheet splits on My Timesheet page
+- [Klient 49.3.3 Release Notes](klient-49-3-3-release-notes.md) — This release resolves minor bugs found in prior versions of Klient.
+- [Klient 49.3.2 Release Notes](klient-49-3-2-release-notes.md) — This release resolves minor bugs found in prior versions of Klient.
+- [Klient 49.3 Release Notes](klient-49-3-release-notes.md) — We are proud to bring you this latest Klient release, which comprises exciting new features! This version introduces the all-new Klient Preload global action, t
+- [Klient 49.2 Release Notes](klient-49-2-release-notes.md) — Our latest release introduces a major revamp of our Sage Intacct integration, new fields that extend the localization capabilities for Klient Surveys, improveme
+- [Klient 49.1 Release Notes](klient-49-1-release-notes.md) — In addition to bug fixes and back-end optimizations that will improve the overall performance of the platform, this release introduces some exciting new Klient 
+- [Klient 49.0.3 Release Notes](klient-49-0-3-release-notes.md) — This release resolves minor bugs found in prior versions of Klient. Read below to learn more.
+- [Klient 49.0.2 Release Notes](klient-49-0-2-release-notes.md) — This release resolves minor bugs found in prior versions of Klient. Read below to learn more.
+- [Klient 49.0.1 Release Notes](klient-49-0-1-release-notes.md) — This release resolves minor bugs found in prior versions of Klient. Read below to learn more.
+- [Klient 48.10.3 Release Notes](klient-48-10-3-release-notes.md) — This release was introduced to resolve minor known issues on the platform. Read the details below to learn more.
+- [Klient 48.10 Release Notes](klient-48-10-release-notes.md) — This new Klient version includes the ability to drag and drop multiple tasks in the Project workspace, new tooltips on the resource planner as well a certain nu
+- [Klient 48.9 Release Notes](klient-48-9-release-notes.md) — With this release, following a very successful beta introduction, we are very proud to announce the official launch of our new Workspace! Make sure to read the 
+- [Klient 48.8 Release Notes](klient-48-8-release-notes.md) — This release presents several noteworthy product updates that you do not want to miss! ﻿Keep reading below to learn more about our revamped Team management feat
+- [Klient 48.7 Release Notes](klient-48-7-release-notes.md) — We are still working hard on improving our Timesheet-related features! Keep reading below to discover what has been introduced in this new release.
+- [Klient 48.6 Release Notes](klient-48-6-release-notes.md) — Our newest release is all about timesheets! Read below for more details about our newest custom settings, designed to help users comply with your internal times
+- [Klient 48.5 Release Notes](klient-48-5-release-notes.md) — With this release, we are adding new features and enhancements to our Kanban and Workspace interfaces. Read the notes below to learn more.
+- [Klient 48.4 Release Notes](klient-48-4-release-notes.md) — This release introduces some exciting product updates, including our all-new Pre-Invoicing Dashboard, improvements to My Timesheets, editable rich text fields i
+- [Klient 48.3 Release Notes](klient-48-3-release-notes.md) — This new Klient version presents exciting new features, including improvements to the Global and Project Kanban, further enhancements of our Survey features, th
+- [Klient 48.2 Release Notes](klient-48-2-release-notes.md) — This version resolves minor bugs found in prior versions of Klient.
+- [Klient 48.1 Release Notes](klient-48-1-release-notes.md) — This release includes exciting new features such as the ability to export the Workspace Gantt, new save options for the Task Side Panel as well as enhancements 
+- [Klient 48.0.1 Release Notes](klient-48-0-1-release-notes.md) — This version resolves minor bugs found in prior versions of Klient.
+- [Klient 48.0 Release Notes](klient-48-0-release-notes.md) — This major release introduces exciting new features such as the ability to split a Task Assignment, added capabilities to our Close Time Entry feature, the mapp
+- [Klient 47.2.1 Release Notes](klient-47-2-1-release-notes.md) — This release includes the minor fixes described below.
+- [Klient 47.2 Release Notes](klient-47-2-release-notes.md) — This release includes the bug fixes and improvements described below.
+- [Klient 47.1 Release Notes](klient-47-1-release-notes.md) — This minor release includes the new features and fixes described below.
+- [Klient 47.0.4 Release Notes](klient-47-0-4-release-notes.md) — This version resolves minor bugs found in prior, non-Generally Available versions of Klient.
+- [Klient 47.0.2 Release Notes](klient-47-0-2-release-notes.md) — This version resolves a number of regressions and bugs found in the prior non Generally Available versions.
+- [Klient 47.0.1 Release Notes](klient-47-0-1-release-notes.md) — This Spring release is bringing exciting new functionalities.
+- [Klient 46.0.1 Release Notes](klient-46-0-1-release-notes.md)
+- [Klient 45.0.1 Release Notes](klient-45-0-1-release-notes.md)
+- [Klient 44.2 Release Notes](klient-44-2-release-notes.md)
+- [Klient 43.7 Release Notes](klient-43-7-release-notes.md)
+- [Klient 43.5.8 Release Notes](klient-43-5-8-release-notes.md)
+- [Klient 43.5.3 Release Notes](klient-43-5-3-release-notes.md)
+- [Klient 43.5.2 Release Notes](klient-43-5-2-release-notes.md)
+- [Klient 43.5.1 Release Notes](klient-43-5-1-release-notes.md)
+- [Klient 43.3 Release Notes](klient-43-3-release-notes.md)
+- [Klient 43.3.1 Release Notes](klient-43-3-1-release-notes.md)
+- [Klient 43.2 Release Notes](klient-43-2-release-notes.md)
+- [Klient 43.0.3 Release Notes](klient-43-0-3-release-notes.md)
+- [Klient 43.0.2 Release Notes](klient-43-0-2-release-notes.md)
+- [Klient 43.0.1 Release Notes](klient-43-0-1-release-notes.md)
+- [Klient 42.1.1 Release Notes](klient-42-1-1-release-notes.md)
+- [Klient 41.0.3 Release Notes ](klient-41-0-3-release-notes.md)
+- [Klient 39.412.7 Release Notes](klient-39-412-7-release-notes.md)
+- [Klient 39.412.6 - Release Notes](klient-39-412-6-release-notes.md)
+- [Klient 39.412.20 Release Notes](klient-39-412-20-release-notes.md)
+- [Klient 39.412.2 - Release Notes](klient-39-412-2-release-notes.md)
+- [Klient 39.412.19 Release Notes](klient-39-412-19-release-notes.md)
+- [Klient 39.412.17 Release Notes](klient-39-412-17-release-notes.md)
+- [Klient 39.412.10 - Release Notes](klient-39-412-10-release-notes.md)
+- [Klient 39.412 - Release Notes](klient-39-412-release-notes.md)
+- [Klient 39.410 - Release Notes](klient-39-410-release-notes.md)
+- [Klient 39.409 - Release Notes](klient-39-409-release-notes.md)
+- [Klient 39.404 Release Notes](klient-39-404-release-notes.md)
+- [Klient 39.4 - Release Notes](klient-39-4-release-notes.md)
+- [MCP Data1 - Release Notes - 1.2.0](mcp-data1-release-notes-1-2-0.md) — MCP Data1 1.2.0 fixes a task reference that could resolve to the wrong task and write to it, and adds project roles plus work schedules so a resource created he
+- [SKILL Project1 - Release Notes - 1.1.1](skill-project1-release-notes-1-1-1.md) — Documentation update for SKILL Project 1: states MCP Data 1 1.2.0 as the recommended minimum, because earlier servers could complete the wrong task when it is n
+- [MCP Data1 - Release Notes - 1.1.0](mcp-data1-release-notes-1-1-0.md) — MCP Data1 1.1.0 lets the purpose-built tools write any field — including your org's own custom fields — in a single call, plus a configurable object scope for t
+- [MCP Knowledge1 - Release Notes - 1.0.2](mcp-knowledge1-release-notes-1-0-2.md) — MCP Knowledge 1 v1.0.2 fixes an inverted channel mapping in publishKnowledgeArticle: Community now correctly means the customer community, and a new Public chan
+- [TIMEY1 - Dates, Deletes and Row Edits - Release Notes - 0.7.0](timey1-dates-deletes-and-row-edits-release-notes-0-7-0.md) — TIMEY1 0.7.0 saves time on the date and week you name, confirms a delete you ask for by name or date before making it, and lets you edit draft rows by number wi
+- [TIMEY1 - Work Management and Agent Instructions - Release Notes - 0.6.0](timey1-work-management-and-agent-instructions-release-notes-0-6-0.md) — TIMEY1 0.3.0 creates and updates the projects and tasks it records time against, and lets you bound which projects it may suggest and log to — while always repo
+- [Klient Project Agent - v0.3.0.4 Release Notes](klient-project-agent-v0-3-0-4-release-notes.md) — This release expands Project Agent's functionality to include field update features, enabling users to modify task or project field through natural language con
+- [Klient 0.2 Release Notes](klient-0-2-release-notes.md) — This release makes the Project Agent more reliable so it returns accurate information along with better handling of url’s and fixes to querying task information
+- [Klient 0.1 Release Notes](klient-0-1-release-notes.md) — This release introduced the Project Agent.
+- [Klient 50 Release Notes](klient-50-release-notes.md) — This release introduces rebranding of My Work page to My Deadline along with improvements of the same (such as reordering of columns, column sorting icon, proje
+- [Klient 49 Release Notes](klient-49-release-notes.md) — We are proud to present Klient v49, the very first release of 2024! In this new version, we improved the consistency of Project Assignments and Task Assignments

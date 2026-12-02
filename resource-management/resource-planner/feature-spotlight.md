@@ -3,8 +3,8 @@ title: "Resource Planner - Salesforce Resource Planning and Allocation for PSA T
 type: "Feature Spotlight"
 feature: "Resource Planner"
 category: "Resource Management"
-published: "2026-03-17"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xqvKAA"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xqvKAA"
 keywords: "resource planning software, Salesforce resource planner, PSA resource management, resource allocation tool Salesforce, project resource scheduling, resource utilization tracking, Klient PSA resource planner, capacity planning Salesforce"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planning software, Salesforce resource planner, PSA resource
 
 > Plan, schedule, and optimize resource allocation across your project portfolio with Klient PSA's Resource Planner, built natively on Salesforce.
 
-*Feature Spotlight · [Resource Planner](README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008xqvKAA)*
+*Feature Spotlight · [Resource Planner](README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008xqvKAA)*
 
 ---
 

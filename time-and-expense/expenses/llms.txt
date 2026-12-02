@@ -1,0 +1,6 @@
+# Expenses
+
+> Expense lines now have a Description field, up to 500 characters, on the Add Expense Line form, in the CSV import and in the Expense REST API.
+
+- [💡 Expenses - Description on Expense Lines - Release Notes - 51.12](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/time-and-expense/expenses/release-notes/expenses-description-on-expense-lines-release-notes-51-12.md) (Release Notes): Expense lines now have a Description field, up to 500 characters, on the Add Expense Line form, in the CSV import and in the Expense REST API.
+- [Can one expense report include expenses from several projects?](https://raw.githubusercontent.com/Klient-PSA-Main/featurehub-docs/main/time-and-expense/expenses/faq/can-one-expense-report-include-expenses-from-several-projects.md) (FAQ): Create one expense report per project. An expense report has a single Project, and approval, project sharing and the Sage Intacct sync all work from that one project.

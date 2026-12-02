@@ -3,8 +3,8 @@ title: "My Timesheets - Release Notes"
 type: "Release Notes"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-02-26"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000931tKAA"
+published: "2026-07-29"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000931tKAA"
 keywords: "my timesheets, timesheet, time entry, time tracking, weekly timesheet, billable hours, Klient PSA"
 ---
 
@@ -12,7 +12,7 @@ keywords: "my timesheets, timesheet, time entry, time tracking, weekly timesheet
 
 > Release Notes for My Timesheets, the desktop weekly time entry interface in Klient PSA featuring 21 sub-features, 8 toolbar toggles, and 50+ custom settings.
 
-*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000931tKAA)*
+*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000931tKAA)*
 
 ---
 

@@ -4,15 +4,15 @@ type: "FAQ"
 feature: "My Timesheets"
 category: "Time & Expense"
 published: "2026-02-26"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000936jKAA"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000936jKAA"
 keywords: "my timesheets custom fields, field set, timesheet detail fieldset, add fields"
 ---
 
 # How do I add custom fields to the My Timesheets grid?
 
-> Custom fields are added via the Krow__Timesheet_Detail_Fieldset field set on the Timesheet Detail object. Navigate to Setup, find the Krow__Timesheet_Detail__c object, edit the field set, and add your
+> Custom fields are added via the Krow__Timesheet_Detail_Fieldset field set on the Timesheet Detail object. Navigate to Setup, find the Krow__Timesheet_Detail__c object, edit the field set, and add your desired fields. Not
 
-*FAQ · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000936jKAA)*
+*FAQ · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000936jKAA)*
 
 ---
 

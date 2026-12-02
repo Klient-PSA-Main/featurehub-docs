@@ -3,14 +3,14 @@ title: "Project Workspace - Safari Display Fix - Release Notes - 51.9"
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E04oKAC"
+published: "2026-06-24"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AQFlKAO"
 keywords: "project workspace, gantt, timeline, safari, prevent cross-site tracking, embedded workspace, blank frame, browser, open in new tab"
 ---
 
 # Project Workspace - Safari Display Fix - Release Notes - 51.9
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E04oKAC)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AQFlKAO)*
 
 ---
 

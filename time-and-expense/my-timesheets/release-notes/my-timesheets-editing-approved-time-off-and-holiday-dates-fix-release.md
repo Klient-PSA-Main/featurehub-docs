@@ -3,8 +3,8 @@ title: "My Timesheets - Editing Approved Time Off and Holiday Dates Fix - Releas
 type: "Release Notes"
 feature: "My Timesheets"
 category: "Time & Expense"
-published: "2026-09-08"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjhZKAS"
+published: "2026-08-10"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000Aus9KAC"
 keywords: "my timesheets, time off, holiday dates, approved timesheet, timesheet splits, locked split, approval status, time tracking, Klient PSA"
 ---
 
@@ -12,7 +12,7 @@ keywords: "my timesheets, time off, holiday dates, approved timesheet, timesheet
 
 > Editing an approved Time Off record or Holiday Date with hours in an approved timesheet no longer fails, and rebuilt entries keep their approved status.
 
-*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000FjhZKAS)*
+*Release Notes · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000Aus9KAC)*
 
 ---
 

@@ -4,7 +4,7 @@ type: "FAQ"
 feature: "Resource Planner"
 category: "Resource Management"
 published: "2026-04-27"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008y8fKAA"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008y8fKAA"
 keywords: "resource planner, export, PDF, PNG, download, spreadsheet, CSV"
 ---
 
@@ -12,7 +12,7 @@ keywords: "resource planner, export, PDF, PNG, download, spreadsheet, CSV"
 
 > The Resource Planner supports PDF and PNG export via the toolbar. Requires the Allow Gantt Export custom setting. CSV/Excel export is not natively available.
 
-*FAQ · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N30000008y8fKAA)*
+*FAQ · [Resource Planner](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N30000008y8fKAA)*
 
 ---
 

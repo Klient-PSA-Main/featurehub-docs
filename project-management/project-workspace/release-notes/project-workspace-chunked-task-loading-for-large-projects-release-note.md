@@ -3,8 +3,8 @@ title: "Project Workspace — Chunked Task Loading for Large Projects — Releas
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-07-02"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E04pKAC"
+published: "2026-06-24"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AP1xKAG"
 keywords: "chunked task loading, large projects, task load threshold, workspace performance, heap limit, 3000 tasks, 6000 tasks, Solotech, batch loading"
 ---
 
@@ -12,7 +12,7 @@ keywords: "chunked task loading, large projects, task load threshold, workspace 
 
 > Fixed: The Project Workspace now loads projects with thousands of tasks reliably. Tasks load in sequential 500-task batches when the project exceeds the configurable threshold, preventing heap-limit errors.
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0As000000E04pKAC)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000AP1xKAG)*
 
 ---
 

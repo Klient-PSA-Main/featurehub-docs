@@ -4,15 +4,15 @@ type: "FAQ"
 feature: "My Timesheets"
 category: "Time & Expense"
 published: "2026-02-26"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000939xKAA"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000939xKAA"
 keywords: "SCH, BILL, VAR, scheduled hours, billed hours, variance, sch vs bill log"
 ---
 
 # What do the SCH, BILL, and VAR columns mean on My Timesheets?
 
-> SCH = Scheduled billable hours for your assignment. BILL = Billable hours logged so far. VAR = Remaining variance (SCH minus BILL). These columns are controlled by the Sch vs Bill Log toggle on the to
+> SCH = Scheduled billable hours for your assignment. BILL = Billable hours logged so far. VAR = Remaining variance (SCH minus BILL). These columns are controlled by the Sch vs Bill Log toggle on the toolbar. 
 
-*FAQ · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000939xKAA)*
+*FAQ · [My Timesheets](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000939xKAA)*
 
 ---
 

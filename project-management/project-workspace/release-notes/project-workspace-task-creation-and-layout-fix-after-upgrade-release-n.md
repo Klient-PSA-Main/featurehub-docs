@@ -3,16 +3,16 @@ title: "Project Workspace — Task Creation & Layout Fix After Upgrade — Relea
 type: "Release Notes"
 feature: "Project Workspace"
 category: "Project Management"
-published: "2026-09-29"
-featurehub_url: "https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000ABILKA4"
+published: "2026-08-25"
+featurehub_url: "https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ABILKA4"
 keywords: "cannot create a task after upgrade, workspace columns broken, create new task line not working, task name column too wide, missing columns in workspace, column toggles have no effect, 51.6.2 regression fix, upgrading to 51.6 broke the workspace, task indicators wbs id column, org without custom columns"
 ---
 
 # Project Workspace — Task Creation & Layout Fix After Upgrade — Release Notes — 51.6.2
 
-> Regression fix for Project Workspace in Klient PSA v51.6.2. An overly broad column guardrail introduced in v51.6 caused task creation failure and broken layouts on orgs without custom project columns. Fix narrows the guardrail's scope while preserving the original column refresh fix.
+> Regression fix for Project Workspace in Klient PSA v51.6.2. An overly broad column guardrail introduced in v51.6 caused task creation failure and broken layouts on orgs without custom project columns. Fix narrows the gua
 
-*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware--partial.sandbox.my.site.com/featurehub/article?id=kA0N3000000ABILKA4)*
+*Release Notes · [Project Workspace](../README.md) · [Open on the Feature Hub](https://krowsoftware.my.site.com/featurehub/article?id=kA0N3000000ABILKA4)*
 
 ---
 
